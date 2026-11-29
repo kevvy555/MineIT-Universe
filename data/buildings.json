@@ -4399,10 +4399,10 @@
         ],
         "powerUnits": null,
         "workforce": null,
-        "capacity": null,
-        "capacityUnit": null,
+        "capacity": 30,
+        "capacityUnit": "cubic-metres",
         "approval": "Approved",
-        "notes": "Universe owns structural fit-out; platform-specific balance owns exact power, workforce and production curves unless explicitly approved here."
+        "notes": "Universe owns structural fit-out; platform-specific balance owns exact power, workforce and production curves unless explicitly approved here. Approved Mobile combustion operating storage; existing construction specification unchanged (Android #639 D02)."
       },
       {
         "level": 2,
@@ -4414,10 +4414,10 @@
         ],
         "powerUnits": null,
         "workforce": null,
-        "capacity": null,
-        "capacityUnit": null,
+        "capacity": 60,
+        "capacityUnit": "cubic-metres",
         "approval": "Approved",
-        "notes": "Universe owns structural fit-out; platform-specific balance owns exact power, workforce and production curves unless explicitly approved here."
+        "notes": "Universe owns structural fit-out; platform-specific balance owns exact power, workforce and production curves unless explicitly approved here. Approved Mobile combustion operating storage; existing construction specification unchanged (Android #639 D02)."
       },
       {
         "level": 3,
@@ -4429,10 +4429,10 @@
         ],
         "powerUnits": null,
         "workforce": null,
-        "capacity": null,
-        "capacityUnit": null,
+        "capacity": 90,
+        "capacityUnit": "cubic-metres",
         "approval": "Approved",
-        "notes": "Universe owns structural fit-out; platform-specific balance owns exact power, workforce and production curves unless explicitly approved here."
+        "notes": "Universe owns structural fit-out; platform-specific balance owns exact power, workforce and production curves unless explicitly approved here. Approved Mobile combustion operating storage; existing construction specification unchanged (Android #639 D02)."
       },
       {
         "level": 4,
@@ -4444,10 +4444,10 @@
         ],
         "powerUnits": null,
         "workforce": null,
-        "capacity": null,
-        "capacityUnit": null,
+        "capacity": 150,
+        "capacityUnit": "cubic-metres",
         "approval": "Approved",
-        "notes": "Universe owns structural fit-out; platform-specific balance owns exact power, workforce and production curves unless explicitly approved here."
+        "notes": "Universe owns structural fit-out; platform-specific balance owns exact power, workforce and production curves unless explicitly approved here. Approved Mobile combustion operating storage; existing construction specification unchanged (Android #639 D02)."
       },
       {
         "level": 5,
@@ -4459,10 +4459,10 @@
         ],
         "powerUnits": null,
         "workforce": null,
-        "capacity": null,
-        "capacityUnit": null,
+        "capacity": 240,
+        "capacityUnit": "cubic-metres",
         "approval": "Approved",
-        "notes": "Universe owns structural fit-out; platform-specific balance owns exact power, workforce and production curves unless explicitly approved here."
+        "notes": "Universe owns structural fit-out; platform-specific balance owns exact power, workforce and production curves unless explicitly approved here. Approved Mobile combustion operating storage; existing construction specification unchanged (Android #639 D02)."
       }
     ],
     "directPartRequirements": [],
@@ -4492,7 +4492,8 @@
     "approval": "Approved",
     "mobileMineInitialBalance": {
       "approval": "Approved",
-      "basis": "Fuel combustion path for Mobile initial mine-power migration; catalogue remains one canonical Building/Machine relationship"
+      "basis": "Fuel combustion path for Mobile initial mine-power migration; catalogue remains one canonical Building/Machine relationship",
+      "solidFuelStorageFraction": 0.9
     }
   },
   {
