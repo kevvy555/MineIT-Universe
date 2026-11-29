@@ -300,7 +300,8 @@
     "densityKgPerM3": 300,
     "storageBuildingIds": [
       "building-stockpile",
-      "building-warehouse"
+      "building-warehouse",
+      "building-power-plant"
     ],
     "stockpileShape": "cone",
     "fieldApprovalStatuses": {
@@ -339,7 +340,8 @@
     "densityKgPerM3": 400,
     "storageBuildingIds": [
       "building-stockpile",
-      "building-warehouse"
+      "building-warehouse",
+      "building-power-plant"
     ],
     "stockpileShape": "cone",
     "fieldApprovalStatuses": {
@@ -378,7 +380,8 @@
     "densityKgPerM3": 800,
     "storageBuildingIds": [
       "building-stockpile",
-      "building-warehouse"
+      "building-warehouse",
+      "building-power-plant"
     ],
     "stockpileShape": "cone",
     "fieldApprovalStatuses": {
