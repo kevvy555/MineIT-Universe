@@ -800,7 +800,9 @@ for (const item of tacticalAssets) {
 // Approved storage properties use a single concrete stored-form density.
 // Missing physical references never represent free or zero-volume goods.
 const positivePhysical = value => Number.isFinite(value) && value > 0;
-const supportedStorageIds = new Set(['building-stockpile', 'building-warehouse']);
+const standaloneStorageIds = new Set(['building-stockpile', 'building-warehouse']);
+const supportedStorageIds = new Set([...standaloneStorageIds, 'building-power-plant']);
+const powerPlantFuelIds = new Set(['mobile-resource-biomass', 'mobile-resource-peat', 'mobile-resource-coal']);
 for (const record of [...(collections.mobileResourceDefinitions ?? []), ...(collections.namedSubstances ?? [])]) {
   const { massPerUnitKg: mass, densityKgPerM3: density, storageBuildingIds: ids, stockpileShape: shape } = record;
   const status = record.fieldApprovalStatuses ?? {};
@@ -811,6 +813,7 @@ for (const record of [...(collections.mobileResourceDefinitions ?? []), ...(coll
     continue;
   }
   for (const id of ids) validateRef(record.id, 'storageBuildingIds', id);
+  if (ids.includes('building-power-plant') !== powerPlantFuelIds.has(record.id)) errors.push(`${record.id}: incorrect Power Plant solid fuel compatibility.`);
   if (status.storageBuildingIds !== 'Approved' || (mass !== null && (status.massPerUnitKg !== 'Approved' || status.densityKgPerM3 !== 'Approved'))) errors.push(`${record.id}: missing physical property approval.`);
   if (ids.length && (!positivePhysical(mass) || !positivePhysical(density))) errors.push(`${record.id}: storage eligibility needs positive physical properties.`);
   if (ids.includes('building-stockpile') ? !['cone','stack'].includes(shape) || status.stockpileShape !== 'Approved' : shape !== null) errors.push(`${record.id}: invalid stockpile geometry classification.`);
@@ -822,7 +825,7 @@ for (const record of [...(collections.parts ?? []), ...(collections.machines ?? 
   if (record.storageVolumeM3 === null && record.fieldApprovalStatuses?.storageVolumeM3 !== 'Not Reviewed') errors.push(`${record.id}: missing packaged volume must remain unapproved.`);
 }
 const storageMaterialIds = new Set((collections.namedSubstances ?? []).filter(material => material.stockBehaviour === 'stockable').map(material => material.id));
-for (const building of (collections.buildings ?? []).filter(record => supportedStorageIds.has(record.id))) {
+for (const building of (collections.buildings ?? []).filter(record => standaloneStorageIds.has(record.id))) {
   const stockpile = building.id === 'building-stockpile';
   const profiles = building.levelProfiles ?? [];
   if (profiles.length !== (stockpile ? 10 : 5)) errors.push(`${building.id}: wrong storage level count.`);
@@ -845,6 +848,15 @@ for (const building of (collections.buildings ?? []).filter(record => supportedS
     previousCapacity = profile.capacity;
     previousLabour = profile.construction?.cumulativeLabourHours;
   }
+}
+
+const powerPlant = (collections.buildings ?? []).find(record => record.id === 'building-power-plant');
+const powerStorage = powerPlant?.levelProfiles ?? [];
+const approvedPowerCapacity = [30, 60, 90, 150, 240];
+if (powerStorage.length !== approvedPowerCapacity.length || powerStorage.some((p, i) =>
+  p.level !== i + 1 || p.capacity !== approvedPowerCapacity[i] || p.capacityUnit !== 'cubic-metres' || p.approval !== 'Approved') ||
+  powerPlant?.mobileMineInitialBalance?.solidFuelStorageFraction !== 0.9) {
+  errors.push('Power Plant: invalid approved combustion operating storage schedule.');
 }
 
 const requiredMobileParentSubstances = [
