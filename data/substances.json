@@ -1076,8 +1076,15 @@
     },
     "mobileCargoHandling": {
       "priority": "Build",
-      "form": "unsupported"
-    }
+      "form": "unitised"
+    },
+    "massPerUnitKg": 1,
+    "densityKgPerM3": 800,
+    "fieldApprovalStatuses": {
+      "massPerUnitKg": "Approved",
+      "densityKgPerM3": "Approved"
+    },
+    "mobileCargoHandlingNotes": "MineIT Mobile packaged operating supply; effective storage density includes packing space. Existing stock quantity is kilograms. No bulk liquid transport or discrete container inventory."
   },
   {
     "id": "substance-refined-liquid-fuel",
@@ -1508,8 +1515,15 @@
     },
     "mobileCargoHandling": {
       "priority": "Build",
-      "form": "unsupported"
-    }
+      "form": "unitised"
+    },
+    "massPerUnitKg": 1,
+    "densityKgPerM3": 950,
+    "fieldApprovalStatuses": {
+      "massPerUnitKg": "Approved",
+      "densityKgPerM3": "Approved"
+    },
+    "mobileCargoHandlingNotes": "MineIT Mobile packaged operating supply; effective storage density includes packing space. Existing stock quantity is kilograms. No bulk liquid transport or discrete container inventory."
   },
   {
     "id": "substance-chemical-reagent",
