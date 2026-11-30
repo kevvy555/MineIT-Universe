@@ -86,7 +86,9 @@
       "sourceCommit": "52ea23365800973e9d843c06138021eac9d88204",
       "sourcePath": "app/src/main/java/com/mineit/android/ui/map/SpaceportGlbScene.kt",
       "sourceSymbol": "rememberSpaceportGlbNodes: LandFootprintDimensions(18, 30)",
-      "notes": "Existing gameplay scaling target, not a measured mesh or cargo aperture. Suitable conservative founding reservation envelope pending allocator/model verification. No dimensions inferred for other ship classes."
+      "notes": "Existing 18×30m rendered footprint retained, 12m height approved as gameplay dimension (#691 B03); not a measured mesh.",
+      "heightM": 12,
+      "approval": "Approved"
     }
   },
   {
