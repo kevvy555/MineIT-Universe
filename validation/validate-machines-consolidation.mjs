@@ -99,12 +99,14 @@ for (const machine of machines) {
     machine.mobileMineInitialBalance?.scope === "quarry";
   const approvedStorage = machine.id === "machine-warehouse-handler" && machine.mobileMineInitialBalance?.scope === "physical-storage";
   const approvedRefinery = ["machine-crusher-machine","machine-smelter-machine","machine-furnace-machine","machine-cutting-machine"].includes(machine.id) && machine.mobileMineInitialBalance?.scope === "refinery";
+  const approvedHandling = ["machine-assembly-crane", "machine-bulk-stacker"].includes(machine.id) && machine.mobileMineInitialBalance?.scope === "colony-logistics";
+  const handling = approvedStorage || approvedHandling;
   const delegatedMobile = machine.mobileMineInitialBalance?.approval === "Approved" &&
-    (machine.mobileMineInitialBalance.scope === "mine-and-connected-power" || approvedQuarry || approvedStorage || approvedRefinery);
+    (machine.mobileMineInitialBalance.scope === "mine-and-connected-power" || approvedQuarry || approvedStorage || approvedRefinery || approvedHandling);
   if (Number.isFinite(bom.manufacturerCostCC)) priceProposals++;
   if (delegatedMobile) {
     mobileApproved++;
-    const evidencePattern = approvedQuarry
+    const evidencePattern = approvedHandling ? /User approval, 30 November 2026: MineIT-Android #691/ : approvedQuarry
       ? /User approval, 26 November 2026: MineIT-Android #571\/#572/
       : approvedStorage ? /Delegated continuation, 26 November 2026: MineIT-Android #580/ 
       : approvedRefinery ? /User approval, 28 November 2026: MineIT-Android #611/ : /Delegated user approval, 22 November 2026/;
@@ -124,6 +126,24 @@ for (const machine of machines) {
       assert.equal(machine.servicePartRequirements.reduce((n, slot) => n + slot.quantity, 0), 28);
       for (const field of ["finishedPartInputs", "directMaterialInputs", "nestedMachineInputs", "assemblyHours", "factoryHours", "testHours", "goodUnitYield"])
         assert.equal(machine.fieldApprovalStatuses["manufacturing." + field], "Proposed");
+    }
+    if (handling) {
+      const expected = {
+        "machine-warehouse-handler": [20, 10000, 2500, [3,2,2], [3,2,2], 2, .2, 1, .05, 2659.7, 12, 27, 213564.63, 267000, 28, ["unitised","indivisible"]],
+        "machine-bulk-stacker": [6, 24000, null, null, [6,3,2.5], 2, .2, 1, .1, 9262, 45, 93, 435366.47, 544250, 53, ["loose-bulk"]],
+        "machine-assembly-crane": [40, 80000, 40000, [12,4,4], [8,4,2.5], 5, .5, 2, .2, 14562.6, 80, 146, 558430.28, 698050, 64, ["unitised","indivisible"]]
+      }[machine.id];
+      const op = machine.operating, hp = op.handlingProfile;
+      const dims = value => value === null ? null : [value.lengthM, value.widthM, value.heightM];
+      assert.deepEqual([op.ratedCapacity,hp.massThroughputKgPerHour,hp.maximumIndividualLoadKg,dims(hp.maximumIndividualLoadDimensions),dims(hp.transportDimensions),op.powerUnits,op.idlePowerUnits,op.workforce,op.operatingConsumables[0].quantityPerOperatingHour,bom.finishedMassKg,machine.storageVolumeM3,op.foundingCargoUnits,bom.manufacturerCostCC,bom.manufacturerQuoteCC,machine.servicePartRequirements.reduce((n,s)=>n+s.quantity,0),hp.cargoForms],expected);
+      assert.equal(hp.installationCategory,"cargo-handling");
+      assert.deepEqual(hp.operations,["load","unload","local-move","direct-transfer"]);
+      assert.equal(op.ratedCapacityUnit,"cubic-metres-per-hour");
+      assert.deepEqual(op.operatingConsumables,[{resourceId:"substance-refined-lubricant",quantityPerOperatingHour:expected[8],unit:"kg"}]);
+      assert.equal(machine.fieldApprovalStatuses["operating.handlingProfile"],"Approved");
+      assert.equal(machine.fieldApprovalStatuses["operating.workforce"],"Approved");
+      for (const field of ["finishedPartInputs","directMaterialInputs","nestedMachineInputs","assemblyHours","factoryHours","testHours","goodUnitYield"])
+        assert.notEqual(machine.fieldApprovalStatuses["manufacturing."+field],"Approved");
     }
     if (approvedQuarry) {
       assert.equal(bom.manufacturerCostCC, 263722.38);
@@ -189,7 +209,7 @@ for (const machine of machines) {
   assert.deepEqual(new Set(statusFields.filter(key => required.includes(key))), new Set(required),
     machine.id + " must have explicit decisions for every required field");
   const extras = statusFields.filter(key => !required.includes(key));
-  assert.ok(extras.every(key => delegatedMobile && (initialMobileFields.has(key) || ((approvedStorage || approvedRefinery) && key === "operating.workforce"))),
+  assert.ok(extras.every(key => delegatedMobile && (initialMobileFields.has(key) || ((handling || approvedRefinery) && key === "operating.workforce") || (handling && key === "operating.handlingProfile"))),
     machine.id + " has noncanonical field-approval keys: " + extras.join(", "));
   const fields = flatten(machine);
   fields.buildingCompatibility = buildings
@@ -267,7 +287,7 @@ assert.equal(pending, 14, "14 deliberate compatibility reviews must survive");
 assert.equal(fullyApprovedBoms, 5, "Five approved accommodation physical BOMs must survive");
 assert.equal(blocked, 7, "Seven remaining truly blocked Machine design records survive; three priced generators are In Review");
 assert.equal(priceProposals, 41, "Existing numerical scenarios plus two new Refinery machines");
-assert.equal(mobileApproved, 20, "20 approved initial Mobile Machine baselines verified with explicit price/mass evidence");
+assert.equal(mobileApproved, 22, "22 approved initial Mobile Machine baselines verified with explicit price/mass evidence");
 for (const row of reference.machines) assert.ok(ids.machines.has(row.id));
 const aliases = new Map(machines.filter(m => m.provenance?.androidDiscoveryWorkingId)
   .map(m => [m.provenance.androidDiscoveryWorkingId, m.id]));
@@ -300,4 +320,4 @@ const broken = { ...machines.find(m => m.amenityProfile),
 assert.throws(() => approvalSummary("machines", broken, flatten(broken), catalogue),
   /disagrees|cannot approve|requires approved price evidence/,
   "Provisional quote must never be treated as approved");
-console.log("Machines consolidated: 48 canonical, 31 review fields, 5 approved physical BOMs, 41 numeric CC scenarios (20 user-approved Mobile baseline approvals), 7 blocked designs, 14 pending compatibility edges.");
+console.log("Machines consolidated: 48 canonical, 31 review fields, 5 approved physical BOMs, 41 numeric CC scenarios (22 user-approved Mobile baseline approvals), 7 blocked designs, 14 pending compatibility edges.");

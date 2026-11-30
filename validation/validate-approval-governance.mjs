@@ -157,12 +157,14 @@ for (const machine of collections.machines) {
     "operating.generatorFuelProfile", "operating.environmentalGate",
     "operating.storedEnergyCapacityPowerUnitHours"
   ]);
+  const approvedHandling = ["machine-assembly-crane","machine-bulk-stacker"].includes(machine.id) && machine.mobileMineInitialBalance?.scope === "colony-logistics";
+  const handling = approvedHandling || (machine.id === "machine-warehouse-handler" && machine.mobileMineInitialBalance?.scope === "physical-storage");
   const extras = statusKeys.filter(key => !machineRequired.includes(key));
   assert.ok(extras.every(key => machine.mobileMineInitialBalance?.approval === "Approved" &&
-    (machine.mobileMineInitialBalance.scope === "mine-and-connected-power" ||
+    (machine.mobileMineInitialBalance.scope === "mine-and-connected-power" || approvedHandling ||
       (machine.id === "machine-drill-machine" && machine.mobileMineInitialBalance.scope === "quarry") ||
       (machine.id === "machine-warehouse-handler" && machine.mobileMineInitialBalance.scope === "physical-storage") || (["machine-crusher-machine","machine-smelter-machine","machine-furnace-machine","machine-cutting-machine"].includes(machine.id) && machine.mobileMineInitialBalance.scope === "refinery")) &&
-    (authorizedExtraFields.has(key) || ((machine.id === "machine-warehouse-handler" && machine.mobileMineInitialBalance.scope === "physical-storage" || ["machine-crusher-machine","machine-smelter-machine","machine-furnace-machine","machine-cutting-machine"].includes(machine.id) && machine.mobileMineInitialBalance.scope === "refinery") && key === "operating.workforce"))), machine.id + " has unauthorized extra approval fields");
+    (authorizedExtraFields.has(key) || (handling && ["operating.workforce","operating.handlingProfile"].includes(key)) || ((machine.id === "machine-warehouse-handler" && machine.mobileMineInitialBalance.scope === "physical-storage" || ["machine-crusher-machine","machine-smelter-machine","machine-furnace-machine","machine-cutting-machine"].includes(machine.id) && machine.mobileMineInitialBalance.scope === "refinery") && key === "operating.workforce"))), machine.id + " has unauthorized extra approval fields");
   assert.ok(validApprovalStatuses.has(machine.approval));
   assert.equal(machine.approvedPhysicalBOM, undefined,
     "Parallel legacy Machine BOM cannot remain after consolidation");

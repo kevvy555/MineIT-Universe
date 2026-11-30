@@ -5086,7 +5086,7 @@
   },
   {
     "id": "machine-assembly-crane",
-    "name": "Assembly Crane",
+    "name": "Heavy Lift Crane",
     "entityType": "Machine",
     "category": "Manufacturing",
     "subCategory": "Assembly",
@@ -5101,7 +5101,7 @@
       "part-control-and-sensor-parts",
       "part-bulk-handling-parts"
     ],
-    "description": "A heavy gantry crane and powered manipulator used in industrial, shipyard and port facilities to position structural sections, machinery and cargo.",
+    "description": "A heavy gantry crane and powered manipulator for compatible cargo, machinery and structural assemblies at industrial, shipyard and port interfaces.",
     "canonStatus": "source-canonical",
     "provenance": {
       "desktopPath": "Machines & Buildings/Machines/Machines.md"
@@ -5161,14 +5161,53 @@
       "finishedMassKg": 14562.6,
       "manufacturerCostCC": 558430.28,
       "manufacturerQuoteCC": 698050,
-      "reviewBasis": "Unapproved Android derived-cost scenario; quantities, ratings and CC require Building-led review.",
-      "unresolvedDesignConstraints": "Lift load and span; site civil foundations priced at Building level"
+      "reviewBasis": "Approved initial colony logistics mass, reference price and operating ratings (Android #691 N02–N05); manufacturing recipe, yield and installed engineering remain proposed.",
+      "unresolvedDesignConstraints": "Lift load and span; site civil foundations priced at Building level",
+      "approvedPriceEvidence": "User approval, 30 November 2026: MineIT-Android #691 N02–N05; Universe #50/#51.",
+      "approvedMassEvidence": "User approval, 30 November 2026: MineIT-Android #691 N02–N05; Universe #50/#51."
     },
     "operating": {
-      "ratedCapacity": null,
-      "powerUnits": null,
+      "ratedCapacity": 40,
+      "powerUnits": 5,
       "footprintM2": null,
-      "housingTechTier": null
+      "housingTechTier": null,
+      "ratedCapacityUnit": "cubic-metres-per-hour",
+      "idlePowerUnits": 0.5,
+      "workforce": 2,
+      "operatingConsumables": [
+        {
+          "resourceId": "substance-refined-lubricant",
+          "quantityPerOperatingHour": 0.2,
+          "unit": "kg"
+        }
+      ],
+      "consumableUnitPolicy": "physical units consumed during productive handling; installed Part wear follows industrial-wear-model-v1",
+      "foundingCargoUnits": 146,
+      "handlingProfile": {
+        "installationCategory": "cargo-handling",
+        "operations": [
+          "load",
+          "unload",
+          "local-move",
+          "direct-transfer"
+        ],
+        "cargoForms": [
+          "unitised",
+          "indivisible"
+        ],
+        "massThroughputKgPerHour": 80000,
+        "maximumIndividualLoadKg": 40000,
+        "maximumIndividualLoadDimensions": {
+          "lengthM": 12,
+          "widthM": 4,
+          "heightM": 4
+        },
+        "transportDimensions": {
+          "lengthM": 8,
+          "widthM": 4,
+          "heightM": 2.5
+        }
+      }
     },
     "pendingPartCompatibility": [],
     "fieldApprovalStatuses": {
@@ -5179,22 +5218,29 @@
       "manufacturing.factoryHours": "Proposed",
       "manufacturing.testHours": "Proposed",
       "manufacturing.goodUnitYield": "Proposed",
-      "manufacturing.finishedMassKg": "Proposed",
-      "manufacturing.manufacturerCostCC": "Proposed",
-      "manufacturing.manufacturerQuoteCC": "Proposed",
+      "manufacturing.finishedMassKg": "Approved",
+      "manufacturing.manufacturerCostCC": "Approved",
+      "manufacturing.manufacturerQuoteCC": "Approved",
       "partIds": "Approved",
       "pendingPartCompatibility": "Approved",
       "outputSummary": "In Review",
       "inputSummary": "In Review",
-      "operating.ratedCapacity": "Not Reviewed",
-      "operating.powerUnits": "Not Reviewed",
+      "operating.ratedCapacity": "Approved",
+      "operating.powerUnits": "Approved",
       "operating.footprintM2": "Not Reviewed",
       "operating.housingTechTier": "Not Reviewed",
       "servicePartRequirements": "Approved",
       "operatingFunctions": "Approved",
       "capabilityConfigurations": "Approved",
       "conditionModel": "Approved",
-      "storageVolumeM3": "Approved"
+      "storageVolumeM3": "Approved",
+      "operating.ratedCapacityUnit": "Approved",
+      "operating.idlePowerUnits": "Approved",
+      "operating.workforce": "Approved",
+      "operating.operatingConsumables": "Approved",
+      "operating.consumableUnitPolicy": "Approved",
+      "operating.foundingCargoUnits": "Approved",
+      "operating.handlingProfile": "Approved"
     },
     "approval": "In Review",
     "servicePartRequirements": [
@@ -5266,7 +5312,12 @@
       "excludesNonOperationalCapability": true,
       "approval": "Approved"
     },
-    "storageVolumeM3": 80
+    "storageVolumeM3": 80,
+    "mobileMineInitialBalance": {
+      "approval": "Approved",
+      "scope": "colony-logistics",
+      "basis": "User approval, 30 November 2026: MineIT-Android #691 N02–N05; Universe #50/#51."
+    }
   },
   {
     "id": "machine-welding-machine",
@@ -6234,7 +6285,7 @@
   },
   {
     "id": "machine-bulk-stacker",
-    "name": "Bulk Stacker",
+    "name": "Bulk Material Handler",
     "entityType": "Machine",
     "category": "Transport",
     "subCategory": "Stacker",
@@ -6249,7 +6300,7 @@
       "part-power-electronics",
       "part-control-and-sensor-parts"
     ],
-    "description": "A transferable open-yard stacker-reclaimer that loads, stacks and reclaims loose bulk at a stockpile, wearing with use and movable to another yard.",
+    "description": "A transferable bulk material handler for loading, unloading, stacking and reclaiming compatible loose bulk at industrial and ship interfaces.",
     "canonStatus": "source-canonical",
     "provenance": {
       "authoredFor": "industrial-catalog-gapfill"
@@ -6309,14 +6360,48 @@
       "finishedMassKg": 9262,
       "manufacturerCostCC": 435366.47,
       "manufacturerQuoteCC": 544250,
-      "reviewBasis": "Unapproved Android derived-cost scenario; quantities, ratings and CC require Building-led review.",
-      "unresolvedDesignConstraints": "Stacking capacity reach and operating wear critical"
+      "reviewBasis": "Approved initial colony logistics mass, reference price and operating ratings (Android #691 N02–N05); manufacturing recipe, yield and installed engineering remain proposed.",
+      "unresolvedDesignConstraints": "Stacking capacity reach and operating wear critical",
+      "approvedPriceEvidence": "User approval, 30 November 2026: MineIT-Android #691 N02–N05; Universe #50/#51.",
+      "approvedMassEvidence": "User approval, 30 November 2026: MineIT-Android #691 N02–N05; Universe #50/#51."
     },
     "operating": {
-      "ratedCapacity": null,
-      "powerUnits": null,
+      "ratedCapacity": 6,
+      "powerUnits": 2,
       "footprintM2": null,
-      "housingTechTier": null
+      "housingTechTier": null,
+      "ratedCapacityUnit": "cubic-metres-per-hour",
+      "idlePowerUnits": 0.2,
+      "workforce": 1,
+      "operatingConsumables": [
+        {
+          "resourceId": "substance-refined-lubricant",
+          "quantityPerOperatingHour": 0.1,
+          "unit": "kg"
+        }
+      ],
+      "consumableUnitPolicy": "physical units consumed during productive handling; installed Part wear follows industrial-wear-model-v1",
+      "foundingCargoUnits": 93,
+      "handlingProfile": {
+        "installationCategory": "cargo-handling",
+        "operations": [
+          "load",
+          "unload",
+          "local-move",
+          "direct-transfer"
+        ],
+        "cargoForms": [
+          "loose-bulk"
+        ],
+        "massThroughputKgPerHour": 24000,
+        "maximumIndividualLoadKg": null,
+        "maximumIndividualLoadDimensions": null,
+        "transportDimensions": {
+          "lengthM": 6,
+          "widthM": 3,
+          "heightM": 2.5
+        }
+      }
     },
     "pendingPartCompatibility": [],
     "fieldApprovalStatuses": {
@@ -6327,22 +6412,29 @@
       "manufacturing.factoryHours": "Proposed",
       "manufacturing.testHours": "Proposed",
       "manufacturing.goodUnitYield": "Proposed",
-      "manufacturing.finishedMassKg": "Proposed",
-      "manufacturing.manufacturerCostCC": "Proposed",
-      "manufacturing.manufacturerQuoteCC": "Proposed",
+      "manufacturing.finishedMassKg": "Approved",
+      "manufacturing.manufacturerCostCC": "Approved",
+      "manufacturing.manufacturerQuoteCC": "Approved",
       "partIds": "Approved",
       "pendingPartCompatibility": "Approved",
       "outputSummary": "In Review",
       "inputSummary": "In Review",
-      "operating.ratedCapacity": "Not Reviewed",
-      "operating.powerUnits": "Not Reviewed",
+      "operating.ratedCapacity": "Approved",
+      "operating.powerUnits": "Approved",
       "operating.footprintM2": "Not Reviewed",
       "operating.housingTechTier": "Not Reviewed",
       "servicePartRequirements": "Approved",
       "operatingFunctions": "Approved",
       "capabilityConfigurations": "Approved",
       "conditionModel": "Approved",
-      "storageVolumeM3": "Approved"
+      "storageVolumeM3": "Approved",
+      "operating.ratedCapacityUnit": "Approved",
+      "operating.idlePowerUnits": "Approved",
+      "operating.workforce": "Approved",
+      "operating.operatingConsumables": "Approved",
+      "operating.consumableUnitPolicy": "Approved",
+      "operating.foundingCargoUnits": "Approved",
+      "operating.handlingProfile": "Approved"
     },
     "approval": "In Review",
     "servicePartRequirements": [
@@ -6414,11 +6506,16 @@
       "excludesNonOperationalCapability": true,
       "approval": "Approved"
     },
-    "storageVolumeM3": 45
+    "storageVolumeM3": 45,
+    "mobileMineInitialBalance": {
+      "approval": "Approved",
+      "scope": "colony-logistics",
+      "basis": "User approval, 30 November 2026: MineIT-Android #691 N02–N05; Universe #50/#51."
+    }
   },
   {
     "id": "machine-warehouse-handler",
-    "name": "Warehouse Handler",
+    "name": "Cargo Handler",
     "entityType": "Machine",
     "category": "Transport",
     "subCategory": "Warehouse Handling",
@@ -6433,7 +6530,7 @@
       "part-power-electronics",
       "part-control-and-sensor-parts"
     ],
-    "description": "A transferable enclosed-aisle handler for loading, inventory movement and dispatch inside a warehouse, lighter than a shipyard assembly crane.",
+    "description": "A transferable cargo handler for compatible unitised goods and small machinery at warehouse, building and ship interfaces.",
     "canonStatus": "source-canonical",
     "provenance": {
       "authoredFor": "industrial-catalog-gapfill"
@@ -6493,7 +6590,7 @@
       "finishedMassKg": 2659.7,
       "manufacturerCostCC": 213564.63,
       "manufacturerQuoteCC": 267000,
-      "reviewBasis": "Initial Mobile storage game-balance reference, following delegated continuation of Feature #580 / Universe #33 on 26 November 2026. Manufacturing recipe, production yield and engineering remain proposed.",
+      "reviewBasis": "Approved initial colony logistics mass, reference price and operating ratings (Android #691 N02–N05); manufacturing recipe, yield and installed engineering remain proposed.",
       "unresolvedDesignConstraints": "Aisle clearance and capacity; not shipyard crane",
       "approvedPriceEvidence": "Delegated continuation, 26 November 2026: MineIT-Android #580 / MineIT-Universe #43; reviewed initial reference cost and quote only.",
       "approvedMassEvidence": "Delegated continuation, 26 November 2026: MineIT-Android #580 / MineIT-Universe #43; reviewed initial reference mass and freight only."
@@ -6513,8 +6610,33 @@
           "unit": "kg"
         }
       ],
-      "consumableUnitPolicy": "physical units consumed only during active handling; no productive handling or wear in physical storage foundation",
-      "foundingCargoUnits": 27
+      "consumableUnitPolicy": "physical units consumed during productive handling; installed Part wear follows industrial-wear-model-v1",
+      "foundingCargoUnits": 27,
+      "handlingProfile": {
+        "installationCategory": "cargo-handling",
+        "operations": [
+          "load",
+          "unload",
+          "local-move",
+          "direct-transfer"
+        ],
+        "cargoForms": [
+          "unitised",
+          "indivisible"
+        ],
+        "massThroughputKgPerHour": 10000,
+        "maximumIndividualLoadKg": 2500,
+        "maximumIndividualLoadDimensions": {
+          "lengthM": 3,
+          "widthM": 2,
+          "heightM": 2
+        },
+        "transportDimensions": {
+          "lengthM": 3,
+          "widthM": 2,
+          "heightM": 2
+        }
+      }
     },
     "pendingPartCompatibility": [],
     "fieldApprovalStatuses": {
@@ -6546,7 +6668,8 @@
       "operating.workforce": "Approved",
       "operating.operatingConsumables": "Approved",
       "operating.consumableUnitPolicy": "Approved",
-      "operating.foundingCargoUnits": "Approved"
+      "operating.foundingCargoUnits": "Approved",
+      "operating.handlingProfile": "Approved"
     },
     "approval": "In Review",
     "servicePartRequirements": [
