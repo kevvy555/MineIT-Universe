@@ -647,7 +647,42 @@
       "installedEquipmentCountsAsFreight": false,
       "operatingSupplyOwner": "ship",
       "arrivalPolicy": "existing-game-arrival-and-atmospheric-restrictions",
-      "notes": "Initial role fit-outs are game logistics templates, not fixed buyer-to-class or named-vessel assignments. Power, crew and consumables are drawn from actual ship-owned supply. Do not infer new electricity or propulsion ratings; ship and cargo access must be verified."
+      "notes": "Approved #691 B03–B05: use known ship class (including founding override) before generic visitor role; no cargo aperture simulation. Internal power and machine operating supplies assumed available, actual crew allocation retained; no auxiliary fuel or initial stock grants. Existing atmospheric eligibility unchanged.",
+      "landingEnvelopesByBerthClass": {
+        "small": {
+          "lengthM": 20,
+          "widthM": 12,
+          "heightM": 8
+        },
+        "medium": {
+          "lengthM": 40,
+          "widthM": 24,
+          "heightM": 14
+        },
+        "large": {
+          "lengthM": 80,
+          "widthM": 40,
+          "heightM": 25
+        },
+        "very-large": {
+          "lengthM": 160,
+          "widthM": 80,
+          "heightM": 50
+        },
+        "mega": {
+          "lengthM": 400,
+          "widthM": 160,
+          "heightM": 100
+        }
+      },
+      "genericVisitorBerthClasses": {
+        "corporate-supply": "medium",
+        "general-cargo-buyer": "small",
+        "bulk-material-buyer": "medium",
+        "heavy-equipment-buyer": "medium",
+        "engineering-visitor": "medium"
+      },
+      "internalPowerAndMachineSuppliesAssumed": true
     }
   }
 ]
