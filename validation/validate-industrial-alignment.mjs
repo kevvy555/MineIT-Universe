@@ -10,7 +10,7 @@ const androidReference = load('game-specs/mineit-mobile/industrial-alignment-ref
 const report = readFileSync(new URL('../docs/IndustrialCatalogueAlignmentReview.md', import.meta.url), 'utf8');
 
 assert.equal(parts.length, 19);
-assert.equal(machines.length, 48);
+assert.equal(machines.length, 50);
 assert.equal(buildings.length, 24);
 assert.equal(specifications.length, 1);
 assert.equal(androidReference.length, 1);
