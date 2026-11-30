@@ -6680,9 +6680,7 @@
       "independentExpansion": true,
       "capacityRule": "actual-ship-footprint-and-clearance",
       "clearanceMPerSide": 3,
-      "maximumSlopeDegrees": 5,
-      "maximumPlaneDeviationM": 0.5,
-      "notes": "Natural designation, not a constructed building level. No fixed berth count or gameplay maximum area. Existing arrival policies and atmospheric restrictions retained."
+      "notes": "Approved natural designation; use existing siting approval when created or expanded. Arrival only checks free footprint with clearance on approved designation; no per-arrival terrain validation. No fixed berth count or gameplay maximum area; existing arrival and atmospheric policies retained."
     }
   },
   {
