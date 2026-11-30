@@ -74,3 +74,32 @@ for(const [id,payload,volume,envelope,mass,road,offroad,transport,tvol,freight,t
 }
 assert.deepEqual(['machine-general-cargo-truck','machine-heavy-transporter'].map(id=>[records.get(id).manufacturing.manufacturerCostCC,records.get(id).manufacturing.manufacturerQuoteCC]),[[144000,180000],[360000,450000]]);
 console.log('Approved road freight profiles and crane transport limits validated.');
+
+const shipPolicy=load('industrial-specifications')[0].mobileShipCargoHandling;
+assert.equal(shipPolicy.approval,'Approved');
+const ids=['machine-warehouse-handler','machine-bulk-stacker','machine-assembly-crane'];
+assert.deepEqual(shipPolicy.fitOuts.map(f=>[f.role,f.slotCategory,f.slotCount,f.installedMachines.map(m=>[m.machineId,m.quantity])]),[
+ ['founding-colony','cargo-handling',3,ids.map(id=>[id,1])],
+ ['corporate-supply','cargo-handling',3,ids.map(id=>[id,1])],
+ ['general-cargo-buyer','cargo-handling',1,[[ids[0],1]]],
+ ['bulk-material-buyer','cargo-handling',1,[[ids[1],1]]],
+ ['heavy-equipment-buyer','cargo-handling',1,[[ids[2],1]]]
+]);
+assert.equal(shipPolicy.installedEquipmentCountsAsFreight,false);
+assert.equal(shipPolicy.operatingSupplyOwner,'ship');
+assert.equal(shipPolicy.arrivalPolicy,'existing-game-arrival-and-atmospheric-restrictions');
+const selected=ids.map(id=>records.get(id));
+const sum = fn=>selected.reduce((n,r)=>n+fn(r),0);
+assert.ok(Math.abs(sum(r=>r.manufacturing.finishedMassKg)-26484.3)<1e-8);
+assert.ok(Math.abs(sum(r=>r.operating.powerUnits)-9)<1e-8);
+assert.ok(Math.abs(sum(r=>r.operating.idlePowerUnits)-.9)<1e-8);
+assert.equal(sum(r=>r.operating.workforce),4);
+assert.ok(Math.abs(sum(r=>r.operating.operatingConsumables[0].quantityPerOperatingHour)-.35)<1e-8);
+const shipProfiles=load('ship-class-runtime-profiles');
+const shipClasses=[...load('ship-classes'),...load('ship-classes-game')];
+const pioneer=shipProfiles.find(p=>p.shipClassId==='ship-class-asterion-pioneer-colony-transport');
+assert.deepEqual([pioneer.mobileLandingEnvelope.widthM,pioneer.mobileLandingEnvelope.lengthM],[18,30]);
+assert.equal(pioneer.mobileLandingEnvelope.sourceType,'existing-game-render-footprint');
+assert.equal(shipClasses.find(s=>s.id===pioneer.shipClassId).specifications.atmosphericCapability,'full landing');
+assert.ok(shipProfiles.filter(p=>p!==pioneer).every(p=>!p.mobileLandingEnvelope),'do not invent visiting ship dimensions');
+console.log('Approved initial ship fit-outs and evidenced existing founding envelope validated; visiting dimensions require review.');

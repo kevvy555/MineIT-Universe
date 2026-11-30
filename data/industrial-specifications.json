@@ -567,6 +567,87 @@
       "qualityRule": "mass-weighted input quality using existing canonical quality bands; fixed recipe yield",
       "residueRule": "account processing losses; no separately stockable residue or clinker",
       "storageRule": "common local building inventory for inputs and outputs; only configured physical routes; no direct global input fallback"
+    },
+    "mobileShipCargoHandling": {
+      "approval": "Approved",
+      "basis": "User approval, 30 November 2026: MineIT-Android #691 N08 and N11; Universe #50/#55.",
+      "fitOuts": [
+        {
+          "role": "founding-colony",
+          "slotCategory": "cargo-handling",
+          "slotCount": 3,
+          "installedMachines": [
+            {
+              "machineId": "machine-warehouse-handler",
+              "quantity": 1
+            },
+            {
+              "machineId": "machine-bulk-stacker",
+              "quantity": 1
+            },
+            {
+              "machineId": "machine-assembly-crane",
+              "quantity": 1
+            }
+          ]
+        },
+        {
+          "role": "corporate-supply",
+          "slotCategory": "cargo-handling",
+          "slotCount": 3,
+          "installedMachines": [
+            {
+              "machineId": "machine-warehouse-handler",
+              "quantity": 1
+            },
+            {
+              "machineId": "machine-bulk-stacker",
+              "quantity": 1
+            },
+            {
+              "machineId": "machine-assembly-crane",
+              "quantity": 1
+            }
+          ]
+        },
+        {
+          "role": "general-cargo-buyer",
+          "slotCategory": "cargo-handling",
+          "slotCount": 1,
+          "installedMachines": [
+            {
+              "machineId": "machine-warehouse-handler",
+              "quantity": 1
+            }
+          ]
+        },
+        {
+          "role": "bulk-material-buyer",
+          "slotCategory": "cargo-handling",
+          "slotCount": 1,
+          "installedMachines": [
+            {
+              "machineId": "machine-bulk-stacker",
+              "quantity": 1
+            }
+          ]
+        },
+        {
+          "role": "heavy-equipment-buyer",
+          "slotCategory": "cargo-handling",
+          "slotCount": 1,
+          "installedMachines": [
+            {
+              "machineId": "machine-assembly-crane",
+              "quantity": 1
+            }
+          ]
+        }
+      ],
+      "installedEquipmentCountsAsFreight": false,
+      "operatingSupplyOwner": "ship",
+      "arrivalPolicy": "existing-game-arrival-and-atmospheric-restrictions",
+      "notes": "Initial role fit-outs are game logistics templates, not fixed buyer-to-class or named-vessel assignments. Power, crew and consumables are drawn from actual ship-owned supply. Do not infer new electricity or propulsion ratings; ship and cargo access must be verified."
     }
   }
 ]
