@@ -36,10 +36,18 @@ for (const [id,priority,form] of [
  ['mobile-resource-coal','Fuel','loose-bulk'],['named-substance-steel','Build','unitised'],
  ['mobile-resource-iron-ore','Ore','loose-bulk'],['mobile-resource-timber','Build','unitised'],
  ['named-substance-graded-aggregate','Build','loose-bulk'],['named-substance-cement','Build','unitised'],
- ['substance-refined-lubricant','Build','unsupported'],['substance-coolant','Build','unsupported'],
+ ['substance-refined-lubricant','Build','unitised'],['substance-coolant','Build','unitised'],
  ['named-substance-propellant','Fuel','unsupported'],['named-substance-fresh-concrete','Build','unsupported'],
  ['part-mechanical-parts','Build','unitised'],['machine-assembly-crane','Build','indivisible']
 ]) assert.deepEqual(records.get(id)?.mobileCargoHandling,{priority,form},id);
+for (const [id,density] of [['substance-refined-lubricant',800],['substance-coolant',950]]) {
+  const row=records.get(id);
+  assert.equal(row.massPerUnitKg,1,id+' existing kg basis');
+  assert.equal(row.densityKgPerM3,density,id+' effective packaged density');
+  assert.equal(row.fieldApprovalStatuses.massPerUnitKg,'Approved');
+  assert.equal(row.fieldApprovalStatuses.densityKgPerM3,'Approved');
+}
+assert.equal(records.get('substance-lubricant-capable-liquid').mobileCargoHandling.form,'unsupported');
 console.log('Mobile cargo classification validated for '+records.size+' catalogue records; physical eligibility still requires actual approved dimensions/mass/volume.');
 
 const port=load('buildings').find(b=>b.id==='building-spaceport');
@@ -62,7 +70,8 @@ for(const e of cfg.equipment){
  assert.equal(records.get(e.machineId).operating.handlingProfile.installationCategory,cfg.sharedSlotCategory);
 }
 const landing=port.mobileLandingDesignation;
-assert.deepEqual([landing.level,landing.constructionCostCC,landing.constructionLabourHours,landing.storageCapacityM3,landing.machinerySlots,landing.constructedSurface,landing.independentExpansion,landing.capacityRule,landing.clearanceMPerSide,landing.maximumSlopeDegrees,landing.maximumPlaneDeviationM],[0,0,0,0,0,false,true,'actual-ship-footprint-and-clearance',3,5,.5]);
+assert.deepEqual([landing.level,landing.constructionCostCC,landing.constructionLabourHours,landing.storageCapacityM3,landing.machinerySlots,landing.constructedSurface,landing.independentExpansion,landing.capacityRule,landing.clearanceMPerSide],[0,0,0,0,0,false,true,'actual-ship-footprint-and-clearance',3]);
+assert.ok(!Object.hasOwn(landing,'maximumSlopeDegrees') && !Object.hasOwn(landing,'maximumPlaneDeviationM'));
 console.log('Approved Space Port capacity, shared slot limits, cumulative construction and independent landing designation validated.');
 
 const profiles=[
@@ -112,8 +121,20 @@ assert.ok(Math.abs(sum(r=>r.operating.operatingConsumables[0].quantityPerOperati
 const shipProfiles=load('ship-class-runtime-profiles');
 const shipClasses=[...load('ship-classes'),...load('ship-classes-game')];
 const pioneer=shipProfiles.find(p=>p.shipClassId==='ship-class-asterion-pioneer-colony-transport');
-assert.deepEqual([pioneer.mobileLandingEnvelope.widthM,pioneer.mobileLandingEnvelope.lengthM],[18,30]);
+assert.deepEqual([pioneer.mobileLandingEnvelope.widthM,pioneer.mobileLandingEnvelope.lengthM,pioneer.mobileLandingEnvelope.heightM],[18,30,12]);
 assert.equal(pioneer.mobileLandingEnvelope.sourceType,'existing-game-render-footprint');
 assert.equal(shipClasses.find(s=>s.id===pioneer.shipClassId).specifications.atmosphericCapability,'full landing');
-assert.ok(shipProfiles.filter(p=>p!==pioneer).every(p=>!p.mobileLandingEnvelope),'do not invent visiting ship dimensions');
-console.log('Approved initial ship fit-outs and evidenced existing founding envelope validated; visiting dimensions require review.');
+assert.equal(shipPolicy.internalPowerAndMachineSuppliesAssumed,true);
+assert.deepEqual(Object.entries(shipPolicy.landingEnvelopesByBerthClass).map(([key,d])=>[key,d.lengthM,d.widthM,d.heightM]),[
+ ['small',20,12,8],['medium',40,24,14],['large',80,40,25],['very-large',160,80,50],['mega',400,160,100]
+]);
+assert.deepEqual(shipPolicy.genericVisitorBerthClasses,{
+ 'corporate-supply':'medium','general-cargo-buyer':'small','bulk-material-buyer':'medium','heavy-equipment-buyer':'medium','engineering-visitor':'medium'
+});
+for (const profile of shipProfiles) {
+ const shipClass=shipClasses.find(s=>s.id===profile.shipClassId);
+ assert.ok(shipClass && shipPolicy.landingEnvelopesByBerthClass[shipClass.specifications.berthClass],profile.shipClassId+' must resolve approved class dimensions');
+ assert.ok(!Object.hasOwn(profile,'cargoAperture'));
+}
+assert.ok(shipProfiles.filter(p=>p!==pioneer).every(p=>!p.mobileLandingEnvelope),'use shared approved berth-class dimensions');
+console.log('Approved ship fit-outs, class/visitor dimensions, founding override and assumed onboard supplies validated.');
