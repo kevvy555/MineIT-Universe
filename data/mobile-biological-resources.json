@@ -36,6 +36,16 @@
     "mobileCargoHandling": {
       "priority": "Food",
       "form": "unitised"
+    },
+    "massPerUnitKg": 10,
+    "densityKgPerM3": 500,
+    "storageBuildingIds": [
+      "building-warehouse"
+    ],
+    "fieldApprovalStatuses": {
+      "massPerUnitKg": "Approved",
+      "densityKgPerM3": "Approved",
+      "storageBuildingIds": "Approved"
     }
   },
   {
@@ -84,6 +94,16 @@
     "mobileCargoHandling": {
       "priority": "Food",
       "form": "unitised"
+    },
+    "massPerUnitKg": 10,
+    "densityKgPerM3": 300,
+    "storageBuildingIds": [
+      "building-warehouse"
+    ],
+    "fieldApprovalStatuses": {
+      "massPerUnitKg": "Approved",
+      "densityKgPerM3": "Approved",
+      "storageBuildingIds": "Approved"
     }
   },
   {
@@ -132,6 +152,16 @@
     "mobileCargoHandling": {
       "priority": "Food",
       "form": "unitised"
+    },
+    "massPerUnitKg": 10,
+    "densityKgPerM3": 750,
+    "storageBuildingIds": [
+      "building-warehouse"
+    ],
+    "fieldApprovalStatuses": {
+      "massPerUnitKg": "Approved",
+      "densityKgPerM3": "Approved",
+      "storageBuildingIds": "Approved"
     }
   },
   {
@@ -187,6 +217,16 @@
     "mobileCargoHandling": {
       "priority": "Food",
       "form": "unitised"
+    },
+    "massPerUnitKg": 10,
+    "densityKgPerM3": 800,
+    "storageBuildingIds": [
+      "building-warehouse"
+    ],
+    "fieldApprovalStatuses": {
+      "massPerUnitKg": "Approved",
+      "densityKgPerM3": "Approved",
+      "storageBuildingIds": "Approved"
     }
   },
   {
@@ -234,6 +274,16 @@
     "mobileCargoHandling": {
       "priority": "Food",
       "form": "unitised"
+    },
+    "massPerUnitKg": 10,
+    "densityKgPerM3": 250,
+    "storageBuildingIds": [
+      "building-warehouse"
+    ],
+    "fieldApprovalStatuses": {
+      "massPerUnitKg": "Approved",
+      "densityKgPerM3": "Approved",
+      "storageBuildingIds": "Approved"
     }
   },
   {
@@ -289,6 +339,16 @@
     "mobileCargoHandling": {
       "priority": "Food",
       "form": "unitised"
+    },
+    "massPerUnitKg": 10,
+    "densityKgPerM3": 600,
+    "storageBuildingIds": [
+      "building-warehouse"
+    ],
+    "fieldApprovalStatuses": {
+      "massPerUnitKg": "Approved",
+      "densityKgPerM3": "Approved",
+      "storageBuildingIds": "Approved"
     }
   },
   {
@@ -319,6 +379,16 @@
     "mobileCargoHandling": {
       "priority": "Food",
       "form": "unitised"
+    },
+    "massPerUnitKg": 10,
+    "densityKgPerM3": 850,
+    "storageBuildingIds": [
+      "building-warehouse"
+    ],
+    "fieldApprovalStatuses": {
+      "massPerUnitKg": "Approved",
+      "densityKgPerM3": "Approved",
+      "storageBuildingIds": "Approved"
     }
   }
 ]
