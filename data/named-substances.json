@@ -37,6 +37,10 @@
       "densityKgPerM3": "Approved",
       "storageBuildingIds": "Approved",
       "stockpileShape": "Not Reviewed"
+    },
+    "mobileCargoHandling": {
+      "priority": "Build",
+      "form": "unitised"
     }
   },
   {
@@ -76,6 +80,10 @@
       "densityKgPerM3": "Approved",
       "storageBuildingIds": "Approved",
       "stockpileShape": "Not Reviewed"
+    },
+    "mobileCargoHandling": {
+      "priority": "Build",
+      "form": "unitised"
     }
   },
   {
@@ -118,6 +126,10 @@
       "densityKgPerM3": "Approved",
       "storageBuildingIds": "Approved",
       "stockpileShape": "Approved"
+    },
+    "mobileCargoHandling": {
+      "priority": "Fuel",
+      "form": "loose-bulk"
     }
   },
   {
@@ -160,6 +172,10 @@
       "densityKgPerM3": "Approved",
       "storageBuildingIds": "Approved",
       "stockpileShape": "Approved"
+    },
+    "mobileCargoHandling": {
+      "priority": "Fuel",
+      "form": "loose-bulk"
     }
   },
   {
@@ -199,6 +215,10 @@
       "densityKgPerM3": "Approved",
       "storageBuildingIds": "Approved",
       "stockpileShape": "Not Reviewed"
+    },
+    "mobileCargoHandling": {
+      "priority": "Build",
+      "form": "unitised"
     }
   },
   {
@@ -238,6 +258,10 @@
       "densityKgPerM3": "Approved",
       "storageBuildingIds": "Approved",
       "stockpileShape": "Not Reviewed"
+    },
+    "mobileCargoHandling": {
+      "priority": "Build",
+      "form": "unitised"
     }
   },
   {
@@ -281,6 +305,10 @@
       "densityKgPerM3": "Approved",
       "storageBuildingIds": "Approved",
       "stockpileShape": "Not Reviewed"
+    },
+    "mobileCargoHandling": {
+      "priority": "Build",
+      "form": "unitised"
     }
   },
   {
@@ -320,6 +348,10 @@
       "densityKgPerM3": "Approved",
       "storageBuildingIds": "Approved",
       "stockpileShape": "Not Reviewed"
+    },
+    "mobileCargoHandling": {
+      "priority": "Ore",
+      "form": "unitised"
     }
   },
   {
@@ -362,6 +394,10 @@
       "densityKgPerM3": "Approved",
       "storageBuildingIds": "Approved",
       "stockpileShape": "Approved"
+    },
+    "mobileCargoHandling": {
+      "priority": "Fuel",
+      "form": "loose-bulk"
     }
   },
   {
@@ -401,6 +437,10 @@
       "densityKgPerM3": "Not Reviewed",
       "storageBuildingIds": "Approved",
       "stockpileShape": "Not Reviewed"
+    },
+    "mobileCargoHandling": {
+      "priority": "Fuel",
+      "form": "unsupported"
     }
   },
   {
@@ -446,7 +486,11 @@
       "stockpileShape": "Not Reviewed",
       "baseReferencePriceCCPerUnit": "Approved"
     },
-    "baseReferencePriceCCPerUnit": 75
+    "baseReferencePriceCCPerUnit": 75,
+    "mobileCargoHandling": {
+      "priority": "Build",
+      "form": "unitised"
+    }
   },
   {
     "id": "named-substance-cut-diamond",
@@ -486,6 +530,10 @@
       "densityKgPerM3": "Approved",
       "storageBuildingIds": "Approved",
       "stockpileShape": "Not Reviewed"
+    },
+    "mobileCargoHandling": {
+      "priority": "Ore",
+      "form": "unitised"
     }
   },
   {
@@ -526,6 +574,10 @@
       "densityKgPerM3": "Approved",
       "storageBuildingIds": "Approved",
       "stockpileShape": "Not Reviewed"
+    },
+    "mobileCargoHandling": {
+      "priority": "Ore",
+      "form": "unitised"
     }
   },
   {
@@ -566,6 +618,10 @@
       "densityKgPerM3": "Approved",
       "storageBuildingIds": "Approved",
       "stockpileShape": "Not Reviewed"
+    },
+    "mobileCargoHandling": {
+      "priority": "Ore",
+      "form": "unitised"
     }
   },
   {
@@ -606,6 +662,10 @@
       "densityKgPerM3": "Approved",
       "storageBuildingIds": "Approved",
       "stockpileShape": "Not Reviewed"
+    },
+    "mobileCargoHandling": {
+      "priority": "Ore",
+      "form": "unitised"
     }
   },
   {
@@ -650,7 +710,11 @@
       "stockpileShape": "Approved",
       "baseReferencePriceCCPerUnit": "Approved"
     },
-    "baseReferencePriceCCPerUnit": 1
+    "baseReferencePriceCCPerUnit": 1,
+    "mobileCargoHandling": {
+      "priority": "Build",
+      "form": "unitised"
+    }
   },
   {
     "id": "named-substance-dried-peat-briquettes",
@@ -692,6 +756,10 @@
       "densityKgPerM3": "Approved",
       "storageBuildingIds": "Approved",
       "stockpileShape": "Approved"
+    },
+    "mobileCargoHandling": {
+      "priority": "Fuel",
+      "form": "unitised"
     }
   },
   {
@@ -732,6 +800,10 @@
       "densityKgPerM3": "Approved",
       "storageBuildingIds": "Approved",
       "stockpileShape": "Not Reviewed"
+    },
+    "mobileCargoHandling": {
+      "priority": "Ore",
+      "form": "unitised"
     }
   },
   {
@@ -767,6 +839,10 @@
       "densityKgPerM3": "Not Reviewed",
       "storageBuildingIds": "Approved",
       "stockpileShape": "Not Reviewed"
+    },
+    "mobileCargoHandling": {
+      "priority": "Ore",
+      "form": "unsupported"
     }
   },
   {
@@ -809,6 +885,10 @@
       "densityKgPerM3": "Approved",
       "storageBuildingIds": "Approved",
       "stockpileShape": "Approved"
+    },
+    "mobileCargoHandling": {
+      "priority": "Build",
+      "form": "unitised"
     }
   },
   {
@@ -849,6 +929,10 @@
       "densityKgPerM3": "Not Reviewed",
       "storageBuildingIds": "Approved",
       "stockpileShape": "Not Reviewed"
+    },
+    "mobileCargoHandling": {
+      "priority": "Fuel",
+      "form": "unsupported"
     }
   },
   {
@@ -884,6 +968,10 @@
       "densityKgPerM3": "Not Reviewed",
       "storageBuildingIds": "Approved",
       "stockpileShape": "Not Reviewed"
+    },
+    "mobileCargoHandling": {
+      "priority": "Build",
+      "form": "unsupported"
     }
   },
   {
@@ -923,6 +1011,10 @@
       "densityKgPerM3": "Not Reviewed",
       "storageBuildingIds": "Approved",
       "stockpileShape": "Not Reviewed"
+    },
+    "mobileCargoHandling": {
+      "priority": "Fuel",
+      "form": "unsupported"
     }
   },
   {
@@ -967,7 +1059,11 @@
       "stockpileShape": "Approved",
       "baseReferencePriceCCPerUnit": "Approved"
     },
-    "baseReferencePriceCCPerUnit": 1
+    "baseReferencePriceCCPerUnit": 1,
+    "mobileCargoHandling": {
+      "priority": "Build",
+      "form": "loose-bulk"
+    }
   },
   {
     "id": "named-substance-high-temperature-nickel-alloy",
@@ -1006,6 +1102,10 @@
       "densityKgPerM3": "Approved",
       "storageBuildingIds": "Approved",
       "stockpileShape": "Not Reviewed"
+    },
+    "mobileCargoHandling": {
+      "priority": "Build",
+      "form": "unitised"
     }
   },
   {
@@ -1046,6 +1146,10 @@
       "densityKgPerM3": "Approved",
       "storageBuildingIds": "Approved",
       "stockpileShape": "Not Reviewed"
+    },
+    "mobileCargoHandling": {
+      "priority": "Ore",
+      "form": "unitised"
     }
   },
   {
@@ -1083,6 +1187,10 @@
       "densityKgPerM3": "Not Reviewed",
       "storageBuildingIds": "Approved",
       "stockpileShape": "Not Reviewed"
+    },
+    "mobileCargoHandling": {
+      "priority": "Ore",
+      "form": "unsupported"
     }
   },
   {
@@ -1123,6 +1231,10 @@
       "densityKgPerM3": "Approved",
       "storageBuildingIds": "Approved",
       "stockpileShape": "Not Reviewed"
+    },
+    "mobileCargoHandling": {
+      "priority": "Ore",
+      "form": "unitised"
     }
   },
   {
@@ -1165,6 +1277,10 @@
       "densityKgPerM3": "Approved",
       "storageBuildingIds": "Approved",
       "stockpileShape": "Not Reviewed"
+    },
+    "mobileCargoHandling": {
+      "priority": "Ore",
+      "form": "unitised"
     }
   },
   {
@@ -1205,6 +1321,10 @@
       "densityKgPerM3": "Approved",
       "storageBuildingIds": "Approved",
       "stockpileShape": "Not Reviewed"
+    },
+    "mobileCargoHandling": {
+      "priority": "Build",
+      "form": "unitised"
     }
   },
   {
@@ -1240,6 +1360,10 @@
       "densityKgPerM3": "Not Reviewed",
       "storageBuildingIds": "Approved",
       "stockpileShape": "Not Reviewed"
+    },
+    "mobileCargoHandling": {
+      "priority": "Ore",
+      "form": "unsupported"
     }
   },
   {
@@ -1280,6 +1404,10 @@
       "densityKgPerM3": "Approved",
       "storageBuildingIds": "Approved",
       "stockpileShape": "Not Reviewed"
+    },
+    "mobileCargoHandling": {
+      "priority": "Ore",
+      "form": "unitised"
     }
   },
   {
@@ -1320,6 +1448,10 @@
       "densityKgPerM3": "Approved",
       "storageBuildingIds": "Approved",
       "stockpileShape": "Not Reviewed"
+    },
+    "mobileCargoHandling": {
+      "priority": "Food",
+      "form": "unitised"
     }
   },
   {
@@ -1361,6 +1493,10 @@
       "densityKgPerM3": "Approved",
       "storageBuildingIds": "Approved",
       "stockpileShape": "Not Reviewed"
+    },
+    "mobileCargoHandling": {
+      "priority": "Build",
+      "form": "unitised"
     }
   },
   {
@@ -1402,6 +1538,10 @@
       "densityKgPerM3": "Approved",
       "storageBuildingIds": "Approved",
       "stockpileShape": "Not Reviewed"
+    },
+    "mobileCargoHandling": {
+      "priority": "Ore",
+      "form": "unitised"
     }
   },
   {
@@ -1443,6 +1583,10 @@
       "densityKgPerM3": "Approved",
       "storageBuildingIds": "Approved",
       "stockpileShape": "Not Reviewed"
+    },
+    "mobileCargoHandling": {
+      "priority": "Build",
+      "form": "unitised"
     }
   },
   {
@@ -1480,6 +1624,10 @@
       "densityKgPerM3": "Not Reviewed",
       "storageBuildingIds": "Approved",
       "stockpileShape": "Not Reviewed"
+    },
+    "mobileCargoHandling": {
+      "priority": "Fuel",
+      "form": "unsupported"
     }
   },
   {
@@ -1519,6 +1667,10 @@
       "densityKgPerM3": "Not Reviewed",
       "storageBuildingIds": "Approved",
       "stockpileShape": "Not Reviewed"
+    },
+    "mobileCargoHandling": {
+      "priority": "Fuel",
+      "form": "unsupported"
     }
   },
   {
@@ -1559,6 +1711,10 @@
       "densityKgPerM3": "Not Reviewed",
       "storageBuildingIds": "Approved",
       "stockpileShape": "Not Reviewed"
+    },
+    "mobileCargoHandling": {
+      "priority": "Fuel",
+      "form": "unsupported"
     }
   },
   {
@@ -1600,6 +1756,10 @@
       "densityKgPerM3": "Approved",
       "storageBuildingIds": "Approved",
       "stockpileShape": "Not Reviewed"
+    },
+    "mobileCargoHandling": {
+      "priority": "Build",
+      "form": "unitised"
     }
   },
   {
@@ -1641,6 +1801,10 @@
       "densityKgPerM3": "Approved",
       "storageBuildingIds": "Approved",
       "stockpileShape": "Not Reviewed"
+    },
+    "mobileCargoHandling": {
+      "priority": "Build",
+      "form": "unitised"
     }
   },
   {
@@ -1680,6 +1844,10 @@
       "densityKgPerM3": "Approved",
       "storageBuildingIds": "Approved",
       "stockpileShape": "Not Reviewed"
+    },
+    "mobileCargoHandling": {
+      "priority": "Ore",
+      "form": "unitised"
     }
   },
   {
@@ -1720,6 +1888,10 @@
       "densityKgPerM3": "Approved",
       "storageBuildingIds": "Approved",
       "stockpileShape": "Not Reviewed"
+    },
+    "mobileCargoHandling": {
+      "priority": "Build",
+      "form": "unitised"
     }
   },
   {
@@ -1760,6 +1932,10 @@
       "densityKgPerM3": "Approved",
       "storageBuildingIds": "Approved",
       "stockpileShape": "Not Reviewed"
+    },
+    "mobileCargoHandling": {
+      "priority": "Build",
+      "form": "unitised"
     }
   },
   {
@@ -1800,6 +1976,10 @@
       "densityKgPerM3": "Approved",
       "storageBuildingIds": "Approved",
       "stockpileShape": "Not Reviewed"
+    },
+    "mobileCargoHandling": {
+      "priority": "Build",
+      "form": "unitised"
     }
   },
   {
@@ -1839,6 +2019,10 @@
       "densityKgPerM3": "Approved",
       "storageBuildingIds": "Approved",
       "stockpileShape": "Not Reviewed"
+    },
+    "mobileCargoHandling": {
+      "priority": "Ore",
+      "form": "unitised"
     }
   },
   {
@@ -1884,7 +2068,11 @@
     "upstreamMaterialIds": [
       "named-substance-coke"
     ],
-    "upstreamInputDescription": "Iron Ore + Coke + Limestone"
+    "upstreamInputDescription": "Iron Ore + Coke + Limestone",
+    "mobileCargoHandling": {
+      "priority": "Build",
+      "form": "unitised"
+    }
   },
   {
     "id": "named-substance-refined-lead",
@@ -1924,6 +2112,10 @@
       "densityKgPerM3": "Approved",
       "storageBuildingIds": "Approved",
       "stockpileShape": "Not Reviewed"
+    },
+    "mobileCargoHandling": {
+      "priority": "Build",
+      "form": "unitised"
     }
   },
   {
@@ -1964,6 +2156,10 @@
       "densityKgPerM3": "Approved",
       "storageBuildingIds": "Approved",
       "stockpileShape": "Not Reviewed"
+    },
+    "mobileCargoHandling": {
+      "priority": "Build",
+      "form": "unitised"
     }
   },
   {
@@ -2003,6 +2199,10 @@
       "densityKgPerM3": "Approved",
       "storageBuildingIds": "Approved",
       "stockpileShape": "Not Reviewed"
+    },
+    "mobileCargoHandling": {
+      "priority": "Ore",
+      "form": "unitised"
     }
   },
   {
@@ -2042,6 +2242,10 @@
       "densityKgPerM3": "Approved",
       "storageBuildingIds": "Approved",
       "stockpileShape": "Not Reviewed"
+    },
+    "mobileCargoHandling": {
+      "priority": "Ore",
+      "form": "unitised"
     }
   },
   {
@@ -2081,6 +2285,10 @@
       "densityKgPerM3": "Approved",
       "storageBuildingIds": "Approved",
       "stockpileShape": "Not Reviewed"
+    },
+    "mobileCargoHandling": {
+      "priority": "Ore",
+      "form": "unitised"
     }
   },
   {
@@ -2121,6 +2329,10 @@
       "densityKgPerM3": "Approved",
       "storageBuildingIds": "Approved",
       "stockpileShape": "Not Reviewed"
+    },
+    "mobileCargoHandling": {
+      "priority": "Build",
+      "form": "unitised"
     }
   },
   {
@@ -2161,6 +2373,10 @@
       "densityKgPerM3": "Approved",
       "storageBuildingIds": "Approved",
       "stockpileShape": "Not Reviewed"
+    },
+    "mobileCargoHandling": {
+      "priority": "Build",
+      "form": "unitised"
     }
   },
   {
@@ -2201,6 +2417,10 @@
       "densityKgPerM3": "Approved",
       "storageBuildingIds": "Approved",
       "stockpileShape": "Not Reviewed"
+    },
+    "mobileCargoHandling": {
+      "priority": "Build",
+      "form": "unitised"
     }
   },
   {
@@ -2241,6 +2461,10 @@
       "densityKgPerM3": "Approved",
       "storageBuildingIds": "Approved",
       "stockpileShape": "Not Reviewed"
+    },
+    "mobileCargoHandling": {
+      "priority": "Build",
+      "form": "unitised"
     }
   },
   {
@@ -2285,7 +2509,11 @@
       "stockpileShape": "Approved",
       "baseReferencePriceCCPerUnit": "Approved"
     },
-    "baseReferencePriceCCPerUnit": 1.5
+    "baseReferencePriceCCPerUnit": 1.5,
+    "mobileCargoHandling": {
+      "priority": "Build",
+      "form": "unitised"
+    }
   },
   {
     "id": "named-substance-spent-nuclear-fuel",
@@ -2324,6 +2552,10 @@
       "densityKgPerM3": "Not Reviewed",
       "storageBuildingIds": "Approved",
       "stockpileShape": "Not Reviewed"
+    },
+    "mobileCargoHandling": {
+      "priority": "Ore",
+      "form": "unsupported"
     }
   },
   {
@@ -2363,6 +2595,10 @@
       "densityKgPerM3": "Approved",
       "storageBuildingIds": "Approved",
       "stockpileShape": "Not Reviewed"
+    },
+    "mobileCargoHandling": {
+      "priority": "Build",
+      "form": "unitised"
     }
   },
   {
@@ -2408,7 +2644,11 @@
     "upstreamMaterialIds": [
       "named-substance-refined-iron",
       "named-substance-coke"
-    ]
+    ],
+    "mobileCargoHandling": {
+      "priority": "Build",
+      "form": "unitised"
+    }
   },
   {
     "id": "named-substance-sulfuric-acid",
@@ -2446,6 +2686,10 @@
       "densityKgPerM3": "Not Reviewed",
       "storageBuildingIds": "Approved",
       "stockpileShape": "Not Reviewed"
+    },
+    "mobileCargoHandling": {
+      "priority": "Ore",
+      "form": "unsupported"
     }
   },
   {
@@ -2485,6 +2729,10 @@
       "densityKgPerM3": "Approved",
       "storageBuildingIds": "Approved",
       "stockpileShape": "Not Reviewed"
+    },
+    "mobileCargoHandling": {
+      "priority": "Build",
+      "form": "unitised"
     }
   },
   {
@@ -2527,6 +2775,10 @@
       "densityKgPerM3": "Approved",
       "storageBuildingIds": "Approved",
       "stockpileShape": "Approved"
+    },
+    "mobileCargoHandling": {
+      "priority": "Build",
+      "form": "unitised"
     }
   },
   {
@@ -2566,6 +2818,10 @@
       "densityKgPerM3": "Not Reviewed",
       "storageBuildingIds": "Approved",
       "stockpileShape": "Not Reviewed"
+    },
+    "mobileCargoHandling": {
+      "priority": "Ore",
+      "form": "unsupported"
     }
   },
   {
@@ -2608,6 +2864,10 @@
       "densityKgPerM3": "Approved",
       "storageBuildingIds": "Approved",
       "stockpileShape": "Approved"
+    },
+    "mobileCargoHandling": {
+      "priority": "Fuel",
+      "form": "loose-bulk"
     }
   },
   {
@@ -2649,6 +2909,10 @@
       "densityKgPerM3": "Approved",
       "storageBuildingIds": "Approved",
       "stockpileShape": "Not Reviewed"
+    },
+    "mobileCargoHandling": {
+      "priority": "Build",
+      "form": "unitised"
     }
   }
 ]

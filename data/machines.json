@@ -198,7 +198,11 @@
       "excludesNonOperationalCapability": true,
       "approval": "Approved"
     },
-    "storageVolumeM3": null
+    "storageVolumeM3": null,
+    "mobileCargoHandling": {
+      "priority": "Build",
+      "form": "indivisible"
+    }
   },
   {
     "id": "machine-ship-scanner",
@@ -373,7 +377,11 @@
       "excludesNonOperationalCapability": true,
       "approval": "Approved"
     },
-    "storageVolumeM3": 3
+    "storageVolumeM3": 3,
+    "mobileCargoHandling": {
+      "priority": "Build",
+      "form": "indivisible"
+    }
   },
   {
     "id": "machine-substance-analyser",
@@ -589,7 +597,11 @@
       "basis": "AI-calibrated initial Mobile game balance authorised by user 22 Nov 2026; future player review/tuning allowed; not a certified engineering specification",
       "scope": "mine-and-connected-power"
     },
-    "storageVolumeM3": 1.5
+    "storageVolumeM3": 1.5,
+    "mobileCargoHandling": {
+      "priority": "Build",
+      "form": "indivisible"
+    }
   },
   {
     "id": "machine-ship-reactor",
@@ -819,7 +831,11 @@
       "excludesNonOperationalCapability": true,
       "approval": "Approved"
     },
-    "storageVolumeM3": null
+    "storageVolumeM3": null,
+    "mobileCargoHandling": {
+      "priority": "Build",
+      "form": "indivisible"
+    }
   },
   {
     "id": "machine-ship-life-support",
@@ -1006,7 +1022,11 @@
       "excludesNonOperationalCapability": true,
       "approval": "Approved"
     },
-    "storageVolumeM3": 5
+    "storageVolumeM3": 5,
+    "mobileCargoHandling": {
+      "priority": "Build",
+      "form": "indivisible"
+    }
   },
   {
     "id": "machine-ship-computer",
@@ -1160,7 +1180,11 @@
       "excludesNonOperationalCapability": true,
       "approval": "Approved"
     },
-    "storageVolumeM3": 2
+    "storageVolumeM3": 2,
+    "mobileCargoHandling": {
+      "priority": "Build",
+      "form": "indivisible"
+    }
   },
   {
     "id": "machine-ship-refinery-unit",
@@ -1389,7 +1413,11 @@
       "excludesNonOperationalCapability": true,
       "approval": "Approved"
     },
-    "storageVolumeM3": 24
+    "storageVolumeM3": 24,
+    "mobileCargoHandling": {
+      "priority": "Build",
+      "form": "indivisible"
+    }
   },
   {
     "id": "machine-drill-machine",
@@ -1618,7 +1646,11 @@
       "basis": "Explicit user approval 26 November 2026, MineIT-Android #571/#572 A01–A10; initial gameplay balance, not certified engineering.",
       "scope": "quarry"
     },
-    "storageVolumeM3": 18
+    "storageVolumeM3": 18,
+    "mobileCargoHandling": {
+      "priority": "Build",
+      "form": "indivisible"
+    }
   },
   {
     "id": "machine-conveyor-machine",
@@ -1809,7 +1841,11 @@
       "basis": "AI-calibrated initial Mobile game balance authorised by user 22 Nov 2026; future player review/tuning allowed; not a certified engineering specification",
       "scope": "mine-and-connected-power"
     },
-    "storageVolumeM3": 20
+    "storageVolumeM3": 20,
+    "mobileCargoHandling": {
+      "priority": "Build",
+      "form": "indivisible"
+    }
   },
   {
     "id": "machine-mine-ventilation",
@@ -1987,7 +2023,11 @@
       "basis": "AI-calibrated initial Mobile game balance authorised by user 22 Nov 2026; future player review/tuning allowed; not a certified engineering specification",
       "scope": "mine-and-connected-power"
     },
-    "storageVolumeM3": 8
+    "storageVolumeM3": 8,
+    "mobileCargoHandling": {
+      "priority": "Build",
+      "form": "indivisible"
+    }
   },
   {
     "id": "machine-crusher-machine",
@@ -2191,6 +2231,10 @@
       "approval": "Approved",
       "scope": "refinery",
       "basis": "User approval, 28 November 2026: MineIT-Android #611 N01–N10 / MineIT-Universe #46. Initial gameplay balance; not a certified engineering or factory BOM."
+    },
+    "mobileCargoHandling": {
+      "priority": "Build",
+      "form": "indivisible"
     }
   },
   {
@@ -2417,6 +2461,10 @@
       "approval": "Approved",
       "scope": "refinery",
       "basis": "User approval, 28 November 2026: MineIT-Android #611 N01–N10 / MineIT-Universe #46. Initial gameplay balance; not a certified engineering or factory BOM."
+    },
+    "mobileCargoHandling": {
+      "priority": "Build",
+      "form": "indivisible"
     }
   },
   {
@@ -2607,7 +2655,11 @@
       "basis": "AI-calibrated initial Mobile game balance authorised by user 22 Nov 2026; future player review/tuning allowed; not a certified engineering specification",
       "scope": "mine-and-connected-power"
     },
-    "storageVolumeM3": 5
+    "storageVolumeM3": 5,
+    "mobileCargoHandling": {
+      "priority": "Build",
+      "form": "indivisible"
+    }
   },
   {
     "id": "machine-wind-generator",
@@ -2798,7 +2850,11 @@
       "basis": "AI-calibrated initial Mobile game balance authorised by user 22 Nov 2026; future player review/tuning allowed; not a certified engineering specification",
       "scope": "mine-and-connected-power"
     },
-    "storageVolumeM3": 30
+    "storageVolumeM3": 30,
+    "mobileCargoHandling": {
+      "priority": "Build",
+      "form": "indivisible"
+    }
   },
   {
     "id": "machine-water-wheel-generator",
@@ -2985,7 +3041,11 @@
       "basis": "AI-calibrated initial Mobile game balance authorised by user 22 Nov 2026; future player review/tuning allowed; not a certified engineering specification",
       "scope": "mine-and-connected-power"
     },
-    "storageVolumeM3": 32
+    "storageVolumeM3": 32,
+    "mobileCargoHandling": {
+      "priority": "Build",
+      "form": "indivisible"
+    }
   },
   {
     "id": "machine-thermoelectric-trickler",
@@ -3197,7 +3257,11 @@
       "basis": "AI-calibrated initial Mobile game balance authorised by user 22 Nov 2026; future player review/tuning allowed; not a certified engineering specification",
       "scope": "mine-and-connected-power"
     },
-    "storageVolumeM3": 4
+    "storageVolumeM3": 4,
+    "mobileCargoHandling": {
+      "priority": "Build",
+      "form": "indivisible"
+    }
   },
   {
     "id": "machine-solar-thermal-generator",
@@ -3431,7 +3495,11 @@
       "basis": "AI-calibrated initial Mobile game balance authorised by user 22 Nov 2026; future player review/tuning allowed; not a certified engineering specification",
       "scope": "mine-and-connected-power"
     },
-    "storageVolumeM3": 50
+    "storageVolumeM3": 50,
+    "mobileCargoHandling": {
+      "priority": "Build",
+      "form": "indivisible"
+    }
   },
   {
     "id": "machine-power-distribution-system",
@@ -3603,7 +3671,11 @@
       "basis": "AI-calibrated initial Mobile game balance authorised by user 22 Nov 2026; future player review/tuning allowed; not a certified engineering specification",
       "scope": "mine-and-connected-power"
     },
-    "storageVolumeM3": 12
+    "storageVolumeM3": 12,
+    "mobileCargoHandling": {
+      "priority": "Build",
+      "form": "indivisible"
+    }
   },
   {
     "id": "machine-life-support-machine",
@@ -3777,7 +3849,11 @@
       "excludesNonOperationalCapability": true,
       "approval": "Approved"
     },
-    "storageVolumeM3": 6
+    "storageVolumeM3": 6,
+    "mobileCargoHandling": {
+      "priority": "Build",
+      "form": "indivisible"
+    }
   },
   {
     "id": "machine-climate-control-machine",
@@ -3965,7 +4041,11 @@
       "excludesNonOperationalCapability": true,
       "approval": "Approved"
     },
-    "storageVolumeM3": 10
+    "storageVolumeM3": 10,
+    "mobileCargoHandling": {
+      "priority": "Build",
+      "form": "indivisible"
+    }
   },
   {
     "id": "machine-irrigation-system",
@@ -4144,7 +4224,11 @@
       "excludesNonOperationalCapability": true,
       "approval": "Approved"
     },
-    "storageVolumeM3": 12
+    "storageVolumeM3": 12,
+    "mobileCargoHandling": {
+      "priority": "Build",
+      "form": "indivisible"
+    }
   },
   {
     "id": "machine-growth-management-system",
@@ -4323,7 +4407,11 @@
       "excludesNonOperationalCapability": true,
       "approval": "Approved"
     },
-    "storageVolumeM3": 5
+    "storageVolumeM3": 5,
+    "mobileCargoHandling": {
+      "priority": "Build",
+      "form": "indivisible"
+    }
   },
   {
     "id": "machine-pump-machine",
@@ -4519,7 +4607,11 @@
       "basis": "AI-calibrated initial Mobile game balance authorised by user 22 Nov 2026; future player review/tuning allowed; not a certified engineering specification",
       "scope": "mine-and-connected-power"
     },
-    "storageVolumeM3": 12
+    "storageVolumeM3": 12,
+    "mobileCargoHandling": {
+      "priority": "Build",
+      "form": "indivisible"
+    }
   },
   {
     "id": "machine-filtration-machine",
@@ -4724,7 +4816,11 @@
       "basis": "AI-calibrated initial Mobile game balance authorised by user 22 Nov 2026; future player review/tuning allowed; not a certified engineering specification",
       "scope": "mine-and-connected-power"
     },
-    "storageVolumeM3": 10
+    "storageVolumeM3": 10,
+    "mobileCargoHandling": {
+      "priority": "Build",
+      "form": "indivisible"
+    }
   },
   {
     "id": "machine-research-computer",
@@ -4897,7 +4993,11 @@
       "excludesNonOperationalCapability": true,
       "approval": "Approved"
     },
-    "storageVolumeM3": 4
+    "storageVolumeM3": 4,
+    "mobileCargoHandling": {
+      "priority": "Build",
+      "form": "indivisible"
+    }
   },
   {
     "id": "machine-fabrication-machine",
@@ -5082,7 +5182,11 @@
       "excludesNonOperationalCapability": true,
       "approval": "Approved"
     },
-    "storageVolumeM3": 22
+    "storageVolumeM3": 22,
+    "mobileCargoHandling": {
+      "priority": "Build",
+      "form": "indivisible"
+    }
   },
   {
     "id": "machine-assembly-crane",
@@ -5317,6 +5421,10 @@
       "approval": "Approved",
       "scope": "colony-logistics",
       "basis": "User approval, 30 November 2026: MineIT-Android #691 N02–N05; Universe #50/#51."
+    },
+    "mobileCargoHandling": {
+      "priority": "Build",
+      "form": "indivisible"
     }
   },
   {
@@ -5504,7 +5612,11 @@
       "excludesNonOperationalCapability": true,
       "approval": "Approved"
     },
-    "storageVolumeM3": 8
+    "storageVolumeM3": 8,
+    "mobileCargoHandling": {
+      "priority": "Build",
+      "form": "indivisible"
+    }
   },
   {
     "id": "machine-crude-steam-piston-generator",
@@ -5728,7 +5840,11 @@
       "basis": "AI-calibrated initial Mobile game balance authorised by user 22 Nov 2026; future player review/tuning allowed; not a certified engineering specification",
       "scope": "mine-and-connected-power"
     },
-    "storageVolumeM3": 32
+    "storageVolumeM3": 32,
+    "mobileCargoHandling": {
+      "priority": "Build",
+      "form": "indivisible"
+    }
   },
   {
     "id": "machine-crude-combustion-generator",
@@ -5942,7 +6058,11 @@
       "basis": "AI-calibrated initial Mobile game balance authorised by user 22 Nov 2026; future player review/tuning allowed; not a certified engineering specification",
       "scope": "mine-and-connected-power"
     },
-    "storageVolumeM3": 24
+    "storageVolumeM3": 24,
+    "mobileCargoHandling": {
+      "priority": "Build",
+      "form": "indivisible"
+    }
   },
   {
     "id": "machine-livestock-handling-system",
@@ -6126,7 +6246,11 @@
       "excludesNonOperationalCapability": true,
       "approval": "Approved"
     },
-    "storageVolumeM3": 15
+    "storageVolumeM3": 15,
+    "mobileCargoHandling": {
+      "priority": "Build",
+      "form": "indivisible"
+    }
   },
   {
     "id": "machine-colony-operations-computer",
@@ -6281,7 +6405,11 @@
       "excludesNonOperationalCapability": true,
       "approval": "Approved"
     },
-    "storageVolumeM3": 4
+    "storageVolumeM3": 4,
+    "mobileCargoHandling": {
+      "priority": "Build",
+      "form": "indivisible"
+    }
   },
   {
     "id": "machine-bulk-stacker",
@@ -6511,6 +6639,10 @@
       "approval": "Approved",
       "scope": "colony-logistics",
       "basis": "User approval, 30 November 2026: MineIT-Android #691 N02–N05; Universe #50/#51."
+    },
+    "mobileCargoHandling": {
+      "priority": "Build",
+      "form": "indivisible"
     }
   },
   {
@@ -6746,6 +6878,10 @@
       "approval": "Approved",
       "scope": "physical-storage",
       "basis": "Delegated continuation of approved physical storage work; initial game reference only, not qualified manufacturing or active handling."
+    },
+    "mobileCargoHandling": {
+      "priority": "Build",
+      "form": "indivisible"
     }
   },
   {
@@ -6892,7 +7028,11 @@
       "excludesNonOperationalCapability": true,
       "approval": "Approved"
     },
-    "storageVolumeM3": 0.12
+    "storageVolumeM3": 0.12,
+    "mobileCargoHandling": {
+      "priority": "Build",
+      "form": "indivisible"
+    }
   },
   {
     "id": "machine-rare-earth-permanent-magnet-motor",
@@ -7043,7 +7183,11 @@
       "excludesNonOperationalCapability": true,
       "approval": "Approved"
     },
-    "storageVolumeM3": null
+    "storageVolumeM3": null,
+    "mobileCargoHandling": {
+      "priority": "Build",
+      "form": "indivisible"
+    }
   },
   {
     "id": "machine-vector-exchange-drive",
@@ -7193,7 +7337,11 @@
       "excludesNonOperationalCapability": true,
       "approval": "Approved"
     },
-    "storageVolumeM3": null
+    "storageVolumeM3": null,
+    "mobileCargoHandling": {
+      "priority": "Build",
+      "form": "indivisible"
+    }
   },
   {
     "id": "machine-personal-recreation-terminal",
@@ -7321,7 +7469,11 @@
       "excludesNonOperationalCapability": true,
       "approval": "Approved"
     },
-    "storageVolumeM3": 0.12
+    "storageVolumeM3": 0.12,
+    "mobileCargoHandling": {
+      "priority": "Build",
+      "form": "indivisible"
+    }
   },
   {
     "id": "machine-communal-fitness-leisure-system",
@@ -7478,7 +7630,11 @@
       "excludesNonOperationalCapability": true,
       "approval": "Approved"
     },
-    "storageVolumeM3": 2
+    "storageVolumeM3": 2,
+    "mobileCargoHandling": {
+      "priority": "Build",
+      "form": "indivisible"
+    }
   },
   {
     "id": "machine-advanced-entertainment-system",
@@ -7648,7 +7804,11 @@
       "excludesNonOperationalCapability": true,
       "approval": "Approved"
     },
-    "storageVolumeM3": 2
+    "storageVolumeM3": 2,
+    "mobileCargoHandling": {
+      "priority": "Build",
+      "form": "indivisible"
+    }
   },
   {
     "id": "machine-immersive-recreation-suite",
@@ -7850,7 +8010,11 @@
       "excludesNonOperationalCapability": true,
       "approval": "Approved"
     },
-    "storageVolumeM3": 5
+    "storageVolumeM3": 5,
+    "mobileCargoHandling": {
+      "priority": "Build",
+      "form": "indivisible"
+    }
   },
   {
     "id": "machine-integrated-wellness-leisure-system",
@@ -8071,7 +8235,11 @@
       "excludesNonOperationalCapability": true,
       "approval": "Approved"
     },
-    "storageVolumeM3": 12
+    "storageVolumeM3": 12,
+    "mobileCargoHandling": {
+      "priority": "Build",
+      "form": "indivisible"
+    }
   },
   {
     "entityType": "Machine",
@@ -8336,7 +8504,11 @@
       "basis": "AI-calibrated initial Mobile game balance authorised by user 22 Nov 2026; future player review/tuning allowed; not a certified engineering specification",
       "scope": "mine-and-connected-power"
     },
-    "storageVolumeM3": 30
+    "storageVolumeM3": 30,
+    "mobileCargoHandling": {
+      "priority": "Build",
+      "form": "indivisible"
+    }
   },
   {
     "entityType": "Machine",
@@ -8522,7 +8694,11 @@
       "conditionModel": "Approved",
       "storageVolumeM3": "Not Reviewed"
     },
-    "storageVolumeM3": null
+    "storageVolumeM3": null,
+    "mobileCargoHandling": {
+      "priority": "Build",
+      "form": "indivisible"
+    }
   },
   {
     "entityType": "Machine",
@@ -8685,7 +8861,11 @@
       "conditionModel": "Approved",
       "storageVolumeM3": "Not Reviewed"
     },
-    "storageVolumeM3": null
+    "storageVolumeM3": null,
+    "mobileCargoHandling": {
+      "priority": "Build",
+      "form": "indivisible"
+    }
   },
   {
     "id": "machine-haulage-truck",
@@ -8770,7 +8950,11 @@
       "excludesNonOperationalCapability": true,
       "approval": "Approved"
     },
-    "storageVolumeM3": null
+    "storageVolumeM3": null,
+    "mobileCargoHandling": {
+      "priority": "Build",
+      "form": "indivisible"
+    }
   },
   {
     "id": "machine-furnace-machine",
@@ -8952,6 +9136,10 @@
       "approval": "Approved",
       "scope": "refinery",
       "basis": "User approval, 28 November 2026: MineIT-Android #611 N01–N10 / MineIT-Universe #46. Initial gameplay balance; not a certified engineering or factory BOM."
+    },
+    "mobileCargoHandling": {
+      "priority": "Build",
+      "form": "indivisible"
     }
   },
   {
@@ -9131,6 +9319,10 @@
       "approval": "Approved",
       "scope": "refinery",
       "basis": "User approval, 28 November 2026: MineIT-Android #611 N01–N10 / MineIT-Universe #46. Initial gameplay balance; not a certified engineering or factory BOM."
+    },
+    "mobileCargoHandling": {
+      "priority": "Build",
+      "form": "indivisible"
     }
   }
 ]

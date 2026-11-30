@@ -115,7 +115,11 @@
       "approval": "Approved",
       "basis": "Existing reference quote/mass accepted as initial Mobile baseline 22 Nov 2026; later tuning permitted"
     },
-    "storageVolumeM3": 0.06
+    "storageVolumeM3": 0.06,
+    "mobileCargoHandling": {
+      "priority": "Build",
+      "form": "unitised"
+    }
   },
   {
     "id": "part-power-electronics",
@@ -278,7 +282,11 @@
       "approval": "Approved",
       "basis": "Existing reference quote/mass accepted as initial Mobile baseline 22 Nov 2026; later tuning permitted"
     },
-    "storageVolumeM3": 0.025
+    "storageVolumeM3": 0.025,
+    "mobileCargoHandling": {
+      "priority": "Build",
+      "form": "unitised"
+    }
   },
   {
     "id": "part-mechanical-parts",
@@ -418,7 +426,11 @@
       "approval": "Approved",
       "basis": "Existing reference quote/mass accepted as initial Mobile baseline 22 Nov 2026; later tuning permitted"
     },
-    "storageVolumeM3": 0.05
+    "storageVolumeM3": 0.05,
+    "mobileCargoHandling": {
+      "priority": "Build",
+      "form": "unitised"
+    }
   },
   {
     "id": "part-control-and-sensor-parts",
@@ -577,7 +589,11 @@
       "approval": "Approved",
       "basis": "Existing reference quote/mass accepted as initial Mobile baseline 22 Nov 2026; later tuning permitted"
     },
-    "storageVolumeM3": 0.01
+    "storageVolumeM3": 0.01,
+    "mobileCargoHandling": {
+      "priority": "Build",
+      "form": "unitised"
+    }
   },
   {
     "id": "part-structural-components",
@@ -721,7 +737,11 @@
       "approval": "Approved",
       "basis": "Existing reference quote/mass accepted as initial Mobile baseline 22 Nov 2026; later tuning permitted"
     },
-    "storageVolumeM3": 0.15
+    "storageVolumeM3": 0.15,
+    "mobileCargoHandling": {
+      "priority": "Build",
+      "form": "unitised"
+    }
   },
   {
     "id": "part-hydraulic-parts",
@@ -846,7 +866,11 @@
       "approval": "Approved",
       "basis": "Existing reference quote/mass accepted as initial Mobile baseline 22 Nov 2026; later tuning permitted"
     },
-    "storageVolumeM3": 0.08
+    "storageVolumeM3": 0.08,
+    "mobileCargoHandling": {
+      "priority": "Build",
+      "form": "unitised"
+    }
   },
   {
     "id": "part-extraction-parts",
@@ -955,7 +979,11 @@
       "approval": "Approved",
       "basis": "Existing reference quote/mass accepted as initial Mobile baseline 22 Nov 2026; later tuning permitted"
     },
-    "storageVolumeM3": 0.025
+    "storageVolumeM3": 0.025,
+    "mobileCargoHandling": {
+      "priority": "Build",
+      "form": "unitised"
+    }
   },
   {
     "id": "part-processing-parts",
@@ -1072,7 +1100,11 @@
       "approval": "Approved",
       "basis": "Existing reference quote/mass accepted as initial Mobile baseline 22 Nov 2026; later tuning permitted"
     },
-    "storageVolumeM3": 0.07
+    "storageVolumeM3": 0.07,
+    "mobileCargoHandling": {
+      "priority": "Build",
+      "form": "unitised"
+    }
   },
   {
     "id": "part-computing-parts",
@@ -1205,7 +1237,11 @@
       "approval": "Approved",
       "basis": "Existing reference quote/mass accepted as initial Mobile baseline 22 Nov 2026; later tuning permitted"
     },
-    "storageVolumeM3": 0.02
+    "storageVolumeM3": 0.02,
+    "mobileCargoHandling": {
+      "priority": "Build",
+      "form": "unitised"
+    }
   },
   {
     "id": "part-fluid-handling-parts",
@@ -1340,7 +1376,11 @@
       "approval": "Approved",
       "basis": "Existing reference quote/mass accepted as initial Mobile baseline 22 Nov 2026; later tuning permitted"
     },
-    "storageVolumeM3": 0.07
+    "storageVolumeM3": 0.07,
+    "mobileCargoHandling": {
+      "priority": "Build",
+      "form": "unitised"
+    }
   },
   {
     "id": "part-bulk-handling-parts",
@@ -1455,7 +1495,11 @@
       "approval": "Approved",
       "basis": "Existing reference quote/mass accepted as initial Mobile baseline 22 Nov 2026; later tuning permitted"
     },
-    "storageVolumeM3": 0.12
+    "storageVolumeM3": 0.12,
+    "mobileCargoHandling": {
+      "priority": "Build",
+      "form": "unitised"
+    }
   },
   {
     "id": "part-lead-acid-battery-module",
@@ -1575,7 +1619,11 @@
       "approval": "Approved",
       "basis": "Existing reference quote/mass accepted as initial Mobile baseline 22 Nov 2026; later tuning permitted"
     },
-    "storageVolumeM3": 0.045
+    "storageVolumeM3": 0.045,
+    "mobileCargoHandling": {
+      "priority": "Build",
+      "form": "unitised"
+    }
   },
   {
     "id": "part-lithium-based-battery-module",
@@ -1713,7 +1761,11 @@
       "approval": "Approved",
       "notes": "Deterministic first-pass parameter for review; per-save condition and accumulated operating hours belong to the consuming game."
     },
-    "storageVolumeM3": 0.035
+    "storageVolumeM3": 0.035,
+    "mobileCargoHandling": {
+      "priority": "Build",
+      "form": "unitised"
+    }
   },
   {
     "id": "part-thermal-parts",
@@ -1842,7 +1894,11 @@
       "approval": "Approved",
       "basis": "Existing reference quote/mass accepted as initial Mobile baseline 22 Nov 2026; later tuning permitted"
     },
-    "storageVolumeM3": 0.12
+    "storageVolumeM3": 0.12,
+    "mobileCargoHandling": {
+      "priority": "Build",
+      "form": "unitised"
+    }
   },
   {
     "id": "part-optical-parts",
@@ -1966,7 +2022,11 @@
       "approval": "Approved",
       "basis": "Existing reference quote/mass accepted as initial Mobile baseline 22 Nov 2026; later tuning permitted"
     },
-    "storageVolumeM3": 0.04
+    "storageVolumeM3": 0.04,
+    "mobileCargoHandling": {
+      "priority": "Build",
+      "form": "unitised"
+    }
   },
   {
     "id": "part-forming-cutting-tooling",
@@ -2072,7 +2132,11 @@
       "approval": "Approved",
       "notes": "Deterministic first-pass parameter for review; per-save condition and accumulated operating hours belong to the consuming game."
     },
-    "storageVolumeM3": 0.025
+    "storageVolumeM3": 0.025,
+    "mobileCargoHandling": {
+      "priority": "Build",
+      "form": "unitised"
+    }
   },
   {
     "id": "part-welding-parts",
@@ -2181,7 +2245,11 @@
       "approval": "Approved",
       "notes": "Deterministic first-pass parameter for review; per-save condition and accumulated operating hours belong to the consuming game."
     },
-    "storageVolumeM3": 0.035
+    "storageVolumeM3": 0.035,
+    "mobileCargoHandling": {
+      "priority": "Build",
+      "form": "unitised"
+    }
   },
   {
     "id": "part-precast-concrete-sections",
@@ -2303,7 +2371,11 @@
       "approval": "Approved",
       "notes": "Deterministic first-pass parameter for review; per-save condition and accumulated operating hours belong to the consuming game."
     },
-    "storageVolumeM3": 0.65
+    "storageVolumeM3": 0.65,
+    "mobileCargoHandling": {
+      "priority": "Build",
+      "form": "unitised"
+    }
   },
   {
     "id": "part-nuclear-fuel-assembly",
@@ -2404,6 +2476,10 @@
       "approval": "Approved",
       "notes": "Deterministic first-pass parameter for review; per-save condition and accumulated operating hours belong to the consuming game."
     },
-    "storageVolumeM3": null
+    "storageVolumeM3": null,
+    "mobileCargoHandling": {
+      "priority": "Build",
+      "form": "unitised"
+    }
   }
 ]
