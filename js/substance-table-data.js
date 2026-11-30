@@ -108,7 +108,9 @@ export const SUBSTANCE_COLUMN_GROUPS = [
     "fields": [
       "gameId",
       "gameplayCategory",
-      "mobileKey"
+      "mobileKey",
+      "mobileCargoHandling.priority",
+      "mobileCargoHandling.form"
     ]
   },
   {

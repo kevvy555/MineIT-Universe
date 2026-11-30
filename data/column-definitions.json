@@ -1924,5 +1924,23 @@
     "requiresApproval": true,
     "approvalPolicy": "Explicit physical-storage approval; unavailable values are not approved or treated as zero.",
     "description": "Approved physical storage reference, MineIT Universe #33 / Android #580, 26 November 2026."
+  },
+  {
+    "id": "column-definition-substances-mobile-cargo-handling-priority",
+    "name": "Cargo handling priority",
+    "table": "substances",
+    "fieldKey": "mobileCargoHandling.priority",
+    "category": "Game Integration",
+    "requiresApproval": false,
+    "description": "Fixed Food > Fuel > Build > Ore priority from Android #691 N10; independent of gameplay inventory category."
+  },
+  {
+    "id": "column-definition-substances-mobile-cargo-handling-form",
+    "name": "Cargo handling form",
+    "table": "substances",
+    "fieldKey": "mobileCargoHandling.form",
+    "category": "Game Integration",
+    "requiresApproval": false,
+    "description": "Approved existing physical stock form, or unsupported where physical handling is not specified; no implicit packaging."
   }
 ]

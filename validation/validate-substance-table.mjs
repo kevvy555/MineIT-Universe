@@ -136,8 +136,8 @@ assert.deepEqual(SUBSTANCE_COLUMN_GROUPS.map(group => group.name), [
   "Sources & Provenance", "Artwork & Visuals"
 ]);
 const groupedFields = SUBSTANCE_COLUMN_GROUPS.flatMap(group => group.fields);
-assert.equal(groupedFields.length, 88, "The consolidated current column set is preserved");
-assert.equal(new Set(groupedFields).size, 88, "Every field belongs to one category");
+assert.equal(groupedFields.length, 90, "The consolidated current column set is preserved");
+assert.equal(new Set(groupedFields).size, 90, "Every field belongs to one category");
 assert.deepEqual(new Set(groupedFields), new Set(keys), "No missing or extra field definitions");
 assert.ok(SUBSTANCE_COLUMN_GROUPS.every(group => group.fields.length > 0));
 for (const group of SUBSTANCE_COLUMN_GROUPS) {
