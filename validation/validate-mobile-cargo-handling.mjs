@@ -11,7 +11,21 @@ for (const name of names) for (const row of load(name)) {
   assert.ok(['loose-bulk','unitised','indivisible','unsupported'].includes(p.form),row.id+' handling form');
   if (name==='machines') assert.deepEqual(p,{priority:'Build',form:'indivisible'});
   if (name==='parts') assert.deepEqual(p,{priority:'Build',form:'unitised'});
-  if (name==='mobile-biological-resources') assert.deepEqual(p,{priority:'Food',form:'unitised'});
+  if (name==='mobile-biological-resources') {
+    assert.deepEqual(p,{priority:'Food',form:'unitised'});
+    const densityById = {
+      'mobile-food-crops':500, 'mobile-food-edible-flora':300, 'mobile-food-herds':750,
+      'mobile-food-aquatic-food':800, 'mobile-food-fungi':250, 'mobile-food-algae':600,
+      'mobile-food-synthetic-nutrient':850
+    };
+    assert.ok(Object.hasOwn(densityById,row.id),row.id+' requires approved food density');
+    assert.equal(row.massPerUnitKg,10,row.id+' approved mass per existing gameplay unit');
+    assert.equal(row.densityKgPerM3,densityById[row.id],row.id+' approved storage density');
+    assert.deepEqual(row.storageBuildingIds,['building-warehouse']);
+    for (const key of ['massPerUnitKg','densityKgPerM3','storageBuildingIds']) {
+      assert.equal(row.fieldApprovalStatuses?.[key],'Approved',row.id+' '+key);
+    }
+  }
   if (['named-substances','mobile-resource-definitions'].includes(name) && p.form!=='unsupported') {
     assert.ok(row.storageBuildingIds?.length && row.massPerUnitKg>0 && row.densityKgPerM3>0,row.id+' requires existing physical stock definition');
     assert.equal(p.form==='loose-bulk',row.stockpileShape==='cone',row.id+' preserve approved stock form');
