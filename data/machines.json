@@ -8954,6 +8954,27 @@
     "mobileCargoHandling": {
       "priority": "Build",
       "form": "indivisible"
+    },
+    "vehicleProfile": {
+      "approval": "Approved",
+      "basis": "User approval, 30 November 2026: MineIT-Android #691 N09; Universe #50/#54.",
+      "payloadKg": 6000,
+      "cargoVolumeM3": 3,
+      "maximumLoadDimensions": null,
+      "cargoForms": [
+        "loose-bulk"
+      ],
+      "selfTipping": true,
+      "roadSpeedKph": 40,
+      "offRoadSpeedKph": 30,
+      "rangeKm": 48,
+      "drivers": 1,
+      "rechargeHours": 1,
+      "emptyMassKg": 6000,
+      "transportVolumeM3": 25,
+      "transportDimensions": null,
+      "foundingCargoUnits": 60,
+      "legacyRuntimeEvidence": "MineIT-Android develop 52ea23365800973e9d843c06138021eac9d88204, HaulageRules and HaulageOperationalCatalogue; existing empty mass/transport volume/freight, no new bulk truck price or envelope approved."
     }
   },
   {
@@ -9323,6 +9344,248 @@
     "mobileCargoHandling": {
       "priority": "Build",
       "form": "indivisible"
+    }
+  },
+  {
+    "id": "machine-general-cargo-truck",
+    "name": "General Cargo Truck",
+    "entityType": "Machine",
+    "category": "Transport",
+    "subCategory": "Wheeled Vehicle",
+    "sources": [
+      "Manufactured"
+    ],
+    "partIds": [],
+    "description": "A transferable wheeled cargo truck for compatible unitised freight and smaller industrial machines.",
+    "canonStatus": "authored-materialised",
+    "engineeringStatus": "not-reviewed",
+    "provenance": {
+      "description": "Approved Mobile vehicle transport baseline; manufacturing and fitted service parts remain unreviewed.",
+      "approvalEvidence": "User approval, 30 November 2026: MineIT-Android #691 N09; Universe #50/#54."
+    },
+    "image": {
+      "key": "assets/art/universe/machines/machine-general-cargo-truck.webp",
+      "generated": false,
+      "status": "not-generated",
+      "promptDescription": "Perfect 1:1 square MineIT Mobile machine catalogue asset on a genuinely transparent background. Polished stylized isometric 3D game art from an elevated three-quarter angle, matching the existing machine catalogue. A rugged six-wheel flatbed cargo truck with secure freight deck, cab and tie-down structures; clean pale composite panels, charcoal frame, orange safety details. Centre the complete vehicle with a strong readable silhouette. No terrain, people, readable text, logos, company marks, UI, border or watermark.",
+      "notes": "New canonical vehicle identity; catalogue image not yet generated."
+    },
+    "manufacturing": {
+      "finishedPartInputs": null,
+      "directMaterialInputs": null,
+      "nestedMachineInputs": null,
+      "assemblyHours": null,
+      "factoryHours": null,
+      "testHours": null,
+      "goodUnitYield": null,
+      "finishedMassKg": 7000,
+      "manufacturerCostCC": 144000,
+      "manufacturerQuoteCC": 180000,
+      "reviewBasis": "Approved Mobile mass and economic reference only (Android #691 N09); no qualified manufacturing recipe or service part design.",
+      "unresolvedDesignConstraints": "Propulsion engineering, installed service parts, manufacturing inputs, production yield and art remain unreviewed.",
+      "approvedPriceEvidence": "User approval, 30 November 2026: MineIT-Android #691 N09; Universe #50/#54.",
+      "approvedMassEvidence": "User approval, 30 November 2026: MineIT-Android #691 N09; Universe #50/#54."
+    },
+    "operating": {
+      "ratedCapacity": null,
+      "powerUnits": null,
+      "footprintM2": null,
+      "housingTechTier": null
+    },
+    "pendingPartCompatibility": [],
+    "fieldApprovalStatuses": {
+      "partIds": "Not Reviewed",
+      "manufacturing.finishedPartInputs": "Not Reviewed",
+      "manufacturing.directMaterialInputs": "Not Reviewed",
+      "manufacturing.nestedMachineInputs": "Not Reviewed",
+      "pendingPartCompatibility": "Not Reviewed",
+      "outputSummary": "Not Reviewed",
+      "inputSummary": "Not Reviewed",
+      "operating.ratedCapacity": "Not Reviewed",
+      "operating.powerUnits": "Not Reviewed",
+      "operating.footprintM2": "Not Reviewed",
+      "operating.housingTechTier": "Not Reviewed",
+      "manufacturing.assemblyHours": "Not Reviewed",
+      "manufacturing.factoryHours": "Not Reviewed",
+      "manufacturing.testHours": "Not Reviewed",
+      "manufacturing.goodUnitYield": "Not Reviewed",
+      "manufacturing.finishedMassKg": "Approved",
+      "manufacturing.manufacturerCostCC": "Approved",
+      "manufacturing.manufacturerQuoteCC": "Approved",
+      "servicePartRequirements": "Not Reviewed",
+      "operatingFunctions": "Approved",
+      "capabilityConfigurations": "Not Reviewed",
+      "conditionModel": "Not Reviewed",
+      "storageVolumeM3": "Approved"
+    },
+    "approval": "In Review",
+    "servicePartRequirements": [],
+    "operatingFunctions": [
+      "general-cargo-haulage"
+    ],
+    "capabilityConfigurations": [],
+    "conditionModel": {
+      "modelId": "industrial-wear-model-v1",
+      "installedPartIdentityRequired": true,
+      "machineConditionDerivation": "weighted-mean-of-worst-unit-condition-per-service-slot",
+      "criticalFailureDisables": true,
+      "excludesNonOperationalCapability": true,
+      "approval": "Approved"
+    },
+    "storageVolumeM3": 94.5,
+    "mobileCargoHandling": {
+      "priority": "Build",
+      "form": "indivisible"
+    },
+    "vehicleProfile": {
+      "approval": "Approved",
+      "basis": "User approval, 30 November 2026: MineIT-Android #691 N09; Universe #50/#54.",
+      "payloadKg": 8000,
+      "cargoVolumeM3": 30,
+      "maximumLoadDimensions": {
+        "lengthM": 6,
+        "widthM": 2.5,
+        "heightM": 2.5
+      },
+      "cargoForms": [
+        "unitised",
+        "indivisible"
+      ],
+      "selfTipping": false,
+      "roadSpeedKph": 40,
+      "offRoadSpeedKph": 30,
+      "rangeKm": 48,
+      "drivers": 1,
+      "rechargeHours": 1,
+      "emptyMassKg": 7000,
+      "transportVolumeM3": 94.5,
+      "transportDimensions": {
+        "lengthM": 9,
+        "widthM": 3,
+        "heightM": 3.5
+      },
+      "foundingCargoUnits": 70
+    }
+  },
+  {
+    "id": "machine-heavy-transporter",
+    "name": "Heavy Transporter",
+    "entityType": "Machine",
+    "category": "Transport",
+    "subCategory": "Wheeled Vehicle",
+    "sources": [
+      "Manufactured"
+    ],
+    "partIds": [],
+    "description": "A transferable heavy wheeled transporter for compatible indivisible machinery and large unitised loads.",
+    "canonStatus": "authored-materialised",
+    "engineeringStatus": "not-reviewed",
+    "provenance": {
+      "description": "Approved Mobile vehicle transport baseline; manufacturing and fitted service parts remain unreviewed.",
+      "approvalEvidence": "User approval, 30 November 2026: MineIT-Android #691 N09; Universe #50/#54."
+    },
+    "image": {
+      "key": "assets/art/universe/machines/machine-heavy-transporter.webp",
+      "generated": false,
+      "status": "not-generated",
+      "promptDescription": "Perfect 1:1 square MineIT Mobile machine catalogue asset on a genuinely transparent background. Polished stylized isometric 3D game art from an elevated three-quarter angle, matching the existing machine catalogue. A rugged multi-axle heavy equipment low-loader with long reinforced deck, compact cab and secure load restraints; clean pale composite panels, charcoal frame, orange safety details. Centre the complete vehicle with a strong readable silhouette. No terrain, people, readable text, logos, company marks, UI, border or watermark.",
+      "notes": "New canonical vehicle identity; catalogue image not yet generated."
+    },
+    "manufacturing": {
+      "finishedPartInputs": null,
+      "directMaterialInputs": null,
+      "nestedMachineInputs": null,
+      "assemblyHours": null,
+      "factoryHours": null,
+      "testHours": null,
+      "goodUnitYield": null,
+      "finishedMassKg": 18000,
+      "manufacturerCostCC": 360000,
+      "manufacturerQuoteCC": 450000,
+      "reviewBasis": "Approved Mobile mass and economic reference only (Android #691 N09); no qualified manufacturing recipe or service part design.",
+      "unresolvedDesignConstraints": "Propulsion engineering, installed service parts, manufacturing inputs, production yield and art remain unreviewed.",
+      "approvedPriceEvidence": "User approval, 30 November 2026: MineIT-Android #691 N09; Universe #50/#54.",
+      "approvedMassEvidence": "User approval, 30 November 2026: MineIT-Android #691 N09; Universe #50/#54."
+    },
+    "operating": {
+      "ratedCapacity": null,
+      "powerUnits": null,
+      "footprintM2": null,
+      "housingTechTier": null
+    },
+    "pendingPartCompatibility": [],
+    "fieldApprovalStatuses": {
+      "partIds": "Not Reviewed",
+      "manufacturing.finishedPartInputs": "Not Reviewed",
+      "manufacturing.directMaterialInputs": "Not Reviewed",
+      "manufacturing.nestedMachineInputs": "Not Reviewed",
+      "pendingPartCompatibility": "Not Reviewed",
+      "outputSummary": "Not Reviewed",
+      "inputSummary": "Not Reviewed",
+      "operating.ratedCapacity": "Not Reviewed",
+      "operating.powerUnits": "Not Reviewed",
+      "operating.footprintM2": "Not Reviewed",
+      "operating.housingTechTier": "Not Reviewed",
+      "manufacturing.assemblyHours": "Not Reviewed",
+      "manufacturing.factoryHours": "Not Reviewed",
+      "manufacturing.testHours": "Not Reviewed",
+      "manufacturing.goodUnitYield": "Not Reviewed",
+      "manufacturing.finishedMassKg": "Approved",
+      "manufacturing.manufacturerCostCC": "Approved",
+      "manufacturing.manufacturerQuoteCC": "Approved",
+      "servicePartRequirements": "Not Reviewed",
+      "operatingFunctions": "Approved",
+      "capabilityConfigurations": "Not Reviewed",
+      "conditionModel": "Not Reviewed",
+      "storageVolumeM3": "Approved"
+    },
+    "approval": "In Review",
+    "servicePartRequirements": [],
+    "operatingFunctions": [
+      "heavy-equipment-haulage"
+    ],
+    "capabilityConfigurations": [],
+    "conditionModel": {
+      "modelId": "industrial-wear-model-v1",
+      "installedPartIdentityRequired": true,
+      "machineConditionDerivation": "weighted-mean-of-worst-unit-condition-per-service-slot",
+      "criticalFailureDisables": true,
+      "excludesNonOperationalCapability": true,
+      "approval": "Approved"
+    },
+    "storageVolumeM3": 192,
+    "mobileCargoHandling": {
+      "priority": "Build",
+      "form": "indivisible"
+    },
+    "vehicleProfile": {
+      "approval": "Approved",
+      "basis": "User approval, 30 November 2026: MineIT-Android #691 N09; Universe #50/#54.",
+      "payloadKg": 30000,
+      "cargoVolumeM3": 120,
+      "maximumLoadDimensions": {
+        "lengthM": 10,
+        "widthM": 4,
+        "heightM": 3
+      },
+      "cargoForms": [
+        "unitised",
+        "indivisible"
+      ],
+      "selfTipping": false,
+      "roadSpeedKph": 25,
+      "offRoadSpeedKph": 15,
+      "rangeKm": 48,
+      "drivers": 1,
+      "rechargeHours": 1,
+      "emptyMassKg": 18000,
+      "transportVolumeM3": 192,
+      "transportDimensions": {
+        "lengthM": 12,
+        "widthM": 4,
+        "heightM": 4
+      },
+      "foundingCargoUnits": 180
     }
   }
 ]

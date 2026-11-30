@@ -19,7 +19,7 @@ const ids = {
   parts: new Set(parts.map(p => p.id)),
   materials: new Set(materials.map(m => m.id))
 };
-assert.equal(machines.length, 48);
+assert.equal(machines.length, 50);
 assert.equal(ids.machines.size, machines.length);
 const haulage = machines.find(m => m.id === "machine-haulage-truck");
 assert.ok(haulage, "Canonical haulage truck must exist");
@@ -103,6 +103,19 @@ for (const machine of machines) {
   const handling = approvedStorage || approvedHandling;
   const delegatedMobile = machine.mobileMineInitialBalance?.approval === "Approved" &&
     (machine.mobileMineInitialBalance.scope === "mine-and-connected-power" || approvedQuarry || approvedStorage || approvedRefinery || approvedHandling);
+  const approvedVehicle = ["machine-general-cargo-truck","machine-heavy-transporter"].includes(machine.id);
+  if (approvedVehicle) {
+    assert.equal(machine.vehicleProfile.approval,"Approved");
+    for (const key of ["manufacturing.finishedMassKg","manufacturing.manufacturerCostCC","manufacturing.manufacturerQuoteCC","storageVolumeM3"])
+      assert.equal(machine.fieldApprovalStatuses[key],"Approved",machine.id+" "+key);
+    assert.match(bom.approvedPriceEvidence,/User approval, 30 November 2026: MineIT-Android #691/);
+    assert.match(bom.approvedMassEvidence,/User approval, 30 November 2026: MineIT-Android #691/);
+    for (const field of ["finishedPartInputs","directMaterialInputs","nestedMachineInputs","assemblyHours","factoryHours","testHours","goodUnitYield"])
+      assert.equal(bom[field],null,machine.id+" unresolved engineering");
+    assert.equal(machine.engineeringStatus,"not-reviewed");
+    assert.equal(machine.fieldApprovalStatuses.servicePartRequirements,"Not Reviewed");
+    assert.deepEqual(machine.servicePartRequirements,[]);
+  }
   if (Number.isFinite(bom.manufacturerCostCC)) priceProposals++;
   if (delegatedMobile) {
     mobileApproved++;
@@ -195,7 +208,7 @@ for (const machine of machines) {
     for (const field of ["operating.ratedCapacityUnit", "operating.idlePowerUnits",
       "operating.operatingConsumables", "operating.consumableUnitPolicy", "operating.foundingCargoUnits"])
       assert.equal(machine.fieldApprovalStatuses[field], "Approved", machine.id + ": " + field);
-  } else {
+  } else if (!approvedVehicle) {
     assert.notEqual(machine.fieldApprovalStatuses["manufacturing.manufacturerCostCC"], "Approved",
       "Unapproved Android scenario CC cannot be promoted");
     assert.notEqual(machine.fieldApprovalStatuses["manufacturing.manufacturerQuoteCC"], "Approved",
@@ -286,7 +299,7 @@ assertAcyclicMachineBoms(new Map(machines.map(machine => [
 assert.equal(pending, 14, "14 deliberate compatibility reviews must survive");
 assert.equal(fullyApprovedBoms, 5, "Five approved accommodation physical BOMs must survive");
 assert.equal(blocked, 7, "Seven remaining truly blocked Machine design records survive; three priced generators are In Review");
-assert.equal(priceProposals, 41, "Existing numerical scenarios plus two new Refinery machines");
+assert.equal(priceProposals, 43, "Existing numerical scenarios plus two approved freight vehicle references");
 assert.equal(mobileApproved, 22, "22 approved initial Mobile Machine baselines verified with explicit price/mass evidence");
 for (const row of reference.machines) assert.ok(ids.machines.has(row.id));
 const aliases = new Map(machines.filter(m => m.provenance?.androidDiscoveryWorkingId)
@@ -295,7 +308,7 @@ assert.equal(aliases.size, 8);
 for (const proposed of reference.unmappedCandidates.machines)
   assert.ok(aliases.has(proposed.id), "Unmapped discovery candidate: " + proposed.id);
 const rows = industrialReviewRows("machines", catalogue, reference);
-assert.equal(rows.length, 48);
+assert.equal(rows.length, 50);
 assert.deepEqual(new Set(rows.map(r => r.id)), ids.machines);
 const displayed = new Set(rows.flatMap(r => Object.keys(r.fields)));
 assert.deepEqual(displayed, new Set(selected.map(d => d.fieldKey)),
@@ -304,7 +317,7 @@ assert.ok(rows.every(r => r.canonical && !("catalogueStatus" in r.fields)));
 assert.ok(rows.every(r => !Object.keys(r.fields).some(k =>
   k.startsWith("review.") || k.startsWith("provenance.") ||
   k.startsWith("fieldApprovalStatuses."))));
-assert.equal(rows.filter(r => r.fields["image.generated"] === false).length, 6,
+assert.equal(rows.filter(r => r.fields["image.generated"] === false).length, 8,
   "The ungenerated specialist, haulage and new Refinery Machine identities must remain in the art queue");
 const individual = pendingColumnSelection(rows, [...displayed], "machine-ship-reactor");
 assert.ok(individual.includes("manufacturing.manufacturerCostCC"));
@@ -320,4 +333,4 @@ const broken = { ...machines.find(m => m.amenityProfile),
 assert.throws(() => approvalSummary("machines", broken, flatten(broken), catalogue),
   /disagrees|cannot approve|requires approved price evidence/,
   "Provisional quote must never be treated as approved");
-console.log("Machines consolidated: 48 canonical, 31 review fields, 5 approved physical BOMs, 41 numeric CC scenarios (22 user-approved Mobile baseline approvals), 7 blocked designs, 14 pending compatibility edges.");
+console.log("Machines consolidated: 50 canonical, 31 review fields, 5 approved physical BOMs, 43 numeric CC scenarios (22 user-approved operating baselines and two freight vehicles), 7 blocked designs, 14 pending compatibility edges.");

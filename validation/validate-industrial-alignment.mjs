@@ -51,7 +51,7 @@ for (const part of parts) {
 
 // Machines: service slots are the exact meaning of partIds; production BOM is distinct.
 for (const machine of machines) {
-  const unreviewedHaulage = machine.id === 'machine-haulage-truck' &&
+  const unreviewedHaulage = ['machine-haulage-truck','machine-general-cargo-truck','machine-heavy-transporter'].includes(machine.id) &&
     machine.engineeringStatus === 'not-reviewed' &&
     machine.fieldApprovalStatuses.servicePartRequirements === 'Not Reviewed';
   assert.ok(Array.isArray(machine.servicePartRequirements) &&

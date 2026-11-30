@@ -50,3 +50,27 @@ for(const e of cfg.equipment){
 const landing=port.mobileLandingDesignation;
 assert.deepEqual([landing.level,landing.constructionCostCC,landing.constructionLabourHours,landing.storageCapacityM3,landing.machinerySlots,landing.constructedSurface,landing.independentExpansion,landing.capacityRule,landing.clearanceMPerSide,landing.maximumSlopeDegrees,landing.maximumPlaneDeviationM],[0,0,0,0,0,false,true,'actual-ship-footprint-and-clearance',3,5,.5]);
 console.log('Approved Space Port capacity, shared slot limits, cumulative construction and independent landing designation validated.');
+
+const profiles=[
+ ['machine-haulage-truck',6000,3,null,6000,40,30,null,25,60,true],
+ ['machine-general-cargo-truck',8000,30,[6,2.5,2.5],7000,40,30,[9,3,3.5],94.5,70,false],
+ ['machine-heavy-transporter',30000,120,[10,4,3],18000,25,15,[12,4,4],192,180,false]
+];
+const dimensions = d => d===null?null:[d.lengthM,d.widthM,d.heightM];
+for(const [id,payload,volume,envelope,mass,road,offroad,transport,tvol,freight,tip] of profiles){
+ const row=records.get(id), p=row.vehicleProfile;
+ assert.equal(p.approval,'Approved');
+ assert.deepEqual([p.payloadKg,p.cargoVolumeM3,dimensions(p.maximumLoadDimensions),p.emptyMassKg,p.roadSpeedKph,p.offRoadSpeedKph,dimensions(p.transportDimensions),p.transportVolumeM3,p.foundingCargoUnits,p.selfTipping],[payload,volume,envelope,mass,road,offroad,transport,tvol,freight,tip]);
+ assert.deepEqual([p.rangeKm,p.drivers,p.rechargeHours],[48,1,1]);
+ assert.deepEqual(p.cargoForms,tip?['loose-bulk']:['unitised','indivisible']);
+ if(!tip){
+   assert.equal(row.manufacturing.finishedMassKg,mass);
+   assert.equal(row.storageVolumeM3,tvol);
+   assert.equal(p.foundingCargoUnits,Math.ceil(mass/100));
+   const crane=records.get('machine-assembly-crane').operating.handlingProfile;
+   assert.ok(mass<=crane.maximumIndividualLoadKg);
+   assert.ok(transport.every((d,i)=>d<=dimensions(crane.maximumIndividualLoadDimensions)[i]));
+ }
+}
+assert.deepEqual(['machine-general-cargo-truck','machine-heavy-transporter'].map(id=>[records.get(id).manufacturing.manufacturerCostCC,records.get(id).manufacturing.manufacturerQuoteCC]),[[144000,180000],[360000,450000]]);
+console.log('Approved road freight profiles and crane transport limits validated.');
