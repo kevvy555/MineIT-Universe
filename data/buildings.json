@@ -6253,9 +6253,11 @@
       "substance-refined-insulator"
     ],
     "machineIds": [
-      "machine-assembly-crane"
+      "machine-assembly-crane",
+      "machine-warehouse-handler",
+      "machine-bulk-stacker"
     ],
-    "description": "A colony surface port providing prepared berths, handling infrastructure and support for visiting or based spacecraft.",
+    "description": "A colony surface port with a separately positioned control building and integrated cargo storage, serving independently designated natural landing areas.",
     "canonStatus": "source-canonical",
     "provenance": {
       "mobile": {
@@ -6268,7 +6270,7 @@
       "generated": true,
       "status": "generated",
       "promptDescription": "Perfect 1:1 square MineIT Mobile building tile on a genuinely transparent background. Polished stylized isometric 3D game art viewed from a consistent three-quarter elevated angle, matching the established Mobile development-building language: clean rounded white ceramic/composite shells, charcoal structural frames and platforms, vivid orange trim and safety rails, restrained electric-blue emissive details, warm amber windows, crisp bevels, compact modular construction and a strong readable silhouette at 128×128. Centre the complete structure with comfortable transparent margin. No terrain scene, sky, horizon, rectangular backdrop, people, readable text, logos, company marks, registration numbers, UI, border or watermark. Show a complete mature reference configuration that clearly communicates the building identity without representing a numbered gameplay level. Building identity and required functional content: Exterior of a surface spaceport: prepared pad and the heavy assembly crane for berthing and cargo, not a warehouse handler. No readable text, logos, names, company marks or registration numbers.",
-      "notes": "Colony building exterior must show its installed machines using the same visual kit as the machine records. Canonical identity art follows the MineIT Mobile isometric style; separate linked L1-L5 presentation images are materialised in building-mobile-level-images.json."
+      "notes": "Colony building exterior must show its installed machines using the same visual kit as the machine records. Canonical identity art follows the MineIT Mobile isometric style; separate linked L1-L5 presentation images are materialised in building-mobile-level-images.json. Existing artwork depicts the superseded paved-pad layout; review against revised separate control building before using as a native 3D design reference."
     },
     "mobileLevelAtlas": {
       "key": "assets/art/universe/buildings/mobile-levels/atlases/building-spaceport-levels-256.webp",
@@ -6300,39 +6302,129 @@
         "equipment": [
           {
             "machineId": "machine-assembly-crane",
-            "role": "conditional",
+            "role": "optional",
             "capabilityConfigurationId": null,
             "quantityByLevel": [
               {
                 "level": 1,
-                "quantity": 0,
+                "quantity": 2,
                 "approval": "Approved"
               },
               {
                 "level": 2,
-                "quantity": 0,
+                "quantity": 3,
                 "approval": "Approved"
               },
               {
                 "level": 3,
-                "quantity": 0,
+                "quantity": 4,
                 "approval": "Approved"
               },
               {
                 "level": 4,
-                "quantity": 0,
+                "quantity": 5,
                 "approval": "Approved"
               },
               {
                 "level": 5,
-                "quantity": 0,
+                "quantity": 6,
+                "approval": "Approved"
+              }
+            ],
+            "dependsOnMachineIds": []
+          },
+          {
+            "machineId": "machine-warehouse-handler",
+            "role": "optional",
+            "capabilityConfigurationId": null,
+            "quantityByLevel": [
+              {
+                "level": 1,
+                "quantity": 2,
+                "approval": "Approved"
+              },
+              {
+                "level": 2,
+                "quantity": 3,
+                "approval": "Approved"
+              },
+              {
+                "level": 3,
+                "quantity": 4,
+                "approval": "Approved"
+              },
+              {
+                "level": 4,
+                "quantity": 5,
+                "approval": "Approved"
+              },
+              {
+                "level": 5,
+                "quantity": 6,
+                "approval": "Approved"
+              }
+            ],
+            "dependsOnMachineIds": []
+          },
+          {
+            "machineId": "machine-bulk-stacker",
+            "role": "optional",
+            "capabilityConfigurationId": null,
+            "quantityByLevel": [
+              {
+                "level": 1,
+                "quantity": 2,
+                "approval": "Approved"
+              },
+              {
+                "level": 2,
+                "quantity": 3,
+                "approval": "Approved"
+              },
+              {
+                "level": 3,
+                "quantity": 4,
+                "approval": "Approved"
+              },
+              {
+                "level": 4,
+                "quantity": 5,
+                "approval": "Approved"
+              },
+              {
+                "level": 5,
+                "quantity": 6,
                 "approval": "Approved"
               }
             ],
             "dependsOnMachineIds": []
           }
         ],
-        "approval": "Approved"
+        "approval": "Approved",
+        "sharedSlotCategory": "cargo-handling",
+        "sharedSlotLimits": [
+          {
+            "level": 1,
+            "quantity": 2
+          },
+          {
+            "level": 2,
+            "quantity": 3
+          },
+          {
+            "level": 3,
+            "quantity": 4
+          },
+          {
+            "level": 4,
+            "quantity": 5
+          },
+          {
+            "level": 5,
+            "quantity": 6
+          }
+        ],
+        "notes": "Each optional machine quantity is an individual upper bound, not an additive allocation. Combined installed/reserved equipment in the shared cargo-handling category may not exceed the shared limit."
       }
     ],
     "levelProfiles": [
@@ -6343,10 +6435,41 @@
         ],
         "powerUnits": null,
         "workforce": null,
-        "capacity": null,
-        "capacityUnit": null,
+        "capacity": 180,
+        "capacityUnit": "cubic-metres",
         "approval": "Approved",
-        "notes": "Universe owns structural fit-out; platform-specific balance owns exact power, workforce and production curves unless explicitly approved here."
+        "notes": "Approved Mobile Space Port N01/N06/N07, Android #691; control building only, optional machinery, cumulative upgrade materials/labour; independent natural landing area is not included.",
+        "footprint": {
+          "widthM": 10,
+          "lengthM": 12
+        },
+        "freightCapacityM3": 162,
+        "maintenanceCapacityM3": 18,
+        "construction": {
+          "cumulativeMaterials": [
+            {
+              "materialId": "named-substance-graded-aggregate",
+              "quantityKg": 20400
+            },
+            {
+              "materialId": "named-substance-cement",
+              "quantityKg": 3600
+            },
+            {
+              "materialId": "named-substance-steel",
+              "quantityKg": 3000
+            },
+            {
+              "materialId": "named-substance-fired-bricks",
+              "quantityKg": 9600
+            },
+            {
+              "materialId": "named-substance-construction-glass",
+              "quantityKg": 360
+            }
+          ],
+          "cumulativeLabourHours": 216
+        }
       },
       {
         "level": 2,
@@ -6355,10 +6478,41 @@
         ],
         "powerUnits": null,
         "workforce": null,
-        "capacity": null,
-        "capacityUnit": null,
+        "capacity": 360,
+        "capacityUnit": "cubic-metres",
         "approval": "Approved",
-        "notes": "Universe owns structural fit-out; platform-specific balance owns exact power, workforce and production curves unless explicitly approved here."
+        "notes": "Approved Mobile Space Port N01/N06/N07, Android #691; control building only, optional machinery, cumulative upgrade materials/labour; independent natural landing area is not included.",
+        "footprint": {
+          "widthM": 12,
+          "lengthM": 15
+        },
+        "freightCapacityM3": 324,
+        "maintenanceCapacityM3": 36,
+        "construction": {
+          "cumulativeMaterials": [
+            {
+              "materialId": "named-substance-graded-aggregate",
+              "quantityKg": 30600
+            },
+            {
+              "materialId": "named-substance-cement",
+              "quantityKg": 5400
+            },
+            {
+              "materialId": "named-substance-steel",
+              "quantityKg": 4500
+            },
+            {
+              "materialId": "named-substance-fired-bricks",
+              "quantityKg": 14400
+            },
+            {
+              "materialId": "named-substance-construction-glass",
+              "quantityKg": 540
+            }
+          ],
+          "cumulativeLabourHours": 324
+        }
       },
       {
         "level": 3,
@@ -6367,10 +6521,41 @@
         ],
         "powerUnits": null,
         "workforce": null,
-        "capacity": null,
-        "capacityUnit": null,
+        "capacity": 540,
+        "capacityUnit": "cubic-metres",
         "approval": "Approved",
-        "notes": "Universe owns structural fit-out; platform-specific balance owns exact power, workforce and production curves unless explicitly approved here."
+        "notes": "Approved Mobile Space Port N01/N06/N07, Android #691; control building only, optional machinery, cumulative upgrade materials/labour; independent natural landing area is not included.",
+        "footprint": {
+          "widthM": 15,
+          "lengthM": 16
+        },
+        "freightCapacityM3": 486,
+        "maintenanceCapacityM3": 54,
+        "construction": {
+          "cumulativeMaterials": [
+            {
+              "materialId": "named-substance-graded-aggregate",
+              "quantityKg": 40800
+            },
+            {
+              "materialId": "named-substance-cement",
+              "quantityKg": 7200
+            },
+            {
+              "materialId": "named-substance-steel",
+              "quantityKg": 6000
+            },
+            {
+              "materialId": "named-substance-fired-bricks",
+              "quantityKg": 19200
+            },
+            {
+              "materialId": "named-substance-construction-glass",
+              "quantityKg": 720
+            }
+          ],
+          "cumulativeLabourHours": 432
+        }
       },
       {
         "level": 4,
@@ -6379,10 +6564,41 @@
         ],
         "powerUnits": null,
         "workforce": null,
-        "capacity": null,
-        "capacityUnit": null,
+        "capacity": 720,
+        "capacityUnit": "cubic-metres",
         "approval": "Approved",
-        "notes": "Universe owns structural fit-out; platform-specific balance owns exact power, workforce and production curves unless explicitly approved here."
+        "notes": "Approved Mobile Space Port N01/N06/N07, Android #691; control building only, optional machinery, cumulative upgrade materials/labour; independent natural landing area is not included.",
+        "footprint": {
+          "widthM": 15,
+          "lengthM": 20
+        },
+        "freightCapacityM3": 648,
+        "maintenanceCapacityM3": 72,
+        "construction": {
+          "cumulativeMaterials": [
+            {
+              "materialId": "named-substance-graded-aggregate",
+              "quantityKg": 51000
+            },
+            {
+              "materialId": "named-substance-cement",
+              "quantityKg": 9000
+            },
+            {
+              "materialId": "named-substance-steel",
+              "quantityKg": 7500
+            },
+            {
+              "materialId": "named-substance-fired-bricks",
+              "quantityKg": 24000
+            },
+            {
+              "materialId": "named-substance-construction-glass",
+              "quantityKg": 900
+            }
+          ],
+          "cumulativeLabourHours": 540
+        }
       },
       {
         "level": 5,
@@ -6391,10 +6607,41 @@
         ],
         "powerUnits": null,
         "workforce": null,
-        "capacity": null,
-        "capacityUnit": null,
+        "capacity": 1080,
+        "capacityUnit": "cubic-metres",
         "approval": "Approved",
-        "notes": "Universe owns structural fit-out; platform-specific balance owns exact power, workforce and production curves unless explicitly approved here."
+        "notes": "Approved Mobile Space Port N01/N06/N07, Android #691; control building only, optional machinery, cumulative upgrade materials/labour; independent natural landing area is not included.",
+        "footprint": {
+          "widthM": 20,
+          "lengthM": 24
+        },
+        "freightCapacityM3": 972,
+        "maintenanceCapacityM3": 108,
+        "construction": {
+          "cumulativeMaterials": [
+            {
+              "materialId": "named-substance-graded-aggregate",
+              "quantityKg": 81600
+            },
+            {
+              "materialId": "named-substance-cement",
+              "quantityKg": 14400
+            },
+            {
+              "materialId": "named-substance-steel",
+              "quantityKg": 12000
+            },
+            {
+              "materialId": "named-substance-fired-bricks",
+              "quantityKg": 38400
+            },
+            {
+              "materialId": "named-substance-construction-glass",
+              "quantityKg": 1440
+            }
+          ],
+          "cumulativeLabourHours": 864
+        }
       }
     ],
     "directPartRequirements": [],
@@ -6421,7 +6668,22 @@
       "operatingRequirements": "Approved",
       "wearModel": "Approved"
     },
-    "approval": "Approved"
+    "approval": "Approved",
+    "mobileLandingDesignation": {
+      "approval": "Approved",
+      "level": 0,
+      "constructionCostCC": 0,
+      "constructionLabourHours": 0,
+      "storageCapacityM3": 0,
+      "machinerySlots": 0,
+      "constructedSurface": false,
+      "independentExpansion": true,
+      "capacityRule": "actual-ship-footprint-and-clearance",
+      "clearanceMPerSide": 3,
+      "maximumSlopeDegrees": 5,
+      "maximumPlaneDeviationM": 0.5,
+      "notes": "Natural designation, not a constructed building level. No fixed berth count or gameplay maximum area. Existing arrival policies and atmospheric restrictions retained."
+    }
   },
   {
     "id": "building-shipyard-bay",
