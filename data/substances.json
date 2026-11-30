@@ -1083,8 +1083,7 @@
     "fieldApprovalStatuses": {
       "massPerUnitKg": "Approved",
       "densityKgPerM3": "Approved"
-    },
-    "mobileCargoHandlingNotes": "MineIT Mobile packaged operating supply; effective storage density includes packing space. Existing stock quantity is kilograms. No bulk liquid transport or discrete container inventory."
+    }
   },
   {
     "id": "substance-refined-liquid-fuel",
@@ -1522,8 +1521,7 @@
     "fieldApprovalStatuses": {
       "massPerUnitKg": "Approved",
       "densityKgPerM3": "Approved"
-    },
-    "mobileCargoHandlingNotes": "MineIT Mobile packaged operating supply; effective storage density includes packing space. Existing stock quantity is kilograms. No bulk liquid transport or discrete container inventory."
+    }
   },
   {
     "id": "substance-chemical-reagent",
