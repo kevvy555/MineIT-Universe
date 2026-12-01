@@ -7430,7 +7430,8 @@
     ],
     "fitOutSubstanceIds": [],
     "machineIds": [
-      "machine-warehouse-handler"
+      "machine-warehouse-handler",
+      "machine-assembly-crane"
     ],
     "description": "An enclosed logistics building for protected storage, inventory handling and distribution of colony goods and industrial stock.",
     "canonStatus": "source-canonical",
@@ -7501,6 +7502,39 @@
               {
                 "level": 5,
                 "quantity": 6,
+                "approval": "Approved"
+              }
+            ],
+            "dependsOnMachineIds": []
+          },
+          {
+            "machineId": "machine-assembly-crane",
+            "role": "optional",
+            "capabilityConfigurationId": null,
+            "quantityByLevel": [
+              {
+                "level": 1,
+                "quantity": 1,
+                "approval": "Approved"
+              },
+              {
+                "level": 2,
+                "quantity": 1,
+                "approval": "Approved"
+              },
+              {
+                "level": 3,
+                "quantity": 1,
+                "approval": "Approved"
+              },
+              {
+                "level": 4,
+                "quantity": 1,
+                "approval": "Approved"
+              },
+              {
+                "level": 5,
+                "quantity": 1,
                 "approval": "Approved"
               }
             ],
