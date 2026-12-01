@@ -248,11 +248,12 @@
       "ratedCapacity": "Numeric Machine capability, qualified by ratedCapacityUnit and selected configuration. Building level alone cannot exceed installed Machine rating.",
       "powerUnits": "Electrical units demanded while active; power generator's powerUnits is self-consumption, not generation.",
       "idlePowerUnits": "Demand while online but not actively processing; Mine ventilation has mandatory continuous demand.",
-      "operatingConsumables": "Explicit physical resource debits per operating hour; spare-Part wear is not a generic hourly stock debit.",
+      "operatingConsumables": "Continuous physical resource debits per operating hour; scheduled service materials and spare-Part wear are not hourly stock debits.",
       "generatorFuelProfile": "Compatible canonical Mobile fuel IDs and effective-energy consumption at dispatched output; battery energy cannot be created without charging.",
       "foundingCargoUnits": "Game cargo burden unit, one unit per 100kg of approved Machine reference mass, rounded up; not equivalent to a natural resource unit.",
       "commercialPricing": "Manufacturer quote is an initial canonical reference, not automatically a player quote; gameplay freight/markup determined by existing trade rules.",
-      "baselineAuthority": "AI-authored numerical initial estimates authorised by user for approval, subject to later balancing review."
+      "baselineAuthority": "AI-authored numerical initial estimates authorised by user for approval, subject to later balancing review.",
+      "scheduledService": "Optional operating.scheduledService or selected configurationProfiles[id].scheduledService (configuration replaces base). Positive intervalProductiveHours, atomic materials [{resourceId,quantityKg}], overdueWearMultiplier 2.0. Mutable hours, local stock, servicing and wear belong to the game save. No recipe means no scheduled fluid service. Ship runtime cutover remains consumer-owned."
     },
     "refineryRecipes": [
       {

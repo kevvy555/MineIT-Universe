@@ -1512,20 +1512,23 @@
       "housingTechTier": null,
       "ratedCapacityUnit": "raw-resource-units-per-hour",
       "idlePowerUnits": 0.15,
-      "operatingConsumables": [
-        {
-          "resourceId": "substance-refined-lubricant",
-          "quantityPerOperatingHour": 0.1,
-          "unit": "kg"
-        },
-        {
-          "resourceId": "substance-coolant",
-          "quantityPerOperatingHour": 0.2,
-          "unit": "kg"
-        }
-      ],
-      "consumableUnitPolicy": "physical units consumed only when operating; machine service Parts tracked through condition/wear, never charged as hourly material",
-      "foundingCargoUnits": 38
+      "operatingConsumables": [],
+      "consumableUnitPolicy": "Continuous consumables only; scheduledService is an atomic kg recipe at productive-hour intervals, never an hourly debit. Installed Part wear remains separate.",
+      "foundingCargoUnits": 38,
+      "scheduledService": {
+        "intervalProductiveHours": 500,
+        "materials": [
+          {
+            "resourceId": "substance-refined-lubricant",
+            "quantityKg": 50
+          },
+          {
+            "resourceId": "substance-coolant",
+            "quantityKg": 100
+          }
+        ],
+        "overdueWearMultiplier": 2
+      }
     },
     "pendingPartCompatibility": [],
     "fieldApprovalStatuses": {
@@ -2119,19 +2122,22 @@
       "idlePowerUnits": 0.15,
       "workforce": 2,
       "foundingCargoUnits": 51,
-      "operatingConsumables": [
-        {
-          "resourceId": "substance-refined-lubricant",
-          "quantityPerOperatingHour": 0.1,
-          "unit": "kg"
-        },
-        {
-          "resourceId": "substance-coolant",
-          "quantityPerOperatingHour": 0.2,
-          "unit": "kg"
-        }
-      ],
-      "consumableUnitPolicy": "Debit per actual productive operating hour; service Parts use the shared wear model."
+      "operatingConsumables": [],
+      "consumableUnitPolicy": "Continuous consumables only; scheduledService is an atomic kg recipe at productive-hour intervals, never an hourly debit. Installed Part wear remains separate.",
+      "scheduledService": {
+        "intervalProductiveHours": 500,
+        "materials": [
+          {
+            "resourceId": "substance-refined-lubricant",
+            "quantityKg": 50
+          },
+          {
+            "resourceId": "substance-coolant",
+            "quantityKg": 100
+          }
+        ],
+        "overdueWearMultiplier": 2
+      }
     },
     "pendingPartCompatibility": [],
     "fieldApprovalStatuses": {
@@ -2341,19 +2347,22 @@
       "idlePowerUnits": 0.4,
       "workforce": 2,
       "foundingCargoUnits": 53,
-      "operatingConsumables": [
-        {
-          "resourceId": "substance-refined-lubricant",
-          "quantityPerOperatingHour": 0.05,
-          "unit": "kg"
-        },
-        {
-          "resourceId": "substance-coolant",
-          "quantityPerOperatingHour": 0.4,
-          "unit": "kg"
-        }
-      ],
-      "consumableUnitPolicy": "Debit per actual productive operating hour; service Parts use the shared wear model."
+      "operatingConsumables": [],
+      "consumableUnitPolicy": "Continuous consumables only; scheduledService is an atomic kg recipe at productive-hour intervals, never an hourly debit. Installed Part wear remains separate.",
+      "scheduledService": {
+        "intervalProductiveHours": 500,
+        "materials": [
+          {
+            "resourceId": "substance-refined-lubricant",
+            "quantityKg": 25
+          },
+          {
+            "resourceId": "substance-coolant",
+            "quantityKg": 200
+          }
+        ],
+        "overdueWearMultiplier": 2
+      }
     },
     "fieldApprovalStatuses": {
       "manufacturing.finishedPartInputs": "Proposed",
@@ -5278,14 +5287,8 @@
       "ratedCapacityUnit": "cubic-metres-per-hour",
       "idlePowerUnits": 0.5,
       "workforce": 2,
-      "operatingConsumables": [
-        {
-          "resourceId": "substance-refined-lubricant",
-          "quantityPerOperatingHour": 0.2,
-          "unit": "kg"
-        }
-      ],
-      "consumableUnitPolicy": "physical units consumed during productive handling; installed Part wear follows industrial-wear-model-v1",
+      "operatingConsumables": [],
+      "consumableUnitPolicy": "Continuous consumables only; scheduledService is an atomic kg recipe at productive-hour intervals, never an hourly debit. Installed Part wear remains separate.",
       "foundingCargoUnits": 146,
       "handlingProfile": {
         "installationCategory": "cargo-handling",
@@ -5311,6 +5314,16 @@
           "widthM": 4,
           "heightM": 2.5
         }
+      },
+      "scheduledService": {
+        "intervalProductiveHours": 1000,
+        "materials": [
+          {
+            "resourceId": "substance-refined-lubricant",
+            "quantityKg": 200
+          }
+        ],
+        "overdueWearMultiplier": 2
       }
     },
     "pendingPartCompatibility": [],
@@ -6501,14 +6514,8 @@
       "ratedCapacityUnit": "cubic-metres-per-hour",
       "idlePowerUnits": 0.2,
       "workforce": 1,
-      "operatingConsumables": [
-        {
-          "resourceId": "substance-refined-lubricant",
-          "quantityPerOperatingHour": 0.1,
-          "unit": "kg"
-        }
-      ],
-      "consumableUnitPolicy": "physical units consumed during productive handling; installed Part wear follows industrial-wear-model-v1",
+      "operatingConsumables": [],
+      "consumableUnitPolicy": "Continuous consumables only; scheduledService is an atomic kg recipe at productive-hour intervals, never an hourly debit. Installed Part wear remains separate.",
       "foundingCargoUnits": 93,
       "handlingProfile": {
         "installationCategory": "cargo-handling",
@@ -6529,6 +6536,16 @@
           "widthM": 3,
           "heightM": 2.5
         }
+      },
+      "scheduledService": {
+        "intervalProductiveHours": 1000,
+        "materials": [
+          {
+            "resourceId": "substance-refined-lubricant",
+            "quantityKg": 100
+          }
+        ],
+        "overdueWearMultiplier": 2
       }
     },
     "pendingPartCompatibility": [],
@@ -6735,14 +6752,8 @@
       "ratedCapacityUnit": "cubic-metres-per-hour",
       "idlePowerUnits": 0.2,
       "workforce": 1,
-      "operatingConsumables": [
-        {
-          "resourceId": "substance-refined-lubricant",
-          "quantityPerOperatingHour": 0.05,
-          "unit": "kg"
-        }
-      ],
-      "consumableUnitPolicy": "physical units consumed during productive handling; installed Part wear follows industrial-wear-model-v1",
+      "operatingConsumables": [],
+      "consumableUnitPolicy": "Continuous consumables only; scheduledService is an atomic kg recipe at productive-hour intervals, never an hourly debit. Installed Part wear remains separate.",
       "foundingCargoUnits": 27,
       "handlingProfile": {
         "installationCategory": "cargo-handling",
@@ -6768,6 +6779,16 @@
           "widthM": 2,
           "heightM": 2
         }
+      },
+      "scheduledService": {
+        "intervalProductiveHours": 1000,
+        "materials": [
+          {
+            "resourceId": "substance-refined-lubricant",
+            "quantityKg": 50
+          }
+        ],
+        "overdueWearMultiplier": 2
       }
     },
     "pendingPartCompatibility": [],
@@ -8263,50 +8284,60 @@
       "ratedCapacityUnit": "raw-resource-units-per-hour",
       "idlePowerUnits": 0.15,
       "operatingConsumables": [],
-      "consumableUnitPolicy": "physical units consumed only when operating; machine service Parts tracked through condition/wear, never charged as hourly material",
+      "consumableUnitPolicy": "Continuous consumables only; scheduledService is an atomic kg recipe at productive-hour intervals, never an hourly debit. Installed Part wear remains separate.",
       "configurationProfiles": {
         "standard-shaft": {
           "ratedCapacity": 12,
           "powerUnits": 3,
-          "operatingConsumables": [
-            {
-              "resourceId": "substance-refined-lubricant",
-              "quantityPerOperatingHour": 0.1,
-              "unit": "kg"
-            }
-          ]
+          "operatingConsumables": [],
+          "scheduledService": {
+            "intervalProductiveHours": 500,
+            "materials": [
+              {
+                "resourceId": "substance-refined-lubricant",
+                "quantityKg": 50
+              }
+            ],
+            "overdueWearMultiplier": 2
+          }
         },
         "deep-hard-rock": {
           "ratedCapacity": 10,
           "powerUnits": 3.8,
-          "operatingConsumables": [
-            {
-              "resourceId": "substance-refined-lubricant",
-              "quantityPerOperatingHour": 0.15,
-              "unit": "kg"
-            },
-            {
-              "resourceId": "substance-coolant",
-              "quantityPerOperatingHour": 0.2,
-              "unit": "kg"
-            }
-          ]
+          "operatingConsumables": [],
+          "scheduledService": {
+            "intervalProductiveHours": 500,
+            "materials": [
+              {
+                "resourceId": "substance-refined-lubricant",
+                "quantityKg": 75
+              },
+              {
+                "resourceId": "substance-coolant",
+                "quantityKg": 100
+              }
+            ],
+            "overdueWearMultiplier": 2
+          }
         },
         "deep-core": {
           "ratedCapacity": 8,
           "powerUnits": 5,
-          "operatingConsumables": [
-            {
-              "resourceId": "substance-refined-lubricant",
-              "quantityPerOperatingHour": 0.2,
-              "unit": "kg"
-            },
-            {
-              "resourceId": "substance-coolant",
-              "quantityPerOperatingHour": 0.5,
-              "unit": "kg"
-            }
-          ]
+          "operatingConsumables": [],
+          "scheduledService": {
+            "intervalProductiveHours": 500,
+            "materials": [
+              {
+                "resourceId": "substance-refined-lubricant",
+                "quantityKg": 100
+              },
+              {
+                "resourceId": "substance-coolant",
+                "quantityKg": 250
+              }
+            ],
+            "overdueWearMultiplier": 2
+          }
         }
       },
       "foundingCargoUnits": 55
@@ -9033,19 +9064,22 @@
       "idlePowerUnits": 0.3,
       "workforce": 2,
       "foundingCargoUnits": 45,
-      "operatingConsumables": [
-        {
-          "resourceId": "substance-refined-lubricant",
-          "quantityPerOperatingHour": 0.05,
-          "unit": "kg"
-        },
-        {
-          "resourceId": "substance-coolant",
-          "quantityPerOperatingHour": 0.2,
-          "unit": "kg"
-        }
-      ],
-      "consumableUnitPolicy": "Debit per actual productive operating hour; service Parts use the shared wear model."
+      "operatingConsumables": [],
+      "consumableUnitPolicy": "Continuous consumables only; scheduledService is an atomic kg recipe at productive-hour intervals, never an hourly debit. Installed Part wear remains separate.",
+      "scheduledService": {
+        "intervalProductiveHours": 500,
+        "materials": [
+          {
+            "resourceId": "substance-refined-lubricant",
+            "quantityKg": 25
+          },
+          {
+            "resourceId": "substance-coolant",
+            "quantityKg": 100
+          }
+        ],
+        "overdueWearMultiplier": 2
+      }
     },
     "pendingPartCompatibility": [],
     "fieldApprovalStatuses": {
@@ -9219,19 +9253,22 @@
       "idlePowerUnits": 0.1,
       "workforce": 2,
       "foundingCargoUnits": 34,
-      "operatingConsumables": [
-        {
-          "resourceId": "substance-refined-lubricant",
-          "quantityPerOperatingHour": 0.1,
-          "unit": "kg"
-        },
-        {
-          "resourceId": "substance-coolant",
-          "quantityPerOperatingHour": 0.15,
-          "unit": "kg"
-        }
-      ],
-      "consumableUnitPolicy": "Debit per actual productive operating hour; service Parts use the shared wear model."
+      "operatingConsumables": [],
+      "consumableUnitPolicy": "Continuous consumables only; scheduledService is an atomic kg recipe at productive-hour intervals, never an hourly debit. Installed Part wear remains separate.",
+      "scheduledService": {
+        "intervalProductiveHours": 500,
+        "materials": [
+          {
+            "resourceId": "substance-refined-lubricant",
+            "quantityKg": 50
+          },
+          {
+            "resourceId": "substance-coolant",
+            "quantityKg": 75
+          }
+        ],
+        "overdueWearMultiplier": 2
+      }
     },
     "pendingPartCompatibility": [],
     "fieldApprovalStatuses": {

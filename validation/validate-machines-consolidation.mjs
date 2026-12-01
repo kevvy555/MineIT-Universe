@@ -135,7 +135,7 @@ for (const machine of machines) {
       assert.equal(machine.operating.idlePowerUnits, 0.2);
       assert.equal(machine.operating.workforce, 1);
       assert.equal(machine.fieldApprovalStatuses["operating.workforce"], "Approved");
-      assert.deepEqual(machine.operating.operatingConsumables, [{resourceId:"substance-refined-lubricant",quantityPerOperatingHour:0.05,unit:"kg"}]);
+      assert.deepEqual(machine.operating.operatingConsumables, []);
       assert.equal(machine.servicePartRequirements.reduce((n, slot) => n + slot.quantity, 0), 28);
       for (const field of ["finishedPartInputs", "directMaterialInputs", "nestedMachineInputs", "assemblyHours", "factoryHours", "testHours", "goodUnitYield"])
         assert.equal(machine.fieldApprovalStatuses["manufacturing." + field], "Proposed");
@@ -148,11 +148,11 @@ for (const machine of machines) {
       }[machine.id];
       const op = machine.operating, hp = op.handlingProfile;
       const dims = value => value === null ? null : [value.lengthM, value.widthM, value.heightM];
-      assert.deepEqual([op.ratedCapacity,hp.massThroughputKgPerHour,hp.maximumIndividualLoadKg,dims(hp.maximumIndividualLoadDimensions),dims(hp.transportDimensions),op.powerUnits,op.idlePowerUnits,op.workforce,op.operatingConsumables[0].quantityPerOperatingHour,bom.finishedMassKg,machine.storageVolumeM3,op.foundingCargoUnits,bom.manufacturerCostCC,bom.manufacturerQuoteCC,machine.servicePartRequirements.reduce((n,s)=>n+s.quantity,0),hp.cargoForms],expected);
+      assert.deepEqual([op.ratedCapacity,hp.massThroughputKgPerHour,hp.maximumIndividualLoadKg,dims(hp.maximumIndividualLoadDimensions),dims(hp.transportDimensions),op.powerUnits,op.idlePowerUnits,op.workforce,op.scheduledService.materials[0].quantityKg/op.scheduledService.intervalProductiveHours,bom.finishedMassKg,machine.storageVolumeM3,op.foundingCargoUnits,bom.manufacturerCostCC,bom.manufacturerQuoteCC,machine.servicePartRequirements.reduce((n,s)=>n+s.quantity,0),hp.cargoForms],expected);
       assert.equal(hp.installationCategory,"cargo-handling");
       assert.deepEqual(hp.operations,["load","unload","local-move","direct-transfer"]);
       assert.equal(op.ratedCapacityUnit,"cubic-metres-per-hour");
-      assert.deepEqual(op.operatingConsumables,[{resourceId:"substance-refined-lubricant",quantityPerOperatingHour:expected[8],unit:"kg"}]);
+      assert.deepEqual(op.operatingConsumables,[]);
       assert.equal(machine.fieldApprovalStatuses["operating.handlingProfile"],"Approved");
       assert.equal(machine.fieldApprovalStatuses["operating.workforce"],"Approved");
       for (const field of ["finishedPartInputs","directMaterialInputs","nestedMachineInputs","assemblyHours","factoryHours","testHours","goodUnitYield"])
@@ -167,10 +167,7 @@ for (const machine of machines) {
       assert.equal(machine.operating.powerUnits, 3);
       assert.equal(machine.operating.idlePowerUnits, 0.15);
       assert.equal(machine.operating.foundingCargoUnits, 38);
-      assert.deepEqual(machine.operating.operatingConsumables, [
-        { resourceId: "substance-refined-lubricant", quantityPerOperatingHour: 0.1, unit: "kg" },
-        { resourceId: "substance-coolant", quantityPerOperatingHour: 0.2, unit: "kg" }
-      ]);
+      assert.deepEqual(machine.operating.operatingConsumables, []);
       assert.equal(machine.servicePartRequirements.reduce((n, slot) => n + slot.quantity, 0), 39);
       for (const field of ["finishedPartInputs", "directMaterialInputs", "nestedMachineInputs",
         "assemblyHours", "factoryHours", "testHours", "goodUnitYield"])
@@ -185,7 +182,8 @@ for (const machine of machines) {
       assert.equal(machine.operating.idlePowerUnits,idle);
       assert.equal(machine.operating.workforce,2);
       assert.equal(machine.fieldApprovalStatuses['operating.workforce'],'Approved');
-      assert.deepEqual(machine.operating.operatingConsumables,[{resourceId:'substance-refined-lubricant',quantityPerOperatingHour:lube,unit:'kg'},{resourceId:'substance-coolant',quantityPerOperatingHour:cool,unit:'kg'}]);
+      assert.deepEqual(machine.operating.operatingConsumables, []);
+      assert.deepEqual(machine.operating.scheduledService.materials.map(x=>x.quantityKg),[lube*500,cool*500]);
       assert.equal(bom.finishedMassKg,mass);
       assert.equal(machine.storageVolumeM3,volume);
       assert.equal(bom.manufacturerCostCC,cost);

@@ -28,6 +28,8 @@ jobs:
         run: node validation/validate-universe.mjs
       - name: Validate Mobile cargo classification
         run: node validation/validate-mobile-cargo-handling.mjs
+      - name: Validate scheduled machine servicing
+        run: node validation/validate-scheduled-servicing.mjs
       - name: Validate industrial catalogue
         run: node validation/validate-industrial-catalogue.mjs
       - name: Validate building category filters and artwork

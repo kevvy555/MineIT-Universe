@@ -1,6 +1,6 @@
 {
-  "schemaVersion": 13,
-  "contentVersion": "0.15.6",
+  "schemaVersion": 14,
+  "contentVersion": "0.16.0",
   "universeId": "mineit",
   "name": "MineIT Universe",
   "canonicalYear": 5326,

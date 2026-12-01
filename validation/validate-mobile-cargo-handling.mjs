@@ -117,7 +117,7 @@ assert.ok(Math.abs(sum(r=>r.manufacturing.finishedMassKg)-26484.3)<1e-8);
 assert.ok(Math.abs(sum(r=>r.operating.powerUnits)-9)<1e-8);
 assert.ok(Math.abs(sum(r=>r.operating.idlePowerUnits)-.9)<1e-8);
 assert.equal(sum(r=>r.operating.workforce),4);
-assert.ok(Math.abs(sum(r=>r.operating.operatingConsumables[0].quantityPerOperatingHour)-.35)<1e-8);
+assert.ok(Math.abs(sum(r=>r.operating.scheduledService.materials[0].quantityKg/r.operating.scheduledService.intervalProductiveHours)-.35)<1e-8);
 const shipProfiles=load('ship-class-runtime-profiles');
 const shipClasses=[...load('ship-classes'),...load('ship-classes-game')];
 const pioneer=shipProfiles.find(p=>p.shipClassId==='ship-class-asterion-pioneer-colony-transport');
