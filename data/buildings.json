@@ -151,7 +151,8 @@
     ],
     "machineIds": [
       "machine-drill-machine",
-      "machine-conveyor-machine"
+      "machine-conveyor-machine",
+      "machine-warehouse-handler"
     ],
     "description": "An open-surface extraction facility for stone, silicates and other bulk construction feedstock.",
     "canonStatus": "source-canonical",
@@ -262,6 +263,39 @@
               }
             ],
             "dependsOnMachineIds": []
+          },
+          {
+            "machineId": "machine-warehouse-handler",
+            "role": "optional",
+            "capabilityConfigurationId": null,
+            "quantityByLevel": [
+              {
+                "level": 1,
+                "quantity": 1,
+                "approval": "Approved"
+              },
+              {
+                "level": 2,
+                "quantity": 1,
+                "approval": "Approved"
+              },
+              {
+                "level": 3,
+                "quantity": 1,
+                "approval": "Approved"
+              },
+              {
+                "level": 4,
+                "quantity": 1,
+                "approval": "Approved"
+              },
+              {
+                "level": 5,
+                "quantity": 1,
+                "approval": "Approved"
+              }
+            ],
+            "dependsOnMachineIds": []
           }
         ],
         "approval": "Approved"
@@ -279,7 +313,7 @@
         "capacityUnit": null,
         "approval": "Approved",
         "notes": "Universe owns structural fit-out; platform-specific balance owns exact power, workforce and production curves unless explicitly approved here.",
-        "maintenanceCapacityM3": 4
+        "maintenanceCapacityM3": 5
       },
       {
         "level": 2,
@@ -292,7 +326,7 @@
         "capacityUnit": null,
         "approval": "Approved",
         "notes": "Universe owns structural fit-out; platform-specific balance owns exact power, workforce and production curves unless explicitly approved here.",
-        "maintenanceCapacityM3": 6
+        "maintenanceCapacityM3": 7
       },
       {
         "level": 3,
@@ -305,7 +339,7 @@
         "capacityUnit": null,
         "approval": "Approved",
         "notes": "Universe owns structural fit-out; platform-specific balance owns exact power, workforce and production curves unless explicitly approved here.",
-        "maintenanceCapacityM3": 8
+        "maintenanceCapacityM3": 10
       },
       {
         "level": 4,
@@ -318,7 +352,7 @@
         "capacityUnit": null,
         "approval": "Approved",
         "notes": "Universe owns structural fit-out; platform-specific balance owns exact power, workforce and production curves unless explicitly approved here.",
-        "maintenanceCapacityM3": 13
+        "maintenanceCapacityM3": 14
       },
       {
         "level": 5,
@@ -331,7 +365,7 @@
         "capacityUnit": null,
         "approval": "Approved",
         "notes": "Universe owns structural fit-out; platform-specific balance owns exact power, workforce and production curves unless explicitly approved here.",
-        "maintenanceCapacityM3": 19
+        "maintenanceCapacityM3": 20
       }
     ],
     "directPartRequirements": [],
@@ -387,6 +421,7 @@
       "machine-conveyor-machine",
       "machine-mine-ventilation",
       "machine-pump-machine",
+      "machine-warehouse-handler",
       "machine-substance-analyser",
       "machine-filtration-machine"
     ],
@@ -566,6 +601,39 @@
               }
             ],
             "dependsOnMachineIds": []
+          },
+          {
+            "machineId": "machine-warehouse-handler",
+            "role": "optional",
+            "capabilityConfigurationId": null,
+            "quantityByLevel": [
+              {
+                "level": 1,
+                "quantity": 1,
+                "approval": "Approved"
+              },
+              {
+                "level": 2,
+                "quantity": 1,
+                "approval": "Approved"
+              },
+              {
+                "level": 3,
+                "quantity": 1,
+                "approval": "Approved"
+              },
+              {
+                "level": 4,
+                "quantity": 1,
+                "approval": "Approved"
+              },
+              {
+                "level": 5,
+                "quantity": 1,
+                "approval": "Approved"
+              }
+            ],
+            "dependsOnMachineIds": []
           }
         ],
         "approval": "Approved"
@@ -711,6 +779,39 @@
               {
                 "level": 5,
                 "quantity": 8,
+                "approval": "Approved"
+              }
+            ],
+            "dependsOnMachineIds": []
+          },
+          {
+            "machineId": "machine-warehouse-handler",
+            "role": "optional",
+            "capabilityConfigurationId": null,
+            "quantityByLevel": [
+              {
+                "level": 1,
+                "quantity": 1,
+                "approval": "Approved"
+              },
+              {
+                "level": 2,
+                "quantity": 1,
+                "approval": "Approved"
+              },
+              {
+                "level": 3,
+                "quantity": 1,
+                "approval": "Approved"
+              },
+              {
+                "level": 4,
+                "quantity": 1,
+                "approval": "Approved"
+              },
+              {
+                "level": 5,
+                "quantity": 1,
                 "approval": "Approved"
               }
             ],
@@ -864,6 +965,39 @@
               }
             ],
             "dependsOnMachineIds": []
+          },
+          {
+            "machineId": "machine-warehouse-handler",
+            "role": "optional",
+            "capabilityConfigurationId": null,
+            "quantityByLevel": [
+              {
+                "level": 1,
+                "quantity": 1,
+                "approval": "Approved"
+              },
+              {
+                "level": 2,
+                "quantity": 1,
+                "approval": "Approved"
+              },
+              {
+                "level": 3,
+                "quantity": 1,
+                "approval": "Approved"
+              },
+              {
+                "level": 4,
+                "quantity": 1,
+                "approval": "Approved"
+              },
+              {
+                "level": 5,
+                "quantity": 1,
+                "approval": "Approved"
+              }
+            ],
+            "dependsOnMachineIds": []
           }
         ],
         "approval": "Approved"
@@ -883,7 +1017,7 @@
         "capacityUnit": null,
         "approval": "Approved",
         "notes": "Universe owns structural fit-out; platform-specific balance owns exact power, workforce and production curves unless explicitly approved here.",
-        "maintenanceCapacityM3": 6
+        "maintenanceCapacityM3": 7
       },
       {
         "level": 2,
@@ -898,7 +1032,7 @@
         "capacityUnit": null,
         "approval": "Approved",
         "notes": "Universe owns structural fit-out; platform-specific balance owns exact power, workforce and production curves unless explicitly approved here.",
-        "maintenanceCapacityM3": 9
+        "maintenanceCapacityM3": 10
       },
       {
         "level": 3,
@@ -913,7 +1047,7 @@
         "capacityUnit": null,
         "approval": "Approved",
         "notes": "Universe owns structural fit-out; platform-specific balance owns exact power, workforce and production curves unless explicitly approved here.",
-        "maintenanceCapacityM3": 13
+        "maintenanceCapacityM3": 14
       },
       {
         "level": 4,
@@ -928,7 +1062,7 @@
         "capacityUnit": null,
         "approval": "Approved",
         "notes": "Universe owns structural fit-out; platform-specific balance owns exact power, workforce and production curves unless explicitly approved here.",
-        "maintenanceCapacityM3": 20
+        "maintenanceCapacityM3": 21
       },
       {
         "level": 5,
@@ -943,7 +1077,7 @@
         "capacityUnit": null,
         "approval": "Approved",
         "notes": "Universe owns structural fit-out; platform-specific balance owns exact power, workforce and production curves unless explicitly approved here.",
-        "maintenanceCapacityM3": 31
+        "maintenanceCapacityM3": 32
       }
     ],
     "directPartRequirements": [],
@@ -999,6 +1133,7 @@
       "machine-conveyor-machine",
       "machine-mine-ventilation",
       "machine-pump-machine",
+      "machine-warehouse-handler",
       "machine-substance-analyser",
       "machine-filtration-machine"
     ],
@@ -1176,6 +1311,39 @@
               }
             ],
             "dependsOnMachineIds": []
+          },
+          {
+            "machineId": "machine-warehouse-handler",
+            "role": "optional",
+            "capabilityConfigurationId": null,
+            "quantityByLevel": [
+              {
+                "level": 1,
+                "quantity": 1,
+                "approval": "Approved"
+              },
+              {
+                "level": 2,
+                "quantity": 1,
+                "approval": "Approved"
+              },
+              {
+                "level": 3,
+                "quantity": 1,
+                "approval": "Approved"
+              },
+              {
+                "level": 4,
+                "quantity": 1,
+                "approval": "Approved"
+              },
+              {
+                "level": 5,
+                "quantity": 1,
+                "approval": "Approved"
+              }
+            ],
+            "dependsOnMachineIds": []
           }
         ],
         "approval": "Approved"
@@ -1319,6 +1487,39 @@
               {
                 "level": 5,
                 "quantity": 0,
+                "approval": "Approved"
+              }
+            ],
+            "dependsOnMachineIds": []
+          },
+          {
+            "machineId": "machine-warehouse-handler",
+            "role": "optional",
+            "capabilityConfigurationId": null,
+            "quantityByLevel": [
+              {
+                "level": 1,
+                "quantity": 1,
+                "approval": "Approved"
+              },
+              {
+                "level": 2,
+                "quantity": 1,
+                "approval": "Approved"
+              },
+              {
+                "level": 3,
+                "quantity": 1,
+                "approval": "Approved"
+              },
+              {
+                "level": 4,
+                "quantity": 1,
+                "approval": "Approved"
+              },
+              {
+                "level": 5,
+                "quantity": 1,
                 "approval": "Approved"
               }
             ],
@@ -1472,6 +1673,39 @@
               }
             ],
             "dependsOnMachineIds": []
+          },
+          {
+            "machineId": "machine-warehouse-handler",
+            "role": "optional",
+            "capabilityConfigurationId": null,
+            "quantityByLevel": [
+              {
+                "level": 1,
+                "quantity": 1,
+                "approval": "Approved"
+              },
+              {
+                "level": 2,
+                "quantity": 1,
+                "approval": "Approved"
+              },
+              {
+                "level": 3,
+                "quantity": 1,
+                "approval": "Approved"
+              },
+              {
+                "level": 4,
+                "quantity": 1,
+                "approval": "Approved"
+              },
+              {
+                "level": 5,
+                "quantity": 1,
+                "approval": "Approved"
+              }
+            ],
+            "dependsOnMachineIds": []
           }
         ],
         "approval": "Approved"
@@ -1621,6 +1855,39 @@
               }
             ],
             "dependsOnMachineIds": []
+          },
+          {
+            "machineId": "machine-warehouse-handler",
+            "role": "optional",
+            "capabilityConfigurationId": null,
+            "quantityByLevel": [
+              {
+                "level": 1,
+                "quantity": 1,
+                "approval": "Approved"
+              },
+              {
+                "level": 2,
+                "quantity": 1,
+                "approval": "Approved"
+              },
+              {
+                "level": 3,
+                "quantity": 1,
+                "approval": "Approved"
+              },
+              {
+                "level": 4,
+                "quantity": 1,
+                "approval": "Approved"
+              },
+              {
+                "level": 5,
+                "quantity": 1,
+                "approval": "Approved"
+              }
+            ],
+            "dependsOnMachineIds": []
           }
         ],
         "approval": "Approved"
@@ -1641,7 +1908,7 @@
         "capacityUnit": null,
         "approval": "Approved",
         "notes": "Universe owns structural fit-out; platform-specific balance owns exact power, workforce and production curves unless explicitly approved here.",
-        "maintenanceCapacityM3": 6
+        "maintenanceCapacityM3": 8
       },
       {
         "level": 2,
@@ -1657,7 +1924,7 @@
         "capacityUnit": null,
         "approval": "Approved",
         "notes": "Universe owns structural fit-out; platform-specific balance owns exact power, workforce and production curves unless explicitly approved here.",
-        "maintenanceCapacityM3": 11
+        "maintenanceCapacityM3": 12
       },
       {
         "level": 3,
@@ -1673,7 +1940,7 @@
         "capacityUnit": null,
         "approval": "Approved",
         "notes": "Universe owns structural fit-out; platform-specific balance owns exact power, workforce and production curves unless explicitly approved here.",
-        "maintenanceCapacityM3": 15
+        "maintenanceCapacityM3": 16
       },
       {
         "level": 4,
@@ -1689,7 +1956,7 @@
         "capacityUnit": null,
         "approval": "Approved",
         "notes": "Universe owns structural fit-out; platform-specific balance owns exact power, workforce and production curves unless explicitly approved here.",
-        "maintenanceCapacityM3": 24
+        "maintenanceCapacityM3": 25
       },
       {
         "level": 5,
@@ -1705,7 +1972,7 @@
         "capacityUnit": null,
         "approval": "Approved",
         "notes": "Universe owns structural fit-out; platform-specific balance owns exact power, workforce and production curves unless explicitly approved here.",
-        "maintenanceCapacityM3": 37
+        "maintenanceCapacityM3": 39
       }
     ],
     "directPartRequirements": [],
@@ -7617,7 +7884,7 @@
         },
         "approval": "Approved",
         "notes": "User-approved initial physical storage baseline, 26 November 2026; construction totals cumulative, upgrades debit difference. No active goods transfer in this feature.",
-        "maintenanceCapacityM3": 2
+        "maintenanceCapacityM3": 3
       },
       {
         "level": 2,
@@ -7661,7 +7928,7 @@
         },
         "approval": "Approved",
         "notes": "User-approved initial physical storage baseline, 26 November 2026; construction totals cumulative, upgrades debit difference. No active goods transfer in this feature.",
-        "maintenanceCapacityM3": 3
+        "maintenanceCapacityM3": 5
       },
       {
         "level": 3,
@@ -7705,7 +7972,7 @@
         },
         "approval": "Approved",
         "notes": "User-approved initial physical storage baseline, 26 November 2026; construction totals cumulative, upgrades debit difference. No active goods transfer in this feature.",
-        "maintenanceCapacityM3": 4
+        "maintenanceCapacityM3": 6
       },
       {
         "level": 4,
@@ -7749,7 +8016,7 @@
         },
         "approval": "Approved",
         "notes": "User-approved initial physical storage baseline, 26 November 2026; construction totals cumulative, upgrades debit difference. No active goods transfer in this feature.",
-        "maintenanceCapacityM3": 5
+        "maintenanceCapacityM3": 7
       },
       {
         "level": 5,
@@ -7793,7 +8060,7 @@
         },
         "approval": "Approved",
         "notes": "User-approved initial physical storage baseline, 26 November 2026; construction totals cumulative, upgrades debit difference. No active goods transfer in this feature.",
-        "maintenanceCapacityM3": 8
+        "maintenanceCapacityM3": 10
       }
     ],
     "directPartRequirements": [],

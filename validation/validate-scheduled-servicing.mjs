@@ -89,25 +89,25 @@ const buildings=await load('buildings');
 const buildingById=new Map(buildings.map(x=>[x.id,x]));
 const capacities={
   "building-quarry": [
-    4,
-    6,
-    8,
-    13,
-    19
+    5,
+    7,
+    10,
+    14,
+    20
   ],
   "building-simple-pit-mine": [
-    6,
-    9,
-    13,
-    20,
-    31
+    7,
+    10,
+    14,
+    21,
+    32
   ],
   "building-deep-mine": [
-    6,
-    11,
-    15,
-    24,
-    37
+    8,
+    12,
+    16,
+    25,
+    39
   ],
   "building-basic-refinery": [
     6,
@@ -117,11 +117,11 @@ const capacities={
     27
   ],
   "building-warehouse": [
-    2,
     3,
-    4,
     5,
-    8
+    6,
+    7,
+    10
   ],
   "building-stockpile": [
     3,
@@ -154,3 +154,23 @@ assert.ok(port.levelProfiles.every(l=>l.capacity===l.freightCapacityM3+l.mainten
 assert.equal(substances.find(x=>x.id===ids[0]).densityKgPerM3,800);
 assert.equal(substances.find(x=>x.id===ids[1]).densityKgPerM3,950);
 console.log('Validated protected maintenance capacities and unchanged power/port allocations.');
+
+// A03: exact optional slot; no change to required roles or production counts.
+for(const id of ["building-quarry","building-simple-pit-mine","building-deep-mine"]){
+ const building=buildingById.get(id);
+ assert.ok(building.machineIds.includes('machine-warehouse-handler'));
+ for(const config of building.equipmentConfigurations){
+  const rows=config.equipment.filter(x=>x.machineId==='machine-warehouse-handler');
+  assert.equal(rows.length,1,id+'/'+config.id);
+  assert.equal(rows[0].role,'optional');
+  assert.equal(rows[0].capabilityConfigurationId,null);
+  assert.deepEqual(rows[0].quantityByLevel,config.applicableLevels.map(level=>({level,quantity:1,approval:'Approved'})));
+  assert.deepEqual(rows[0].dependsOnMachineIds,[]);
+ }
+}
+const warehouse=buildingById.get('building-warehouse').equipmentConfigurations[0];
+assert.deepEqual(warehouse.equipment.find(x=>x.machineId==='machine-warehouse-handler').quantityByLevel.map(x=>x.quantity),[1,2,3,4,6]);
+const crane=warehouse.equipment.find(x=>x.machineId==='machine-assembly-crane');
+assert.equal(crane.role,'optional');
+assert.deepEqual(crane.quantityByLevel.map(x=>x.quantity),[1,1,1,1,1]);
+console.log('Validated A03/A04 extraction handler slots and revised maintenance capacities without changing required fit-outs.');
