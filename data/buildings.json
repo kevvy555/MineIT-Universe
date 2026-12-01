@@ -278,7 +278,8 @@
         "capacity": null,
         "capacityUnit": null,
         "approval": "Approved",
-        "notes": "Universe owns structural fit-out; platform-specific balance owns exact power, workforce and production curves unless explicitly approved here."
+        "notes": "Universe owns structural fit-out; platform-specific balance owns exact power, workforce and production curves unless explicitly approved here.",
+        "maintenanceCapacityM3": 4
       },
       {
         "level": 2,
@@ -290,7 +291,8 @@
         "capacity": null,
         "capacityUnit": null,
         "approval": "Approved",
-        "notes": "Universe owns structural fit-out; platform-specific balance owns exact power, workforce and production curves unless explicitly approved here."
+        "notes": "Universe owns structural fit-out; platform-specific balance owns exact power, workforce and production curves unless explicitly approved here.",
+        "maintenanceCapacityM3": 6
       },
       {
         "level": 3,
@@ -302,7 +304,8 @@
         "capacity": null,
         "capacityUnit": null,
         "approval": "Approved",
-        "notes": "Universe owns structural fit-out; platform-specific balance owns exact power, workforce and production curves unless explicitly approved here."
+        "notes": "Universe owns structural fit-out; platform-specific balance owns exact power, workforce and production curves unless explicitly approved here.",
+        "maintenanceCapacityM3": 8
       },
       {
         "level": 4,
@@ -314,7 +317,8 @@
         "capacity": null,
         "capacityUnit": null,
         "approval": "Approved",
-        "notes": "Universe owns structural fit-out; platform-specific balance owns exact power, workforce and production curves unless explicitly approved here."
+        "notes": "Universe owns structural fit-out; platform-specific balance owns exact power, workforce and production curves unless explicitly approved here.",
+        "maintenanceCapacityM3": 13
       },
       {
         "level": 5,
@@ -326,7 +330,8 @@
         "capacity": null,
         "capacityUnit": null,
         "approval": "Approved",
-        "notes": "Universe owns structural fit-out; platform-specific balance owns exact power, workforce and production curves unless explicitly approved here."
+        "notes": "Universe owns structural fit-out; platform-specific balance owns exact power, workforce and production curves unless explicitly approved here.",
+        "maintenanceCapacityM3": 19
       }
     ],
     "directPartRequirements": [],
@@ -877,7 +882,8 @@
         "capacity": null,
         "capacityUnit": null,
         "approval": "Approved",
-        "notes": "Universe owns structural fit-out; platform-specific balance owns exact power, workforce and production curves unless explicitly approved here."
+        "notes": "Universe owns structural fit-out; platform-specific balance owns exact power, workforce and production curves unless explicitly approved here.",
+        "maintenanceCapacityM3": 6
       },
       {
         "level": 2,
@@ -891,7 +897,8 @@
         "capacity": null,
         "capacityUnit": null,
         "approval": "Approved",
-        "notes": "Universe owns structural fit-out; platform-specific balance owns exact power, workforce and production curves unless explicitly approved here."
+        "notes": "Universe owns structural fit-out; platform-specific balance owns exact power, workforce and production curves unless explicitly approved here.",
+        "maintenanceCapacityM3": 9
       },
       {
         "level": 3,
@@ -905,7 +912,8 @@
         "capacity": null,
         "capacityUnit": null,
         "approval": "Approved",
-        "notes": "Universe owns structural fit-out; platform-specific balance owns exact power, workforce and production curves unless explicitly approved here."
+        "notes": "Universe owns structural fit-out; platform-specific balance owns exact power, workforce and production curves unless explicitly approved here.",
+        "maintenanceCapacityM3": 13
       },
       {
         "level": 4,
@@ -919,7 +927,8 @@
         "capacity": null,
         "capacityUnit": null,
         "approval": "Approved",
-        "notes": "Universe owns structural fit-out; platform-specific balance owns exact power, workforce and production curves unless explicitly approved here."
+        "notes": "Universe owns structural fit-out; platform-specific balance owns exact power, workforce and production curves unless explicitly approved here.",
+        "maintenanceCapacityM3": 20
       },
       {
         "level": 5,
@@ -933,7 +942,8 @@
         "capacity": null,
         "capacityUnit": null,
         "approval": "Approved",
-        "notes": "Universe owns structural fit-out; platform-specific balance owns exact power, workforce and production curves unless explicitly approved here."
+        "notes": "Universe owns structural fit-out; platform-specific balance owns exact power, workforce and production curves unless explicitly approved here.",
+        "maintenanceCapacityM3": 31
       }
     ],
     "directPartRequirements": [],
@@ -1630,7 +1640,8 @@
         "capacity": null,
         "capacityUnit": null,
         "approval": "Approved",
-        "notes": "Universe owns structural fit-out; platform-specific balance owns exact power, workforce and production curves unless explicitly approved here."
+        "notes": "Universe owns structural fit-out; platform-specific balance owns exact power, workforce and production curves unless explicitly approved here.",
+        "maintenanceCapacityM3": 6
       },
       {
         "level": 2,
@@ -1645,7 +1656,8 @@
         "capacity": null,
         "capacityUnit": null,
         "approval": "Approved",
-        "notes": "Universe owns structural fit-out; platform-specific balance owns exact power, workforce and production curves unless explicitly approved here."
+        "notes": "Universe owns structural fit-out; platform-specific balance owns exact power, workforce and production curves unless explicitly approved here.",
+        "maintenanceCapacityM3": 11
       },
       {
         "level": 3,
@@ -1660,7 +1672,8 @@
         "capacity": null,
         "capacityUnit": null,
         "approval": "Approved",
-        "notes": "Universe owns structural fit-out; platform-specific balance owns exact power, workforce and production curves unless explicitly approved here."
+        "notes": "Universe owns structural fit-out; platform-specific balance owns exact power, workforce and production curves unless explicitly approved here.",
+        "maintenanceCapacityM3": 15
       },
       {
         "level": 4,
@@ -1675,7 +1688,8 @@
         "capacity": null,
         "capacityUnit": null,
         "approval": "Approved",
-        "notes": "Universe owns structural fit-out; platform-specific balance owns exact power, workforce and production curves unless explicitly approved here."
+        "notes": "Universe owns structural fit-out; platform-specific balance owns exact power, workforce and production curves unless explicitly approved here.",
+        "maintenanceCapacityM3": 24
       },
       {
         "level": 5,
@@ -1690,7 +1704,8 @@
         "capacity": null,
         "capacityUnit": null,
         "approval": "Approved",
-        "notes": "Universe owns structural fit-out; platform-specific balance owns exact power, workforce and production curves unless explicitly approved here."
+        "notes": "Universe owns structural fit-out; platform-specific balance owns exact power, workforce and production curves unless explicitly approved here.",
+        "maintenanceCapacityM3": 37
       }
     ],
     "directPartRequirements": [],
@@ -5637,7 +5652,8 @@
           "cumulativeLabourHours": 864
         },
         "approval": "Approved",
-        "notes": "Shared local raw/finished inventory; staffing and power derive from selected installed production and handling Machines. Approved Android #611 N05–N07."
+        "notes": "Shared local raw/finished inventory; staffing and power derive from selected installed production and handling Machines. Approved Android #611 N05–N07.",
+        "maintenanceCapacityM3": 6
       },
       {
         "level": 2,
@@ -5682,7 +5698,8 @@
           "cumulativeLabourHours": 1440
         },
         "approval": "Approved",
-        "notes": "Shared local raw/finished inventory; staffing and power derive from selected installed production and handling Machines. Approved Android #611 N05–N07."
+        "notes": "Shared local raw/finished inventory; staffing and power derive from selected installed production and handling Machines. Approved Android #611 N05–N07.",
+        "maintenanceCapacityM3": 8
       },
       {
         "level": 3,
@@ -5727,7 +5744,8 @@
           "cumulativeLabourHours": 2160
         },
         "approval": "Approved",
-        "notes": "Shared local raw/finished inventory; staffing and power derive from selected installed production and handling Machines. Approved Android #611 N05–N07."
+        "notes": "Shared local raw/finished inventory; staffing and power derive from selected installed production and handling Machines. Approved Android #611 N05–N07.",
+        "maintenanceCapacityM3": 11
       },
       {
         "level": 4,
@@ -5772,7 +5790,8 @@
           "cumulativeLabourHours": 3456
         },
         "approval": "Approved",
-        "notes": "Shared local raw/finished inventory; staffing and power derive from selected installed production and handling Machines. Approved Android #611 N05–N07."
+        "notes": "Shared local raw/finished inventory; staffing and power derive from selected installed production and handling Machines. Approved Android #611 N05–N07.",
+        "maintenanceCapacityM3": 19
       },
       {
         "level": 5,
@@ -5817,7 +5836,8 @@
           "cumulativeLabourHours": 5760
         },
         "approval": "Approved",
-        "notes": "Shared local raw/finished inventory; staffing and power derive from selected installed production and handling Machines. Approved Android #611 N05–N07."
+        "notes": "Shared local raw/finished inventory; staffing and power derive from selected installed production and handling Machines. Approved Android #611 N05–N07.",
+        "maintenanceCapacityM3": 27
       }
     ],
     "directPartRequirements": [],
@@ -7156,7 +7176,8 @@
           "cumulativeLabourHours": 70
         },
         "approval": "Approved",
-        "notes": "User-approved initial physical storage baseline, 26 November 2026; construction totals cumulative, upgrades debit difference. No active goods transfer in this feature."
+        "notes": "User-approved initial physical storage baseline, 26 November 2026; construction totals cumulative, upgrades debit difference. No active goods transfer in this feature.",
+        "maintenanceCapacityM3": 3
       },
       {
         "level": 2,
@@ -7181,7 +7202,8 @@
           "cumulativeLabourHours": 140
         },
         "approval": "Approved",
-        "notes": "User-approved initial physical storage baseline, 26 November 2026; construction totals cumulative, upgrades debit difference. No active goods transfer in this feature."
+        "notes": "User-approved initial physical storage baseline, 26 November 2026; construction totals cumulative, upgrades debit difference. No active goods transfer in this feature.",
+        "maintenanceCapacityM3": 3
       },
       {
         "level": 3,
@@ -7206,7 +7228,8 @@
           "cumulativeLabourHours": 210
         },
         "approval": "Approved",
-        "notes": "User-approved initial physical storage baseline, 26 November 2026; construction totals cumulative, upgrades debit difference. No active goods transfer in this feature."
+        "notes": "User-approved initial physical storage baseline, 26 November 2026; construction totals cumulative, upgrades debit difference. No active goods transfer in this feature.",
+        "maintenanceCapacityM3": 3
       },
       {
         "level": 4,
@@ -7231,7 +7254,8 @@
           "cumulativeLabourHours": 280
         },
         "approval": "Approved",
-        "notes": "User-approved initial physical storage baseline, 26 November 2026; construction totals cumulative, upgrades debit difference. No active goods transfer in this feature."
+        "notes": "User-approved initial physical storage baseline, 26 November 2026; construction totals cumulative, upgrades debit difference. No active goods transfer in this feature.",
+        "maintenanceCapacityM3": 3
       },
       {
         "level": 5,
@@ -7256,7 +7280,8 @@
           "cumulativeLabourHours": 420
         },
         "approval": "Approved",
-        "notes": "User-approved initial physical storage baseline, 26 November 2026; construction totals cumulative, upgrades debit difference. No active goods transfer in this feature."
+        "notes": "User-approved initial physical storage baseline, 26 November 2026; construction totals cumulative, upgrades debit difference. No active goods transfer in this feature.",
+        "maintenanceCapacityM3": 3
       },
       {
         "level": 6,
@@ -7281,7 +7306,8 @@
           "cumulativeLabourHours": 700
         },
         "approval": "Approved",
-        "notes": "User-approved initial physical storage baseline, 26 November 2026; construction totals cumulative, upgrades debit difference. No active goods transfer in this feature."
+        "notes": "User-approved initial physical storage baseline, 26 November 2026; construction totals cumulative, upgrades debit difference. No active goods transfer in this feature.",
+        "maintenanceCapacityM3": 3
       },
       {
         "level": 7,
@@ -7306,7 +7332,8 @@
           "cumulativeLabourHours": 1050
         },
         "approval": "Approved",
-        "notes": "User-approved initial physical storage baseline, 26 November 2026; construction totals cumulative, upgrades debit difference. No active goods transfer in this feature."
+        "notes": "User-approved initial physical storage baseline, 26 November 2026; construction totals cumulative, upgrades debit difference. No active goods transfer in this feature.",
+        "maintenanceCapacityM3": 3
       },
       {
         "level": 8,
@@ -7331,7 +7358,8 @@
           "cumulativeLabourHours": 1680
         },
         "approval": "Approved",
-        "notes": "User-approved initial physical storage baseline, 26 November 2026; construction totals cumulative, upgrades debit difference. No active goods transfer in this feature."
+        "notes": "User-approved initial physical storage baseline, 26 November 2026; construction totals cumulative, upgrades debit difference. No active goods transfer in this feature.",
+        "maintenanceCapacityM3": 3
       },
       {
         "level": 9,
@@ -7356,7 +7384,8 @@
           "cumulativeLabourHours": 2450
         },
         "approval": "Approved",
-        "notes": "User-approved initial physical storage baseline, 26 November 2026; construction totals cumulative, upgrades debit difference. No active goods transfer in this feature."
+        "notes": "User-approved initial physical storage baseline, 26 November 2026; construction totals cumulative, upgrades debit difference. No active goods transfer in this feature.",
+        "maintenanceCapacityM3": 3
       },
       {
         "level": 10,
@@ -7381,7 +7410,8 @@
           "cumulativeLabourHours": 4200
         },
         "approval": "Approved",
-        "notes": "User-approved initial physical storage baseline, 26 November 2026; construction totals cumulative, upgrades debit difference. No active goods transfer in this feature."
+        "notes": "User-approved initial physical storage baseline, 26 November 2026; construction totals cumulative, upgrades debit difference. No active goods transfer in this feature.",
+        "maintenanceCapacityM3": 3
       }
     ],
     "directPartRequirements": [],
@@ -7586,7 +7616,8 @@
           "cumulativeLabourHours": 324
         },
         "approval": "Approved",
-        "notes": "User-approved initial physical storage baseline, 26 November 2026; construction totals cumulative, upgrades debit difference. No active goods transfer in this feature."
+        "notes": "User-approved initial physical storage baseline, 26 November 2026; construction totals cumulative, upgrades debit difference. No active goods transfer in this feature.",
+        "maintenanceCapacityM3": 2
       },
       {
         "level": 2,
@@ -7629,7 +7660,8 @@
           "cumulativeLabourHours": 588
         },
         "approval": "Approved",
-        "notes": "User-approved initial physical storage baseline, 26 November 2026; construction totals cumulative, upgrades debit difference. No active goods transfer in this feature."
+        "notes": "User-approved initial physical storage baseline, 26 November 2026; construction totals cumulative, upgrades debit difference. No active goods transfer in this feature.",
+        "maintenanceCapacityM3": 3
       },
       {
         "level": 3,
@@ -7672,7 +7704,8 @@
           "cumulativeLabourHours": 840
         },
         "approval": "Approved",
-        "notes": "User-approved initial physical storage baseline, 26 November 2026; construction totals cumulative, upgrades debit difference. No active goods transfer in this feature."
+        "notes": "User-approved initial physical storage baseline, 26 November 2026; construction totals cumulative, upgrades debit difference. No active goods transfer in this feature.",
+        "maintenanceCapacityM3": 4
       },
       {
         "level": 4,
@@ -7715,7 +7748,8 @@
           "cumulativeLabourHours": 1080
         },
         "approval": "Approved",
-        "notes": "User-approved initial physical storage baseline, 26 November 2026; construction totals cumulative, upgrades debit difference. No active goods transfer in this feature."
+        "notes": "User-approved initial physical storage baseline, 26 November 2026; construction totals cumulative, upgrades debit difference. No active goods transfer in this feature.",
+        "maintenanceCapacityM3": 5
       },
       {
         "level": 5,
@@ -7758,7 +7792,8 @@
           "cumulativeLabourHours": 1560
         },
         "approval": "Approved",
-        "notes": "User-approved initial physical storage baseline, 26 November 2026; construction totals cumulative, upgrades debit difference. No active goods transfer in this feature."
+        "notes": "User-approved initial physical storage baseline, 26 November 2026; construction totals cumulative, upgrades debit difference. No active goods transfer in this feature.",
+        "maintenanceCapacityM3": 8
       }
     ],
     "directPartRequirements": [],

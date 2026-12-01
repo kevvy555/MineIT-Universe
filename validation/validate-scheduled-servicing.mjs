@@ -84,3 +84,73 @@ for(const machine of machines){
 }
 assert.equal(count,11);
 console.log('Validated '+count+' exact scheduled machinery service profiles, canonical kg materials, no duplicated hourly fluid consumption.');
+
+const buildings=await load('buildings');
+const buildingById=new Map(buildings.map(x=>[x.id,x]));
+const capacities={
+  "building-quarry": [
+    4,
+    6,
+    8,
+    13,
+    19
+  ],
+  "building-simple-pit-mine": [
+    6,
+    9,
+    13,
+    20,
+    31
+  ],
+  "building-deep-mine": [
+    6,
+    11,
+    15,
+    24,
+    37
+  ],
+  "building-basic-refinery": [
+    6,
+    8,
+    11,
+    19,
+    27
+  ],
+  "building-warehouse": [
+    2,
+    3,
+    4,
+    5,
+    8
+  ],
+  "building-stockpile": [
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3
+  ]
+};
+for(const [id,expected] of Object.entries(capacities)){
+ const row=buildingById.get(id);
+ assert.deepEqual(row.levelProfiles.map(l=>l.level),expected.map((_,i)=>i+1),id);
+ assert.deepEqual(row.levelProfiles.map(l=>l.maintenanceCapacityM3),expected,id);
+ assert.ok(row.levelProfiles.every(l=>Number.isFinite(l.maintenanceCapacityM3)&&l.maintenanceCapacityM3>0),id);
+}
+const plant=buildingById.get('building-power-plant');
+assert.equal(plant.mobileMineInitialBalance.solidFuelStorageFraction,.9);
+assert.deepEqual(plant.levelProfiles.map(l=>l.capacity),[30,60,90,150,240]);
+assert.ok(plant.levelProfiles.every(l=>l.maintenanceCapacityM3===undefined),'Do not add plant capacity twice');
+const port=buildingById.get('building-spaceport');
+assert.equal(port.mobileLandingDesignation.storageCapacityM3,0);
+assert.deepEqual(port.levelProfiles.map(l=>l.maintenanceCapacityM3),[18,36,54,72,108]);
+assert.deepEqual(port.levelProfiles.map(l=>l.freightCapacityM3),[162,324,486,648,972]);
+assert.ok(port.levelProfiles.every(l=>l.capacity===l.freightCapacityM3+l.maintenanceCapacityM3));
+assert.equal(substances.find(x=>x.id===ids[0]).densityKgPerM3,800);
+assert.equal(substances.find(x=>x.id===ids[1]).densityKgPerM3,950);
+console.log('Validated protected maintenance capacities and unchanged power/port allocations.');
