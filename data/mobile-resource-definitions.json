@@ -456,13 +456,15 @@
       "promptDescription": "1:1 MineIT Mobile resource icon for Crude Oil. Translate this resource's physical identity into a compact, instantly recognisable game inventory/resource icon: full-bleed viscous black-brown crude oil surface, heavy iridescent hydrocarbon sheen and slow rippling texture. Match the established MineIT Android resource-art style: a single centred resource symbol or specimen, polished semi-realistic 3D/digital game art with simplified sculpted or faceted forms, strong clean silhouette, object filling roughly 65-75% of the square, dark navy-to-black radial vignette background, soft electric-blue/cyan halo behind the subject, cool blue rim lighting, crisp white/specular highlights and a restrained luminous edge. Keep it highly readable at 128x128. This is stylised game icon art, not photorealism. Do not show a geological scene, embedded rock face, landscape, table, tray, crate, bottle, jar, machinery, people, UI, text, logo or border. Do not scatter multiple loose samples around the frame. For gases, liquids or diffuse resources, create a compact iconic visual form without using a container.",
       "notes": "MineIT Mobile resource icon art. Match the established Android resource icon language: centred isolated subject, strong silhouette, dark navy vignette, blue/cyan halo and cool rim glow; readable at 128x128. Generate/store a 1:1 native lossless PNG at assets/art/universe/resources/Originals/mobile-resource-crude-oil.png and a same-composition WebP at this key. Canonical PNG and WebP migrated from the existing MineIT Android resource artwork."
     },
-    "massPerUnitKg": null,
-    "densityKgPerM3": null,
-    "storageBuildingIds": [],
+    "massPerUnitKg": 50,
+    "densityKgPerM3": 850,
+    "storageBuildingIds": [
+      "building-extraction-rig"
+    ],
     "stockpileShape": null,
     "fieldApprovalStatuses": {
-      "massPerUnitKg": "Not Reviewed",
-      "densityKgPerM3": "Not Reviewed",
+      "massPerUnitKg": "Approved",
+      "densityKgPerM3": "Approved",
       "storageBuildingIds": "Approved",
       "stockpileShape": "Not Reviewed"
     },
@@ -496,13 +498,15 @@
       "promptDescription": "1:1 MineIT Mobile resource icon for Natural Gas. Translate this resource's physical identity into a compact, instantly recognisable game inventory/resource icon: full-bleed turbulent transparent gas plume visualisation with subtle cool-grey density gradients, no flame, no vessel. Match the established MineIT Android resource-art style: a single centred resource symbol or specimen, polished semi-realistic 3D/digital game art with simplified sculpted or faceted forms, strong clean silhouette, object filling roughly 65-75% of the square, dark navy-to-black radial vignette background, soft electric-blue/cyan halo behind the subject, cool blue rim lighting, crisp white/specular highlights and a restrained luminous edge. Keep it highly readable at 128x128. This is stylised game icon art, not photorealism. Do not show a geological scene, embedded rock face, landscape, table, tray, crate, bottle, jar, machinery, people, UI, text, logo or border. Do not scatter multiple loose samples around the frame. For gases, liquids or diffuse resources, create a compact iconic visual form without using a container.",
       "notes": "MineIT Mobile resource icon art. Match the established Android resource icon language: centred isolated subject, strong silhouette, dark navy vignette, blue/cyan halo and cool rim glow; readable at 128x128. Generate/store a 1:1 native lossless PNG at assets/art/universe/resources/Originals/mobile-resource-natural-gas.png and a same-composition WebP at this key. Canonical PNG and WebP migrated from the existing MineIT Android resource artwork."
     },
-    "massPerUnitKg": null,
-    "densityKgPerM3": null,
-    "storageBuildingIds": [],
+    "massPerUnitKg": 10,
+    "densityKgPerM3": 150,
+    "storageBuildingIds": [
+      "building-extraction-rig"
+    ],
     "stockpileShape": null,
     "fieldApprovalStatuses": {
-      "massPerUnitKg": "Not Reviewed",
-      "densityKgPerM3": "Not Reviewed",
+      "massPerUnitKg": "Approved",
+      "densityKgPerM3": "Approved",
       "storageBuildingIds": "Approved",
       "stockpileShape": "Not Reviewed"
     },
@@ -536,13 +540,15 @@
       "promptDescription": "1:1 MineIT Mobile resource icon for Hydrogen. Translate this resource's physical identity into a compact, instantly recognisable game inventory/resource icon: full-bleed diffuse hydrogen gas visualisation, almost colourless with faint cool blue-white density gradients and wispy turbulence, no vessel. Match the established MineIT Android resource-art style: a single centred resource symbol or specimen, polished semi-realistic 3D/digital game art with simplified sculpted or faceted forms, strong clean silhouette, object filling roughly 65-75% of the square, dark navy-to-black radial vignette background, soft electric-blue/cyan halo behind the subject, cool blue rim lighting, crisp white/specular highlights and a restrained luminous edge. Keep it highly readable at 128x128. This is stylised game icon art, not photorealism. Do not show a geological scene, embedded rock face, landscape, table, tray, crate, bottle, jar, machinery, people, UI, text, logo or border. Do not scatter multiple loose samples around the frame. For gases, liquids or diffuse resources, create a compact iconic visual form without using a container.",
       "notes": "MineIT Mobile resource icon art. Match the established Android resource icon language: centred isolated subject, strong silhouette, dark navy vignette, blue/cyan halo and cool rim glow; readable at 128x128. Generate/store a 1:1 native lossless PNG at assets/art/universe/resources/Originals/mobile-resource-hydrogen.png and a same-composition WebP at this key. Canonical PNG newly generated from image.promptDescription on 2026-10-06; WebP derived from that original."
     },
-    "massPerUnitKg": null,
-    "densityKgPerM3": null,
-    "storageBuildingIds": [],
+    "massPerUnitKg": 1,
+    "densityKgPerM3": 15,
+    "storageBuildingIds": [
+      "building-extraction-rig"
+    ],
     "stockpileShape": null,
     "fieldApprovalStatuses": {
-      "massPerUnitKg": "Not Reviewed",
-      "densityKgPerM3": "Not Reviewed",
+      "massPerUnitKg": "Approved",
+      "densityKgPerM3": "Approved",
       "storageBuildingIds": "Approved",
       "stockpileShape": "Not Reviewed"
     },

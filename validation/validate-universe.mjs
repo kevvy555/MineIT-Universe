@@ -802,13 +802,14 @@ for (const item of tacticalAssets) {
 const positivePhysical = value => Number.isFinite(value) && value > 0;
 const standaloneStorageIds = new Set(['building-stockpile', 'building-warehouse']);
 const supportedStorageIds = new Set([...standaloneStorageIds, 'building-power-plant']);
+const rigFluidIds = new Set(['mobile-resource-crude-oil', 'mobile-resource-natural-gas', 'mobile-resource-hydrogen']);
 const powerPlantFuelIds = new Set(['mobile-resource-biomass', 'mobile-resource-peat', 'mobile-resource-coal']);
 for (const record of [...(collections.mobileResourceDefinitions ?? []), ...(collections.namedSubstances ?? [])]) {
   const { massPerUnitKg: mass, densityKgPerM3: density, storageBuildingIds: ids, stockpileShape: shape } = record;
   const status = record.fieldApprovalStatuses ?? {};
   if ((mass === null) !== (density === null) || (mass !== null && (!positivePhysical(mass) || !positivePhysical(density)))) errors.push(`${record.id}: invalid physical mass/density pair.`);
   if (Object.hasOwn(record, 'storageVolumeM3')) errors.push(`${record.id}: substance volume must be derived, not independently authored.`);
-  if (!Array.isArray(ids) || new Set(ids).size !== ids.length || ids.some(id => !supportedStorageIds.has(id))) {
+  if (!Array.isArray(ids) || new Set(ids).size !== ids.length || ids.some(id => !supportedStorageIds.has(id) && !(id === 'building-extraction-rig' && rigFluidIds.has(record.id)))) {
     errors.push(`${record.id}: invalid explicit storage compatibility.`);
     continue;
   }

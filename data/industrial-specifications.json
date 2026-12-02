@@ -685,6 +685,464 @@
         "engineering-visitor": "medium"
       },
       "internalPowerAndMachineSuppliesAssumed": true
+    },
+    "mobileBuildingStorage": {
+      "approval": "Approved",
+      "basis": "MineIT-Android #795, D01–D04 approved 2 December 2026; feature #790",
+      "scope": "Mobile-specific ordinary storage and optional handling profiles; do not replace generic building level profiles or production capacity. Existing warehouse, stockpile, refinery, power and port profiles remain in their canonical building records.",
+      "profiles": [
+        {
+          "buildingId": "building-accommodation-building",
+          "levels": [
+            {
+              "level": 1,
+              "resourceCapacityM3": 6,
+              "maintenanceCapacityM3": 2
+            },
+            {
+              "level": 2,
+              "resourceCapacityM3": 12,
+              "maintenanceCapacityM3": 2
+            },
+            {
+              "level": 3,
+              "resourceCapacityM3": 24,
+              "maintenanceCapacityM3": 2
+            },
+            {
+              "level": 4,
+              "resourceCapacityM3": 36,
+              "maintenanceCapacityM3": 2
+            },
+            {
+              "level": 5,
+              "resourceCapacityM3": 60,
+              "maintenanceCapacityM3": 2
+            }
+          ],
+          "optionalHandlingRoles": [
+            {
+              "machineId": "machine-warehouse-handler",
+              "maximumPerLevel": 1
+            },
+            {
+              "machineId": "machine-bulk-stacker",
+              "maximumPerLevel": 1
+            }
+          ]
+        },
+        {
+          "buildingId": "building-headquarters",
+          "levels": [
+            {
+              "level": 1,
+              "resourceCapacityM3": 3,
+              "maintenanceCapacityM3": 2
+            },
+            {
+              "level": 2,
+              "resourceCapacityM3": 6,
+              "maintenanceCapacityM3": 2
+            },
+            {
+              "level": 3,
+              "resourceCapacityM3": 9,
+              "maintenanceCapacityM3": 2
+            },
+            {
+              "level": 4,
+              "resourceCapacityM3": 12,
+              "maintenanceCapacityM3": 2
+            },
+            {
+              "level": 5,
+              "resourceCapacityM3": 15,
+              "maintenanceCapacityM3": 2
+            }
+          ],
+          "optionalHandlingRoles": [
+            {
+              "machineId": "machine-warehouse-handler",
+              "maximumPerLevel": 1
+            },
+            {
+              "machineId": "machine-bulk-stacker",
+              "maximumPerLevel": 1
+            }
+          ]
+        },
+        {
+          "buildingId": "building-industry",
+          "levels": [
+            {
+              "level": 1,
+              "resourceCapacityM3": 12,
+              "maintenanceCapacityM3": 2
+            },
+            {
+              "level": 2,
+              "resourceCapacityM3": 24,
+              "maintenanceCapacityM3": 2
+            },
+            {
+              "level": 3,
+              "resourceCapacityM3": 36,
+              "maintenanceCapacityM3": 2
+            },
+            {
+              "level": 4,
+              "resourceCapacityM3": 60,
+              "maintenanceCapacityM3": 2
+            },
+            {
+              "level": 5,
+              "resourceCapacityM3": 90,
+              "maintenanceCapacityM3": 2
+            }
+          ],
+          "optionalHandlingRoles": [
+            {
+              "machineId": "machine-warehouse-handler",
+              "maximumPerLevel": 1
+            },
+            {
+              "machineId": "machine-bulk-stacker",
+              "maximumPerLevel": 1
+            }
+          ]
+        },
+        {
+          "buildingId": "building-farm",
+          "levels": [
+            {
+              "level": 1,
+              "resourceCapacityM3": 6,
+              "maintenanceCapacityM3": 2
+            },
+            {
+              "level": 2,
+              "resourceCapacityM3": 12,
+              "maintenanceCapacityM3": 2
+            },
+            {
+              "level": 3,
+              "resourceCapacityM3": 18,
+              "maintenanceCapacityM3": 2
+            },
+            {
+              "level": 4,
+              "resourceCapacityM3": 24,
+              "maintenanceCapacityM3": 2
+            },
+            {
+              "level": 5,
+              "resourceCapacityM3": 30,
+              "maintenanceCapacityM3": 2
+            }
+          ],
+          "optionalHandlingRoles": [
+            {
+              "machineId": "machine-warehouse-handler",
+              "maximumPerLevel": 1
+            },
+            {
+              "machineId": "machine-bulk-stacker",
+              "maximumPerLevel": 1
+            }
+          ]
+        },
+        {
+          "buildingId": "building-ranch",
+          "levels": [
+            {
+              "level": 1,
+              "resourceCapacityM3": 6,
+              "maintenanceCapacityM3": 2
+            },
+            {
+              "level": 2,
+              "resourceCapacityM3": 12,
+              "maintenanceCapacityM3": 2
+            },
+            {
+              "level": 3,
+              "resourceCapacityM3": 18,
+              "maintenanceCapacityM3": 2
+            },
+            {
+              "level": 4,
+              "resourceCapacityM3": 24,
+              "maintenanceCapacityM3": 2
+            },
+            {
+              "level": 5,
+              "resourceCapacityM3": 30,
+              "maintenanceCapacityM3": 2
+            }
+          ],
+          "optionalHandlingRoles": [
+            {
+              "machineId": "machine-warehouse-handler",
+              "maximumPerLevel": 1
+            },
+            {
+              "machineId": "machine-bulk-stacker",
+              "maximumPerLevel": 1
+            }
+          ]
+        },
+        {
+          "buildingId": "building-bio-harvester",
+          "levels": [
+            {
+              "level": 1,
+              "resourceCapacityM3": 6,
+              "maintenanceCapacityM3": 2
+            },
+            {
+              "level": 2,
+              "resourceCapacityM3": 12,
+              "maintenanceCapacityM3": 2
+            },
+            {
+              "level": 3,
+              "resourceCapacityM3": 18,
+              "maintenanceCapacityM3": 2
+            },
+            {
+              "level": 4,
+              "resourceCapacityM3": 24,
+              "maintenanceCapacityM3": 2
+            },
+            {
+              "level": 5,
+              "resourceCapacityM3": 30,
+              "maintenanceCapacityM3": 2
+            }
+          ],
+          "optionalHandlingRoles": [
+            {
+              "machineId": "machine-warehouse-handler",
+              "maximumPerLevel": 1
+            },
+            {
+              "machineId": "machine-bulk-stacker",
+              "maximumPerLevel": 1
+            }
+          ]
+        },
+        {
+          "buildingId": "building-agricultural-dome",
+          "levels": [
+            {
+              "level": 1,
+              "resourceCapacityM3": 6,
+              "maintenanceCapacityM3": 2
+            },
+            {
+              "level": 2,
+              "resourceCapacityM3": 12,
+              "maintenanceCapacityM3": 2
+            },
+            {
+              "level": 3,
+              "resourceCapacityM3": 18,
+              "maintenanceCapacityM3": 2
+            },
+            {
+              "level": 4,
+              "resourceCapacityM3": 24,
+              "maintenanceCapacityM3": 2
+            },
+            {
+              "level": 5,
+              "resourceCapacityM3": 30,
+              "maintenanceCapacityM3": 2
+            }
+          ],
+          "optionalHandlingRoles": [
+            {
+              "machineId": "machine-warehouse-handler",
+              "maximumPerLevel": 1
+            },
+            {
+              "machineId": "machine-bulk-stacker",
+              "maximumPerLevel": 1
+            }
+          ]
+        },
+        {
+          "buildingId": "building-algae-facility",
+          "levels": [
+            {
+              "level": 1,
+              "resourceCapacityM3": 6,
+              "maintenanceCapacityM3": 2
+            },
+            {
+              "level": 2,
+              "resourceCapacityM3": 12,
+              "maintenanceCapacityM3": 2
+            },
+            {
+              "level": 3,
+              "resourceCapacityM3": 18,
+              "maintenanceCapacityM3": 2
+            },
+            {
+              "level": 4,
+              "resourceCapacityM3": 24,
+              "maintenanceCapacityM3": 2
+            },
+            {
+              "level": 5,
+              "resourceCapacityM3": 30,
+              "maintenanceCapacityM3": 2
+            }
+          ],
+          "optionalHandlingRoles": [
+            {
+              "machineId": "machine-warehouse-handler",
+              "maximumPerLevel": 1
+            },
+            {
+              "machineId": "machine-bulk-stacker",
+              "maximumPerLevel": 1
+            }
+          ]
+        },
+        {
+          "buildingId": "building-collection-camp",
+          "levels": [
+            {
+              "level": 1,
+              "resourceCapacityM3": 3,
+              "maintenanceCapacityM3": 2
+            }
+          ],
+          "optionalHandlingRoles": [
+            {
+              "machineId": "machine-warehouse-handler",
+              "maximumPerLevel": 1
+            },
+            {
+              "machineId": "machine-bulk-stacker",
+              "maximumPerLevel": 1
+            }
+          ]
+        },
+        {
+          "buildingId": "building-extraction-rig",
+          "levels": [
+            {
+              "level": 1,
+              "resourceCapacityM3": 6,
+              "maintenanceCapacityM3": 2
+            },
+            {
+              "level": 2,
+              "resourceCapacityM3": 12,
+              "maintenanceCapacityM3": 2
+            },
+            {
+              "level": 3,
+              "resourceCapacityM3": 18,
+              "maintenanceCapacityM3": 2
+            },
+            {
+              "level": 4,
+              "resourceCapacityM3": 24,
+              "maintenanceCapacityM3": 2
+            },
+            {
+              "level": 5,
+              "resourceCapacityM3": 30,
+              "maintenanceCapacityM3": 2
+            }
+          ],
+          "optionalHandlingRoles": [
+            {
+              "machineId": "machine-warehouse-handler",
+              "maximumPerLevel": 1
+            },
+            {
+              "machineId": "machine-bulk-stacker",
+              "maximumPerLevel": 1
+            }
+          ]
+        }
+      ],
+      "existingExtractionResourceCapacityM3PerLevel": [
+        {
+          "buildingId": "building-quarry",
+          "capacityM3": 6
+        },
+        {
+          "buildingId": "building-simple-pit-mine",
+          "capacityM3": 9
+        },
+        {
+          "buildingId": "building-deep-mine",
+          "capacityM3": 12
+        }
+      ],
+      "existingRuntimeHandlingSupplements": [
+        {
+          "buildingId": "building-quarry",
+          "machineIds": [
+            "machine-bulk-stacker"
+          ],
+          "maximumPerLevel": 1
+        },
+        {
+          "buildingId": "building-simple-pit-mine",
+          "machineIds": [
+            "machine-bulk-stacker"
+          ],
+          "maximumPerLevel": 1
+        },
+        {
+          "buildingId": "building-deep-mine",
+          "machineIds": [
+            "machine-bulk-stacker"
+          ],
+          "maximumPerLevel": 1
+        },
+        {
+          "buildingId": "building-stockpile",
+          "machineIds": [
+            "machine-bulk-stacker",
+            "machine-warehouse-handler"
+          ],
+          "maximumPerLevel": 1
+        },
+        {
+          "buildingId": "building-power-plant",
+          "configurationId": "combustion-generation",
+          "machineIds": [
+            "machine-warehouse-handler"
+          ],
+          "maximumPerLevel": 1
+        }
+      ],
+      "fluidStorage": {
+        "buildingId": "building-extraction-rig",
+        "resourceIds": [
+          "mobile-resource-crude-oil",
+          "mobile-resource-natural-gas",
+          "mobile-resource-hydrogen"
+        ],
+        "roadTransportSupported": false,
+        "densityBasis": "Contained gameplay storage, not ambient density or pressure simulation; physical values on canonical resource records."
+      },
+      "ordinaryCompatibility": "Compatible physically defined stock; retain stockpile, fuel, maintenance and fluid containment restrictions; release and receiving policy separate. No new cargo forms for transport.",
+      "foodConsumption": {
+        "ordinaryDestinationBuildingId": "building-accommodation-building",
+        "corporateFoodReceiptBuildingId": "building-spaceport",
+        "minimumPortLevel": 1,
+        "legacyBootstrap": "Genuine existing stock only; no new global credit or mirror",
+        "transport": "Common finite source-selected freight"
+      }
     }
   }
 ]

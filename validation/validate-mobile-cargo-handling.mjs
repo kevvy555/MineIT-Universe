@@ -138,3 +138,26 @@ for (const profile of shipProfiles) {
 }
 assert.ok(shipProfiles.filter(p=>p!==pioneer).every(p=>!p.mobileLandingEnvelope),'use shared approved berth-class dimensions');
 console.log('Approved ship fit-outs, class/visitor dimensions, founding override and assumed onboard supplies validated.');
+
+// MineIT Mobile #790 approved local storage profiles (D01–D04).
+const local = load('industrial-specifications')[0].mobileBuildingStorage;
+assert.equal(local.approval, 'Approved');
+const expectedLocal = {"building-accommodation-building":[6,12,24,36,60],"building-headquarters":[3,6,9,12,15],"building-industry":[12,24,36,60,90],"building-farm":[6,12,18,24,30],"building-ranch":[6,12,18,24,30],"building-bio-harvester":[6,12,18,24,30],"building-agricultural-dome":[6,12,18,24,30],"building-algae-facility":[6,12,18,24,30],"building-collection-camp":[3],"building-extraction-rig":[6,12,18,24,30]};
+const buildingIds = new Set(load('buildings').map(b=>b.id));
+assert.equal(local.profiles.length, Object.keys(expectedLocal).length);
+assert.equal(new Set(local.profiles.map(p=>p.buildingId)).size, local.profiles.length);
+for (const p of local.profiles) {
+  assert.ok(buildingIds.has(p.buildingId));
+  assert.deepEqual(p.levels, expectedLocal[p.buildingId].map((resourceCapacityM3,i)=>({level:i+1,resourceCapacityM3,maintenanceCapacityM3:2})));
+  assert.deepEqual(p.optionalHandlingRoles,[{machineId:'machine-warehouse-handler',maximumPerLevel:1},{machineId:'machine-bulk-stacker',maximumPerLevel:1}]);
+}
+for (const [id,mass,density] of [['crude-oil',50,850],['natural-gas',10,150],['hydrogen',1,15]]) {
+ const r=records.get('mobile-resource-'+id);
+ assert.deepEqual([r.massPerUnitKg,r.densityKgPerM3,r.storageBuildingIds,r.mobileCargoHandling.form],[mass,density,['building-extraction-rig'],'unsupported']);
+ for(const key of ['massPerUnitKg','densityKgPerM3','storageBuildingIds']) assert.equal(r.fieldApprovalStatuses[key],'Approved');
+}
+assert.equal(local.fluidStorage.roadTransportSupported,false);
+assert.equal(local.foodConsumption.ordinaryDestinationBuildingId,'building-accommodation-building');
+assert.equal(local.foodConsumption.corporateFoodReceiptBuildingId,'building-spaceport');
+assert.equal(local.foodConsumption.minimumPortLevel,1);
+console.log('Approved Mobile local storage, handling slots and fluid storage-only values validated.');
